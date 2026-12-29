@@ -151,6 +151,20 @@
     if (post.html) {
       // post.html is strictly allowlist-sanitized by parser.py (no scripts/attrs except http(s) href).
       body.innerHTML = post.html;
+      body.querySelectorAll("a[href]").forEach((a) => {
+        try {
+          const host = new URL(a.href).hostname.replace(/^www\./, "");
+          const txt = (a.textContent || "").toLowerCase();
+          if (host && !txt.includes(host)) {
+            const hint = document.createElement("span");
+            hint.className = "inline-url";
+            hint.textContent = ` (${host})`;
+            a.appendChild(hint);
+          }
+        } catch {
+          // leave anchor as-is if URL parsing fails
+        }
+      });
       body.querySelectorAll("pre").forEach((pre) => {
         const snippet = pre.textContent;
         const wrap = document.createElement("div");
