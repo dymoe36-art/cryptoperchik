@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перчики · Халява ИИ</title>
+  <meta name="description" content="Автоматический архив и фильтр бесплатных ИИ-сервисов, API, лимитов и open-source инструментов из канала @cryptoperchiki.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" id="top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ПЕРЧИКИ</span>
+        <span class="brand-sub">AI халява</span>
+      </a>
+      <nav class="topbar-actions" aria-label="Ссылки">
+        <a class="source-link" href="https://t.me/cryptoperchiki" target="_blank" rel="noopener">Канал @cryptoperchiki ↗</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Переключить тему">Тёмная</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div class="intro-copy">
+        <h1>Бесплатные ИИ-тулзы, API и сбросы лимитов</h1>
+        <p class="lead">
+          Свежий архив постов из <strong>@cryptoperchiki</strong> без рекламного мусора и повторяющегося подвала. Обновляется автоматически через GitHub Actions.
+        </p>
+      </div>
+      <dl class="stats" aria-label="Статистика архива">
+        <div>
+          <dt>Находок с халявой</dt>
+          <dd id="statFreebies">—</dd>
+        </div>
+        <div>
+          <dt>Всего в базе</dt>
+          <dd id="statTotal">—</dd>
+        </div>
+        <div>
+          <dt>Обновлено</dt>
+          <dd id="statUpdated">—</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="controls" aria-label="Поиск и фильтры">
+      <div class="search-row">
+        <label class="search-wrap" for="searchInput">
+          <span class="sr-only">Поиск по постам</span>
+          <input id="searchInput" type="search" placeholder="Поиск: codex, api, modelscope, lyria, бесплатн…" autocomplete="off">
+        </label>
+        <div class="mode-switch" role="group" aria-label="Режим ленты">
+          <button type="button" class="mode-btn is-active" data-mode="freebies">Только халява</button>
+          <button type="button" class="mode-btn" data-mode="all">Все посты</button>
+        </div>
+        <label class="sort-wrap" for="sortSelect">
+          <span class="sr-only">Сортировка</span>
+          <select id="sortSelect">
+            <option value="newest">Сначала свежие</option>
+            <option value="score">По полезности</option>
+            <option value="views">По просмотрам</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="chip-row" id="tagChips" role="group" aria-label="Категории">
+        <button type="button" class="chip is-active" data-tag="all">Все категории</button>
+      </div>
+    </section>
+
+    <div class="result-meta">
+      <span id="resultCount">Загрузка архива…</span>
+      <button type="button" class="reset-btn" id="resetBtn" hidden>Сбросить фильтры</button>
+    </div>
+
+    <section class="feed" id="feed" aria-live="polite"></section>
+
+    <section class="empty" id="emptyState" hidden>
+      <h2>Ничего не нашлось</h2>
+      <p>Попробуйте убрать фильтр категории или переключиться на «Все посты».</p>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p>Источник: <a href="https://t.me/cryptoperchiki" target="_blank" rel="noopener">t.me/cryptoperchiki</a>. Данные парсит <code>parser.py</code> из публичного предпросмотра Telegram, сайт работает на GitHub Pages.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

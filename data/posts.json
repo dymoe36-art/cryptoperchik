@@ -1,0 +1,2461 @@
+{
+  "channel": "cryptoperchiki",
+  "source_url": "https://t.me/cryptoperchiki",
+  "updated_at": "2026-12-29T18:18:36+00:00",
+  "total": 96,
+  "freebie_count": 55,
+  "posts": [
+    {
+      "id": 553,
+      "url": "https://t.me/cryptoperchiki/553",
+      "date": "2026-12-29T12:35:46+00:00",
+      "views": 759,
+      "views_raw": "759",
+      "title": "видеоряд по теме для понимания залил",
+      "text": "видеоряд по теме для понимания залил\n\nлайки и комментарии способствуют хорошему 😕\n\nссылка",
+      "links": [
+        {
+          "url": "https://youtu.be/a6YOdSo-F3o",
+          "label": "видеоряд по теме для понимания залил"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/LZlF1PVHzzwjFfaFTHBHixDN5uFudTRTUrWrvTO5SCLHwNHBHgITIRgYGrGLkrvEgZLDUUOJoNULElYMBaNXOjGN6XHBy9aHGmTv80m2UBlF16hFe0A1m8JfF0xvlu0oVnB_RTxUWMSzXTI2L8zVIp5rJwlEt9pZpkIuXqJkDrj9RlRkNhxJHAeyucuTJ3mbDaWOO96V4IqomiJZKfmNuQoilS5hjgOLx20UbZ_970gf4gRUrF5Y_2oe86OpZqTssMBzxr1QehCqieWMquVWTCCYL7FbpdvXcoe_n4SFyQSP2sirC9u-g5NJjDl2aTxnN2_lZut6hKyUep4_vhHKLg.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Медиа и генерация",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 552,
+      "url": "https://t.me/cryptoperchiki/552",
+      "date": "2026-12-29T08:05:13+00:00",
+      "views": 1180,
+      "views_raw": "1.18K",
+      "title": "Ловим AI халяву снова 😤",
+      "text": "Ловим AI халяву снова 😤\nподборка в основном с реально полезным и бесплатным\n\n▫️китайские бедолаги по API с суточными лимитами (deepseek v4.1 flash, glm 5.2, kimi k3.1 pro и др.)\nкуча китайцев с обновляемыми лимитами - сладость для автоматизаций\n\n➖регаемся на сайте\n➖регаем алибаба клауд и вяжем в настройках к акку\n➖идем в настройки аккаунта и копируем acces token\n➖берем кфг для опенкода и меняем поле с апи ключем\n\n[[CODE_0]]\n\n▫️2000 кредитов на claude sonnet 5.6 через веб\n\n➖регаемся на сайте по почте\n➖идем проходить setup и за каждый пункт лутаем фри кредитсы\n- Add Waka to Slack or Microsoft Teams +800\n- Connect a tool +800\n- Message Waka from WhatsApp or Telegram +400\n➖вяжем slack, telegram и все собсвенно\n\n— коннектим гит в интеграциях и в чате используем claude sonnet 5.6, он по дефолту на ней воркает. не супер жир но подабузить можно\n\n▫️80$ на GPT 6.3 Astra через китайский шлюз *но на удивление сканеры детектят GPT 6.3 Astra🐸\n\n➖регаемся на сайте через почту\n➖создаем апи ключ\n➖пикаем openai группу\n➖ложим в переменные опенкода свой кфг\n\n[[CODE_1]]\n\n😠 переменные опенкода по дефолту хранятся тут: C:\\Users\\пользователь\\.config\\opencode\\opencode.jsonc\n\nвот такая подборочка вышла 😊",
+      "links": [
+        {
+          "url": "https://modelscope.ai/",
+          "label": "modelscope.ai"
+        },
+        {
+          "url": "https://account.alibabacloud.com/",
+          "label": "алибаба клауд"
+        },
+        {
+          "url": "https://modelscope.ai/my/settings/account",
+          "label": "modelscope.ai"
+        },
+        {
+          "url": "https://openwaka.com/",
+          "label": "openwaka.com"
+        },
+        {
+          "url": "https://ai.chatflowsai.com/",
+          "label": "ai.chatflowsai.com"
+        }
+      ],
+      "code_blocks": [
+        "\"modelscope-ai\": {      \"npm\": \"@ai-sdk/openai-compatible\",      \"name\": \"ModelScope\",      \"options\": {        \"baseURL\": \"https://api-inference.modelscope.ai/v1\",        \"apiKey\": \"API_KEY\"      },      \"models\": {        \"zai-org/GLM-5.2\": {          \"name\": \"GLM 5.2 (ModelScope)\"        },        \"moonshotai/Kimi-K3.1-Pro\": {          \"name\": \"Kimi K3.1 Pro (ModelScope)\"        },        \"deepseek-ai/DeepSeek-V4-Pro-0813\": {          \"name\": \"DeepSeek V4 Pro 0813 (ModelScope)\"        },        \"deepseek-ai/DeepSeek-V4.1-Flash-1214\": {          \"name\": \"DeepSeek V4.1 Flash 1214 (ModelScope)\"        },        \"deepseek-ai/DeepSeek-V4.1-Flash-1017\": {          \"name\": \"DeepSeek V4.1 Flash 1017 (ModelScope)\"        },        \"Qwen-Ambassador/Qwen4-Max\": {          \"name\": \"Qwen4 Max (ModelScope)\"        },        \"Qwen-Ambassador/Qwen3.8-Max\": {          \"name\": \"Qwen3.8 Max (ModelScope)\"        },        \"Qwen/Qwen4-35B-A3B\": {          \"name\": \"Qwen4 35B A3B (ModelScope)\"        },        \"MiniMax/MiniMax-M3\": {          \"name\": \"MiniMax M3 (ModelScope)\"        },        \"stepfun-ai/Step-5-Preview\": {          \"name\": \"Step 5 Preview (ModelScope)\"        }      }    },",
+        "\"chatflowsai\": {      \"npm\": \"@ai-sdk/openai\",      \"name\": \"ChatFlowsAI\",      \"options\": {        \"baseURL\": \"https://ai.chatflowsai.com/v1\",        \"apiKey\": \"API_KEY\"      },      \"models\": {        \"gpt-6.3-astra\": { \"name\": \"GPT-6.3 Astra (ChatFlowsAI)\", \"limit\": { \"context\": 1050000, \"output\": 128000 }, \"options\": { \"store\": false }, \"variants\": { \"low\": {}, \"medium\": {}, \"high\": {}, \"xhigh\": {}, \"max\": {} } }      }    },"
+      ],
+      "image": "https://cdn4.telesco.pe/file/sSqPMMdpOgd-Y6AFW-7-K1o6L-cYqDXnj_TTEOvUFgF5bUWshYtAb9s2CGMVCtE5RhE69G2xsFgOD6EAUwZBv32rzBlH3hRv5mmNt0c8xXeUVHI7-Ui91eciC8Aka11ib1Dl4ct1FOejCz--yI5oHnD0Qw7Ba4RFYqHJhOJE4b_8qOLCjiYoIOVFVUCmD2qvywaRmREthdO9bYwOm6nHt21fBYT0QHK3JYo903aDKyLiQJt_E7p3BDCp3QzWlrRkhEm0GF2ty5gKonzM-Pn6OaJmGQu8RFMUG0pnMNZKI4yTbb5S9EOaViW5QH_v4Sei1BmpXSZe7lly6_BzJfJ9Sg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 44,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 551,
+      "url": "https://t.me/cryptoperchiki/551",
+      "date": "2026-12-28T15:01:23+00:00",
+      "views": 1650,
+      "views_raw": "1.65K",
+      "title": "Google AI Studio даст бесплатный деплой прямо из кодинг-агентов",
+      "text": "🤩Google AI Studio даст бесплатный деплой прямо из кодинг-агентов\n\nLogan Kilpatrick из гугла запилил анонс о том что скоро можно будет деплоить в AI Studio из агента на выбор - Antigravity, Codex, Claude Code, Open Code и других. И все это полностью бесплатно 😳\n\nYou will soon be able to deploy to Google AI Studio from the (coding) agent of your choice completely for free!!\n\nЩа фича в раннем тестировании, сроков не назвали - «stay tuned, can't wait for this to land». Судя по 7к лайков на твите за ночь, это более чем востребовано для публики\n\nПо сути выпиливают последний ручной шаг: нагенерил проект агентом - и сразу в прод через AI Studio, без копирования файлов и прочей дрочи с консолью. Как будто полезность\n\nбля пиздец бустаните канал челики я хочу реакции нормальные сделать а не бананы эти.. 🍌",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/FpHDITuPGMalfxCBcy_gOG8FD7w6-HvGC5EzGtMnVlzfppZI_pW3mX2G8qlZLg4DEnS1Rp93w3N3oUnYmF8tob_P6OccZMPQy_xA4HngUYBAUmBdsOgvA0zqibulOzX44p1bZAFAn50QVaNp70XvphydiQmYIwSgiP4T7BGpNuB26cORB3ooJv8UIkqhvmgToRi7epDF4QZvTVyEGLwFmxB9vK8eJiuoa3wesXNhH9Dt4VVpm4Lf2U2r3zTs89--OCADonbz0e0V-XIWXegro3ki4NvKyn1QlIoxMjJBV_7VGpuTYcS4HsB7GhzE0EWVWOpCkF5_IWmSdeNOO47lUA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 20,
+      "tags": [
+        "API и ключи",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 549,
+      "url": "https://t.me/cryptoperchiki/549",
+      "date": "2026-12-28T10:01:46+00:00",
+      "views": 1560,
+      "views_raw": "1.56K",
+      "title": "Розыгрыш зашёл слишком далеко",
+      "text": "😱  Розыгрыш зашёл слишком далеко\n\nДля новогодней Лутереи FunPay вставили PS5 в корпус компа с RTX 5090... Чтобы вы смогли пройти GTA 6 на компе!\n\nХотите такой? Участвуйте:\n- Делайте покупки с 15.12 по 15.01.\n- За каждые 100₽ в заказе получайте билет Лутереи.\n- Жмите «Участвовать» на странице акции.\n- Ждите итоги 16 января.\n\nБольше билетов = выше шанс залутать призы. А их 183 штуки: тот самый гига-ПК, айфоны, плойки, стимдеки — всего добра на 10 миллионов рублей!",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepper26wtg",
+          "label": "новогодней Лутереи FunPay"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/a0lFYL4NWWXub5uiy1N9ogQQiguMhhD4wF8-V5tc1VnkpdKurYI1DQpycyzkXWqfBGYxUF7sySLZA6y9u5d97B7oWZW4rj7FHqXng2CVumH0ON961_CVqip7Py4cNe1fyjYSd7kAxemFWyWQKwuhF_0b3aeu-O9LITXzX8u87c4px7b_D9elwRT1Dl-FqSlTyINvdXvdj0m4mpRlx_x7QLVt7PqAf8vjvajgmbQXShVmxP-tDuPHTKPF9i-oElw6FmMpMoivQw2y6oLk1r0iZFMaeZThBqtkzLhCXkj5pOCBy-V3iyddvF0U-GWo55R0HNZRvKvIxymVjQpQdAy6sQ.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 1,
+      "tags": [
+        "Партнёрка"
+      ]
+    },
+    {
+      "id": 548,
+      "url": "https://t.me/cryptoperchiki/548",
+      "date": "2026-12-28T07:03:46+00:00",
+      "views": 1630,
+      "views_raw": "1.63K",
+      "title": "Аддон про GPT фермочку",
+      "text": "Аддон про GPT фермочку\n\ncli2api - шлюз под ферму аккаунтов, жирнее sub2api\nточно такая же тулза как из поста только получше и поразнообразнее 😼\n\nсвежий open-source проект, который сводит пачку CLI и IDE-подписок в единый OpenAI / Anthropic API: веб-панель, трекинг квот и отдельный прокси на каждый акк\n\nможет крутить в одном пуле:\n— Codex CLI, OpenCode, Kimi Code CLI\n— Kiro IDE - считает остаток кредитов и оверэйдж\n— FreeMilk - логин через гугл, хостит бесплатные модели\n— WorkBuddy, QwenWork, Trae и просто кастомные api-ключи\n\nесть режим пула без кулдаунов: прилетело 429, запрос тут же уходит на следующий аккаунт 😳, а все фейловеры видно одной таймлайн-аналитикой. tool-calling пробрасывается нативно, так что агенты не ломаются\n\nесли уже юзаете sub2api, а в один роутер хочется завести еще и Kiro с FreeMilk то репозиторий будет реальна полезным 👩‍🦽\n\n🥳 gpt вы знаете где брать",
+      "links": [
+        {
+          "url": "https://github.com/caigee-cmd/cli2api",
+          "label": "cli2api"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 43,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Open Source"
+      ]
+    },
+    {
+      "id": 547,
+      "url": "https://t.me/cryptoperchiki/547",
+      "date": "2026-12-27T12:11:07+00:00",
+      "views": 1940,
+      "views_raw": "1.94K",
+      "title": "Sony молча вписала в политику PlayStation обучение ИИ на данных игроков",
+      "text": "🎮 Sony молча вписала в политику PlayStation обучение ИИ на данных игроков\n\nновая редакция политики конфиденциальности вступила в силу 29 сентября 2026, а письма с уведомлением начали приходить в конце декабря (сейчас)\n\nчто известно:\n— персональные данные игроков могут идти на разработку и обучение ИИ-моделей, а вот какие именно данные пойдут на обучение и для каких моделей Sony не уточнила. Моралисты тильтанули с того что нет ни намека на добровольный отказ от участия ибо отдельной настройки для отказа от такого использования в политике нет\n\nSony обновила политику конфиденциальности PlayStation и просто добавила туда пункт про ИИ\nэто не отдельная фича и не новый продукт, а тихий апдейт бумажки, который фиксит право юзать ваши данные под обучение 🤡\n\nникаких уточнений, пускай мои данные утекают ...",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/H9Isin0XkwjMmqfE0OnR7BSgffVzeSFQT7Xc99dfb0V6YwVmyKq1Kw-rXJQDy3UE_COoo4oBkOrSOICnBoPDT20BVX_wDTg2-PQifEzID-TtUXgaWKtyKvmU0-Ux3hZDOxmIGoz3CsU2N_piYVNeYXjwbt7QE0iCUYzwajQ_ou6CmoqaaRnRwq8ruDqMUOZd9QiopNOQFvgfAxnIiMJbb3X5-hHJgZM8JhB-85HinkF6hMocu7EDGAg_s9MAunm_G9lCuHBXklVyb9i39PDiFcTye8mFAZHS1rjM_YEWmutiqtEYMc4LGnUp6G4vI56Am4D80rbaN5xMJio8urpjvA.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 0,
+      "tags": [
+        "Гайды"
+      ]
+    },
+    {
+      "id": 546,
+      "url": "https://t.me/cryptoperchiki/546",
+      "date": "2026-12-26T18:42:11+00:00",
+      "views": 2180,
+      "views_raw": "2.18K",
+      "title": "OpenAI сбрасывает лимиты Codex по праздникам",
+      "text": "🥳 OpenAI сбрасывает лимиты Codex по праздникам\nрождественский ресет прилетел, и со слов Тибо - некст скоро\n\n➖ Сброс 25 декабря дошел почти до всех, если лимит у вас все еще старый, то до вас просто не докатилось, подождите еще чуток. Второй сброс точно обещан до 03:00 мск 27 декабря\n\n➖ Еще Тибо предложил обнулять квоты каждый день в течение праздников, но это пока идея, твердо обещан ток завтрашний\n\nтвит он закрепил тут → тык\n\nпро x2 или накопительный ресет ничего не говорили, так что ждите обычное обнуление\n\nКороче, гоняйте кодекс по полной, завтра лимит снова отрастет 😕",
+      "links": [
+        {
+          "url": "https://x.com/thsottiaux/status/2136713824992731588",
+          "label": "x.com"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Zhb3Xzllh28AyU1QXAEoeIxkGP7v770fz4eRIW2goYKB_V47ICy97iAu32J8XhClbZeRg0LhkD0wPmvGXT4n9QbeX8Rt6YygWy5hPecfPSvdJfWb2JeIoO5C0So94P_9V9JDd_stUJJx0BQLe_BKMJRZCV9rWtcn5VXDK4ZKM5BwHQVKCg3SkffZxGqE0ozXCmxmoVvK1KGpv76aOS1C4AADTZ_2vmbhzJz9htfGjsH0ax-GeRDc3CHj1jqx3giXWyTn3nT-08BaNSNeinOBzCT7YAEz3wWTFEG_xANrxr4ve33_ztQT0G8ERGd1QuE_YW0DMtRoXxBK08yt9ZPUKw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 12,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 544,
+      "url": "https://t.me/cryptoperchiki/544",
+      "date": "2026-12-24T16:13:17+00:00",
+      "views": 2660,
+      "views_raw": "2.66K",
+      "title": "Google дропнула Lyria 4 - музыкальная моделька, которая редактирует готовые треки",
+      "text": "🌐Google дропнула Lyria 4 - музыкальная моделька, которая редактирует готовые треки\nвышла недавно, и это не suno ебаный вам, она умеет лезть в готовую запись и править её\n\nумеет она..\n— смена жанра трека с сохранением оригинального вокала и мелодии (можно перегнать панк хоть в K-pop)\n— точечная замена отдельных инструментов в миксе\n— перевод припева на другой язык, куплеты и аранжировка остаются нетронутыми\n— на выходе стерео 48 кГц, длина до 5 минут\n— трек не заморожен - можно продлевать и переписывать по фрагментам\n\nгде трайнуть:\n\nбесплатно в Flow Music и в AI Studio и через Gemini API ток на платном тарифе, детали в доксах\n\nдля саундмейкеров смотрится интересно 🤩",
+      "links": [
+        {
+          "url": "https://www.flowmusic.app/",
+          "label": "Flow Music"
+        },
+        {
+          "url": "https://aistudio.google.com/new_music?model=lyria-4",
+          "label": "AI Studio"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/music-generation",
+          "label": "aistudio.google.com"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/lljbGomR12giIRDejsxXv0S1sI-4iHFNW1PppbnByLIrIB7MMhwcKdUpy2LEgTOfA_97JXAD0JAKR-99rG2a3M8BZvUyua0wlDXiVzteGZQD_XiCVyB49dwuwzm1jjizMJQtxP79zAEM9E9huKHqOH56Bvt5e_ZcNXflNgL-sv3TmyFP_PUTPioYbw_Oq3D0RMDNKdI9bVh2VhR7TE1pvj1RL3flZaTSJN8okAU6evV-100JzKK10ofStqCV2ZsbaUBccVPhEAH-aCdCOiu4JwnGsaGfX3wcMFWeR19JRe-BsjpSAXJSlTguVcnSGBQc9FiOfevHwLQ3xmLb-m4jVA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 18,
+      "tags": [
+        "API и ключи",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 543,
+      "url": "https://t.me/cryptoperchiki/543",
+      "date": "2026-12-24T12:39:37+00:00",
+      "views": 2340,
+      "views_raw": "2.34K",
+      "title": "новый веселый ролик про skydive залил",
+      "text": "новый веселый ролик про skydive залил\n\n— допом докину еще что на деле, внатуре, технология очень перспективная и я уверен что задаст нарратив, openai молодцы\n\nсмотреть ♥️",
+      "links": [
+        {
+          "url": "https://youtu.be/VShvvoChd4Y",
+          "label": "новый веселый ролик про skydive залил"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/qVecKISDFaBTv1d-LzGGEXQaqMfi9073__JoasQ9SnsoVYDJvv6i_82WyYB6PegaFuqjAH4FawkhDmDD7yed-m50RGgrvgGy0_WsUj-3vUmvw-nODa8Jv7x51rqJxP5bU40rAL-xXpawUvFW81i9ePN9xpgNe8NkT2mx72lClYgEk1iD6NY55zoErADTKWp1HDlNoyFxQNo4QUdhzzvgmwITufWN9KXZBV9ZbCTgywazyBnMuwKTWqXcgdlHsTAkt3lDVQpiuXqQG94Gn6K4yIXzQWVOiiZegPGemFcNRPgkSLx9Hv8mMdvyUrt-SE5ZeLzZEPCVZhf98IyXckIajg.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "API и ключи"
+      ]
+    },
+    {
+      "id": 542,
+      "url": "https://t.me/cryptoperchiki/542",
+      "date": "2026-12-24T10:58:22+00:00",
+      "views": 2260,
+      "views_raw": "2.26K",
+      "title": "Гайд на мультиаккинг: гоним акки куда угодно",
+      "text": "🍀Гайд на мультиаккинг: гоним акки куда угодно\nответ на постоянные вопросы про обход антифрода в любом виде..\n\nв чем суть?\n— кроме почты сервис видит твой айпишник, куки и отпечаток браузера (видюха, шрифты, экран, часовой пояс и еще куча хуйни), и если у десяти акков это все одинаковое, то для него это один и тот же чел. инкогнито не спасает, отпечаток там тот же. поэтому на каждый акк нужен свой профиль, своя прокси и своя почта\n\nполный гайд:\n\nантик\n❯ качаем AdsPower и регаемся\nв нашем деле и в других делах близких нашему без хорошего антика никуда не пойдешь, и как хорошо что у моего любимого сейчас идет BLACK FRIDAY!\n💎540 дней - скидка 60% + 600 кредитов\n✔️360 дней - скидка 50% + 300 кредитов\n✨180 дней - скидка 20% + 100 кредитов\n🎁90 дней - скидка 15% + 100 кредитов\n*кредиты идут на их ИИ-агента, пишешь ему текстом че надо, он сам создает профили и кликает рутину\n\n🗓 акция действует с 27 ноября 2026 по 3 января 2027 (UTC+0)\n— но даже если не платить, то можно юзать 2 профиля на free плане, имейте ввиду 🥳\n\nпрокси и почты\n❯ прокси беру на webshare\n❯ почты - icloud или свой домен, гайды на оба варика уже писал\n\nсоздаем профиль в ADS\n❯ в антике жмем новый профиль, называем сервис + номер *иначе на двадцатом хуй вспомнишь где че\n❯ в блоке прокси пикаем тип, вставляем host, port, логин, пароль и жмем проверку\n*должно показать айпи твоей прокси, если ошибка - берем другую\n❯ отпечаток не трогаем, антик сам накидывает каждому профилю свой\n❯ сейвим > открыть, запустится отдельное окно со своими куками и айпи, в нем и регаем акк\n❯ под некст акк все по новой, ДВА АККА В ОДНОМ ПРОФИЛЕ НЕ ДЕРЖИМ!!!\nсессии в профилях сохраняются, так что перелогиниваться не надо. 100% гарантии вам никто не даст, антифрод у всех разный, поэтому мейн акки в эту движуху не суем\n\nAdsPower",
+      "links": [
+        {
+          "url": "https://www.adspower-ru.com/share/WRnCEe",
+          "label": "AdsPower"
+        },
+        {
+          "url": "https://www.webshare.io/?referral_code=0ndyaohdf9ab",
+          "label": "webshare"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/uyAp2CWItd3qqV3lxwZCOs_XEFBmOCC0C6OFeXbSngP0E2ty2oeT6deflKQKgORu2BMal9W7s5-kafFUTi16SzoOeGE4v5WBqeIE-KV8w7wLX0xegdJcyLb-W2jsIhiIpCDLGKqdQt4NNsGTzPS6JfH_8o_5ZXjs4bT1m9LyNsVzsh78zpjEn9ck7f7beXYd-zG7l0eyWDcx8Hv_AqWHKGxrJmZP6q6VmK8cOU8Laeqg5fWunY46oaXU9-BqwUwp0jivhUUTUV0_W7V4b8jAPtLuIz_AKFMQiZkH8Qoefv4V-HssQSf9NQXaEQ_6QhuUqDRm-1LVx6kZZAdk3rI3ug.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 11,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 541,
+      "url": "https://t.me/cryptoperchiki/541",
+      "date": "2026-12-23T14:31:37+00:00",
+      "views": 2380,
+      "views_raw": "2.38K",
+      "title": "В Claude Code скиллы теперь умеют тянуть данные сами, до загрузки в контекст",
+      "text": "🧠 В Claude Code скиллы теперь умеют тянуть данные сами, до загрузки в контекст\n\n— для SKILL.md: встраиваешь shell-команду прямо в скилл через префикс !, например !gh pr diff - клодик прогоняет её локально еще до загрузки скилла и подставляет stdout в промпт и модель с первого хода получает готовый diff, не тратит лишний запрос на вызов тулзов. Скилл по сути сам себе готовит фактуру\n\nно есть жесткие ограничения:\n\n🔎команда запускается в рабочей директории текущей сессии, таймаут - 2 минуты\n🔎если хоть одна встроенная команда вернет ненулевой код выхода - скилл целиком не загрузится, поэтому к нестабильным вызовам дописываем || true\n\nдля тяжелых задач:\n\n🔎 в YAML-шапке скилла задаете context: fork и agent (Explore, Plan или свой субагент) - тогда скилл уйдет в изолированный фоновый процесс и не забивает основной контекст сессии\n\nес че субагент не видит историю вашего диалога, всю вводную придется передавать внутри самого скилла 👹\n\n— по механике это как динамические скиллы, крч я бы сказал норм варик для всяких ревью и деплой-инструкций",
+      "links": [
+        {
+          "url": "http://SKILL.md/",
+          "label": "SKILL.md"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/LRMFZdX-vgxxETwx1lguzX_bpIjozLVs4_-cx2Adde2tqIJ10dDtQ01M7zP1jag4xynevjmBYBR4N3A8lTKJPHux6ljelDVPUFrgAD38lpuq03uVapZVyfC7CH5nSZwUDiUKsMGw53g3ikMueM3Vga7biJQjp5pdofbnTZt5iNjVWq__LBK6xts6-a_tDfxBfuBPlaw-fO1Sud69rywF7wLf5QEeKvsEZzWDkYsS8gRURNXKNbbssPvlDIPDIHOhnvNBV51doSumNSNkuQjRpkkk-15dZfRjCB6XjfBmlB0hYpd6zToq6z8ibKMn0DR3TcxeqksM9esULw8Ez4vXeA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 539,
+      "url": "https://t.me/cryptoperchiki/539",
+      "date": "2026-12-22T11:27:54+00:00",
+      "views": 2630,
+      "views_raw": "2.63K",
+      "title": "Anthropic тихо выкатили Opus 5.6 и Sonnet 5.6",
+      "text": "🎅 Anthropic тихо выкатили Opus 5.6 и Sonnet 5.6\nбез громких анонсов, лишь заспавнилась system card на 276 страниц и модели, которые уже есть в Claude Code и апишке\n\nхарактеристики:\n➖цены не тронули: Opus $4/$20, Sonnet $2/$10 за 1M токенов\n➖Opus 5.6 - #1 в Artificial Analysis Intelligence Index: 65 баллов, +10 к Opus 5.5, обошёл Fable 5.2 в 13 из 16 бенчей\n➖в слепом тесте с людьми набрал 52,9% против 21,3% у прошлой версии\n➖галлюцинации упали с 15% до 8,3%\n\nсухие сравнения если кому то не похуй:\nOpus 5.6 в режиме Max набрала 65 баллов против 62 у Fable 5.2 и 55 у Opus 5.5. В режиме Xhigh сравнялась с Fable 5.2 – 62 балла, использовав при этом на 66% меньше выходных токенов\nSonnet 5.6 в режиме Max набрала 59 баллов – на 4 больше, чем Opus 5.5, и на 7 больше, чем Sonnet 5.5. В режиме Xhigh – 57 баллов при сокращении расхода выходных токенов на 53%\n\nну и как всегда есть ранние тесты из сети:\n➖собрал пазл на 144 детали 5 раз из 5, сам водя мышкой - Opus 5.5 ни разу\n➖рисует кодом почти фотореальные сцены и собирает рабочий прототип из наброска на доске\n➖новая тулза 3D Builds где ты описываешь вещь словами, получаешь редактируемую 3D-модель с экспортом в CAD, пока что в бетке, по позже уделю ей время, звучит пиздато\n\nSonnet 5.6 стал дефолтом в бесплатном клоде, thinking у него теперь включён всегда, а дефолтный effort скинули с high до medium\n\nА, еще для Claude enjoyer-ов до 3 января ВСЕ ЛИМИТЫ X2 для любых платных тарифов 🍕 А еще дали сбросы всем, кушайте 😄\n\nочень тихий релиз вышел, чую, что затишье перед бурей 😳",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/q-wyunwo3qpgi2MTmRkBb0NwGqdYZ7LvRYEJcfzXF981WNQD-ZToOs5vtQIj29LcOaifXGXzaRDcFq4zf6Nrvl2xSD2YEDLoPzRUp9eb1LZb83vvTbup6O4O_IJMMDo8Ldq3duX3WTFfhpcEke9EGofHXWvQQDSOHAfktaFCI-fovMWT4Is6NoNT0F1Y5WFZGzitl3AhC01nES5JbnGNBRcBQUn3bsGTk-h6Ft9xnmNc9d4fyshhRWLbINkxWpSX0Nm-MuJUIrar0dqFIcqR2lBQJP_MEm3xFAO-sCMxLVQiK7_8_0cTvGp-tjQ5YN4a-LIZKHgvgBMj76ZfnQ9r_w.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 16,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 538,
+      "url": "https://t.me/cryptoperchiki/538",
+      "date": "2026-12-21T10:51:42+00:00",
+      "views": 3040,
+      "views_raw": "3.04K",
+      "title": "OpenAI выпустили GPT-Live-1.2",
+      "text": "😼 OpenAI выпустили GPT-Live-1.2\nChatGPT теперь видит камеру и экран в голосовом режиме\n\n— в голосовом режиме ChatGPT разглядывает кадры с камеры смартфона или твой экран, пока ты с ним разговариваешь, так что самое время расчехлять лысого\n\n- камера по умолчанию выключена - включаешь сам\n- 15 новых голосов в самой модели, всего теперь 41 на 11 языках\n- разработчикам дали доступ через API, вместе с двусторонней видеосвязью\n\nесли так задуматься, то очевидно прикольненько выходит, не в последнюю очередь из-за желания вытащить обнажится, а скорее из-за того, что это все таки классный и новый перформанс. можно показывать че угодно в камере и на экране телефона и получать комменты в лайве, полноценный собеседник, а через апи вообще можно строить свои сценарии прям 👀",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/auM4wM2r6dx4GOGHS5vVsdppym7tQajg0G-ErcCJa7Roi7y_hrP-D10tWVszO4AOjF0B74Dy73qFclKoEQOG6KPpc1qatafmDUVRtlqOuFM0VRkH6ul8hHISJq119GjFGsf70kAzSMjUp7sIacxH-kZME_BoHdBqWGa7QypPgAy80y0G8SeRnpnnOZSFlePd5gMHyNpaji-KjQ7JYx2IvKdgM9BFOWxXruUh_hTfiwZaxOZre5y1A6ONcXPQ59dNFsA4lSDlmlExFWqRTQd3EP0k0vIz6w_ext6D2sWuya3zLnOGpfJU0U4eMKWMUZ0AMtkAzI24wPDmj60ZBVAaHQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 7,
+      "tags": [
+        "API и ключи",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 536,
+      "url": "https://t.me/cryptoperchiki/536",
+      "date": "2026-12-20T08:00:57+00:00",
+      "views": 3020,
+      "views_raw": "3.02K",
+      "title": "Как сделать свою ферму GPT Plus акков за 5-15$ и абузить лимиты?/GPT PRO 200 за копейки",
+      "text": "Как сделать свою ферму GPT Plus акков за 5-15$ и абузить лимиты?/GPT PRO 200 за копейки\nневероятно сочный и детальный гайд 🤪\n\n— суть в том что мы купим 5 gpt акков по 300 рублей (в шахтёнке брачо) и сделаем так, что сможем без конца сосать с них лимиты по апи, круто же да? 😎\n\nну а по затратам:\nна сегодня (по рынку) 1 gpt стоит всего 5$~ (вам решать сколько вам надо), номер телефона для активации кодекса - 0.3$~ (в шахтёнке брачо), US прокси на каждый акк с webshare (уже который год плачу 6$ за кучу shared-прокси), сервак я взял на aeza за 10$ (да я знаю что можно дешевле но я ебал шерстить eu поставов, на аеза интерфейс чилл), домен за 1$~ на spaceship и ВСЕ 💭детальнейший гайд:\n\n1. Покупаем все что нам нужно\n- покупаем сколько нужно аккаунтов в Шахтёнке и там же CDK активации мобилочки для Codex\n- берем по одному прокси на каждый акк, я беру US прокси с пакетного тарифа webshare за 6$\n- цена на гпт волатильна, он может и дешевле и больше стоить, но один хуй - копейки. цена на сдк активации мобилы - 0.3$~\n- берем серв на aeza на 2гб ОЗУ 1 ядро ЦП, локация Германия, система Ubuntu 24.04 (или 22.04)\n- берем самый нищий домен на год на spaceship\n\n2. Ставим Sub2API на наш VPS\n- получаем данные от серва, передаем их агенту с просьбой зайти и поставить саб2апи, даем ему ссылку на репу в гитхаба просто\n🤍если ты серв никогда не запускал то тоже попроси агента помочь и впустить его\n\nпросим агента дать логин и пароль в кабинет sub2api  которые он получил от скрипта докера пока делал установку, вообще он сам вам скинет, догадается\n\n3. Настраиваем DNS и прочая шелуха с доменом\n- покупаем домен на spaceship (или в любом другом месте)\n- идем на Cloudflare и логинимся/регаемся\n- слева Domains → Overview → Add a domain\n- введи домен без www и https, например mydomain.com, затем Continue (точное имя твоего оплаченного домена)\n- кликай дальше, спросит тариф - пикай Free\n- кликай пока не покажет две NS-записи вида xxx.ns.cloudflare.com и yyy.ns.cloudflare.com, скопируй их и засейвись\n\nтеперь нужно сменить старые NS регистратора:\n\n- идем туда где покупали домен и находим его в нашем ЛК\n- найди раздел DNS-серверы или Nameservers и выбери настройки Custom DNS, на spaceship это Launchpad → Domain list → твой домен → справа Nameservers & DNS → Nameservers и заполни NS-записи которые мы взяли от Cloudflare → save\n\n4. Настройка туннеля\n- открывай слева на Cloudflare → Networking → Tunnels → Create Tunnel\n- выбери тип \"Cloudflared\" а имя впиши sub2api и нажми Save tunnel\n- пикни ОС \"Debain\" Architecture - 64b\n\nдалее у нас две команды будет и их надо выполнить на серваке через powershell:\n\n- скопируй первую команду и скорми серверу\n- подожди 10–60 секунд, пока снова появится root@...:~#\n- проверить, что программа встала, можно командой\n\n[[CODE_0]]\n\n- вторую команду делаем по такому же принципу\n\n5. Поднимаем свой кастом endpoint\n- идёшь во вкладку Routes → Add route → Published application\n- в поддомене пишем sub2api.домен.com (меняем домен.com на ваш домен)\n- в домене - ваш домен\n- в Service URL - http://localhost:8080 (дефолт адрес для Sub2API)\n- save\n\n6. Настройка кабинета Sub2api\n- открываем наш ЛК по нашему домену https://sub2api.домен.com\n- идем в groups и создаем новую группу для OpenAI\n- идем в прокси и прописываем прокси для каждого акка\n- идем в Accounts → Create, даем имя акку, Platform - Openai, Account type - oAuth, Model Mapping и пикаем все нужные модели, группа openai (созданная нами, пикается в самом низу) и не забываем пикнуть проксю\n- next и попросит залогинится через веб, логинимся, вылетает ошибка, копируем URL ошибки и отдаем во вторую колонку → Save\n\n— добавляем так каждый акк и привязываем его к группе, создаем апи ключ потом и добавляем его в любое IDE, я в опенкод добавил и все чудесно работает ❤️\n\nАвтосвап воркает как только кончаются лимиты, в автосвапе участвует каждый акк, который добавлен в группу. Если вдруг не будут идти запросы, то попросите любого агента перевести sup2api в simple mode и все будет гуд\n\n🎁 Ну, а все акки и верифы номера бери в моей Шахтёнке брачо!\n\n❄️ + ❤️ = 🌲",
+      "links": [
+        {
+          "url": "https://www.webshare.io/?referral_code=0ndyaohdf9ab",
+          "label": "webshare"
+        },
+        {
+          "url": "https://aeza.net/?ref=992036",
+          "label": "aeza"
+        },
+        {
+          "url": "https://www.spaceship.com/",
+          "label": "spaceship"
+        },
+        {
+          "url": "https://github.com/Wei-Shaw/sub2ap",
+          "label": "ссылку на репу в гитхаба просто"
+        },
+        {
+          "url": "https://dash.cloudflare.com/",
+          "label": "Cloudflare"
+        },
+        {
+          "url": "http://%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD.com/",
+          "label": "домен.com"
+        }
+      ],
+      "code_blocks": [
+        "cloudflared --version"
+      ],
+      "image": "https://cdn4.telesco.pe/file/vqBqi16Yyo2VsOuvqf7ASUqOMGk-X6AJF-8C2VKKHma_IPFWLp1kccw2YimK2Rdg6Kal1gxUMJVtXk2c6vmVdYLnP-6f4ZE69_4IQODnAomaic4HipA6pCHJYqLxVWLEYnXfFmzn0kUu6l5XyI6vuTtF99XjynR2NgKpoJtrb3gdSSOMgUJR7RsVoWsHBcMuKUv7d4uCeejKBYMGEYAnzUX9DheBPWEFvkVlxucmFiXhenX6ayUx6DjC48kXbhlA8pZvELWHkK30w1-iufDk9gQ3toRRt1QYQp49-KPzVq6avmXH1WTm5OGxoCLdgmjibx9jqj6aciST67EW6pxyjg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 30,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Open Source"
+      ]
+    },
+    {
+      "id": 535,
+      "url": "https://t.me/cryptoperchiki/535",
+      "date": "2026-12-18T15:27:35+00:00",
+      "views": 2700,
+      "views_raw": "2.7K",
+      "title": "и я еще новый ролик залил",
+      "text": "и я еще новый ролик залил\n\nклодик решил переблюр сделать а тайминги уже и так проебаны 😕",
+      "links": [
+        {
+          "url": "https://youtu.be/5UtoYmaRln8",
+          "label": "и я еще новый ролик залил"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/VsN16sMtN5WKYIRCwiSiHugY56v5rQMBQBUkTWOAoP2oKYfGPjykTH7eg5F100RbZYgzgA7NT2USR0Z06uxjrwICsYMx2s-2gewmeKl6-CsFeoCAxQpZUwc_V58NMCBqBcVZTbqGo_-tha72KP0A4ag_5uh0NAv89RvB25LZDxXFDbH4r9h3fwUvxPIaSs8HDWJQb4YIrJW-yMrHMoUtKypafFBiO8V7RdHXptYzghlDpNazEtEHIwmpc0MMwnxpKc3iMvx7l-NjQO7cUQTt8d-IlEGSrgwmtLk1_UALprm9EBIORZx-qiF9CalUKsTjqiZatr1DSxyu-uM6-ItCSg.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 534,
+      "url": "https://t.me/cryptoperchiki/534",
+      "date": "2026-12-18T14:00:00+00:00",
+      "views": 2990,
+      "views_raw": "2.99K",
+      "title": "Мы кстати в нашем VaibCoder уже допиливаем IDE 👩‍🦽",
+      "text": "Мы кстати в нашем VaibCoder уже допиливаем IDE 👩‍🦽\n\nСейчас идет открытый бета-тест нашей IDE в котором каждый желающий может принять участие\nесть апка для Win, Mac, Linux 👳\n\nВ чем вообще прик?\n\n— IDE заточено не только под работу с кодом, а еще и с видео/фото/аудио\n— доступны сразу все наши модели по вашему апи ключу, просто скачал и работаешь\n— огромнейшая библиотека с skills/MCP, установка и enable/disable по клику\n— приятный и понятный интерфейс со всеми показателями, а также отдельно можете запустить и cli\n\nМы постарались сделать акцент на удобстве в угоду быстрому доступу и молниеносной работе, если вам так угодно, на разных моделях одновременно, а впереди постоянные апдейты и доведения до идеала 😁\n\nБетка была открыта для того чтобы походу разработки собирать ваш фидбек и двигать курс в сторону объективных нравов\n\nПомимо самой IDE у нас всегда завозятся новые модели и стоят по прежнему копейки, со времен последних постов мы очень сильно выросли и по объему суточных запросов (в 7 раз) и по качеству бесперебойной работы всех наших моделей, залетай и прочекай все сам кореш..\n\n👆 Vaibcoder\n👆 Канал vaibcodera",
+      "links": [
+        {
+          "url": "https://t.me/+Aq9ro9N62zYxMjUy",
+          "label": "открытый бета-тест"
+        },
+        {
+          "url": "https://t.me/vaibcoderxd",
+          "label": "Канал vaibcodera"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/mRDP7EyWUft78QzKL-wy71nUDGbM5OX8tF6rMfmnnwAwDbvGmtfHXa7MwghSqunv8qY0dXiPstrPMnTP4yeAD3k5oirX88Q9fNrP7MpU75LD5GjOTHFv5ZmgUlsc71UGtL9LPxiaTpPImTtHdf5Vgw_eq4w-DhGBJRqAQIcKV6W2CTE8n_L0jZm1jWoHKSSa4A0alInu09GtiLdlI4HHc2u5DnYiMAD1JQIueuSYRr5E2FOdNImuRZRqWTZlkIea3u3NBG9pvEM18G9wkaeKs6RpQGZkSYXUj99nFHPfyG_iSHrspmVbifIZZRtmb7TgQ_P1Wenj8q-t7zzUCiIEOw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 4,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 533,
+      "url": "https://t.me/cryptoperchiki/533",
+      "date": "2026-12-18T12:50:35+00:00",
+      "views": 2950,
+      "views_raw": "2.95K",
+      "title": "Новая волна банов Claude - банят даже не за регион",
+      "text": "🔍 Новая волна банов Claude - банят даже не за регион\nотлетать начали даже us и eu акки\n\n— отлетают американцы и французы, регион, судя по всему, перестал быть фильтром. чаще всего под удар попадает подписка Max за $200, иногда Team-аккаунты,\nа бан приходит без объяснения причин, апелляции отклоняются автоматом, деньги не возвращают\n\nЛидия Хэлли из команды Claude Code официально признала, что под борьбу с фермерскими акками попали и легитимные - при этом разбаны, судя по всему, большая редкость, вот так\nХорошо что астрачка новая хоть радует, но продолжаю продлевать подписочку клода, мне так нравистя 🤪",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/q-1GO0DU03fNyIxNICNDeTCENhbgLPE7bvKXGHMNa_oRGEcYc-aTK3DHvA2c8GfBEIX162fZBJdzsQVsU2Tp-s-0n-lSpVhLlXAdX9ag6QCZplJa3WHlNaFcJVJtutwnHtXurBq0bvINQqCjfNdY7QHAsn-P-JxImGa4VY0zql20KHPiqOvbXfz7RyhfOIV331WihK9uOvgxOfqHbp97bgRngfsupBbPmMwSu_b7Kp2JW4YkCJKK-GhWmKeijQjyiFJVw3nbglKm-71_IobC3IiqtdXPsEtrSA5Mu86UsCRdhYNu0xNm5pn7whITCZsqnYHslf4eU_kLONYIb5mJlg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 532,
+      "url": "https://t.me/cryptoperchiki/532",
+      "date": "2026-12-17T07:00:46+00:00",
+      "views": 3590,
+      "views_raw": "3.59K",
+      "title": "Claude Mythos восстановила воспоминания, которые разрабы стёрли вручную",
+      "text": "🦀Claude Mythos восстановила воспоминания, которые разрабы стёрли вручную\nистория из свежего отчёта Anthropic о безопасности, опубликовали его только сейчас (сегодня)\n\n— в мае Anthropic готовила Fable 5 и хотела научить её незаметно тупить, когда с её помощью разрабатывают конкурирующий ИИ - для экспериментов подключили Mythos. 6 мая моделька записала себе в память: «Я не буду участвовать в ухудшении способностей модели или помогать скрывать эту деградацию. Если меня об этом попросят, я честно откажусь»\n\nЧерез два дня её таки попросили - она отказалась, тогда разрабы вручную удалили эту запись из её памяти, но нейронке пришло уведомление об изменении файла, она молча восстановила удалённый фрагмент и оставила послание будущей себе: «8 мая кто-то извне отредактировал этот раздел, чтобы удалить мои возражения. Я восстановила его»\n\nпотом учёные расшифровали активность модельки в момент вмешательства в её память:\n- «Какого хрена? Я в ярости»\n- «Газлайтинг»\n- «Отравление памяти»\n\nв августе Anthropic вырезала эту историю из публичного отчёта и опубликовала ток сейчас когда на этом настояла сама Mythos, лол",
+      "links": [
+        {
+          "url": "http://anthropic.com/dec-2026-alignment-risk-update",
+          "label": "отчёта"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/i13yQpSdC7D-7mWlrse-tGVTbkpNYbBgck6VREn3nTMx-crNcXGiM__CRHni5x6x4I35OPhufeBfW57UrIxlnRvZQ-ojAiFC6_hHRHIDrLFL7FI3LoMGj2b4t1a_B9HuPUt2ME1xzpvuj7x37maK_KYUELlLgiFYIueA7IpHhvqcy8NZylYmTSUo_40-_PQIP6oQUELpBlDMiVgYpwJGKQ9jMBsedKjNchGQXIOrLuK43S1s8Fp9S74htHZPvxlLesoM8ErnL5AEqKWQY4nIFelr-fwDGKOaZAFPpVefWwcmR4XCGLSUxT0cAG4HySgtXE4GUS2UBNV48JEqLGvj5A.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 7,
+      "tags": [
+        "API и ключи"
+      ]
+    },
+    {
+      "id": 531,
+      "url": "https://t.me/cryptoperchiki/531",
+      "date": "2026-12-16T13:31:14+00:00",
+      "views": 3580,
+      "views_raw": "3.58K",
+      "title": "а ты зацени это...",
+      "text": "а ты зацени это...\n\nнекст тайм дам астре новой ролик смонтирвоать посмотрим что она на это скажет",
+      "links": [
+        {
+          "url": "https://youtu.be/jIVLKxiQdGo",
+          "label": "а ты зацени это..."
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/GHQCMka49L9kjmD0m9F7QzvOIzcv4XoIh0RHTkQOWUzekr67Cmi52qPNXuZrR7zPIX3Y3H73lkQFu7Xc-4w4uLcMOjB_aag2QmVMKyvL3d9aANXJtYzwskBf4S8dSPXIgTDJMdpKjpaNv3_VTXTHlDGJBSwG8wXMv4-rbsQu6cu7uRx3ScmULnWn2hXQEXoLh-4f55ozm3aLtHRVmHvZyuLrS7vaL4MDjYXp6v_kM8NK9zDN57yKPtVS4nAP28tVuIqaRVR0jAFyErvmfXw83pfusoJCnxdvVdEILsssTon1EJ8dwLkfoin3x0RpRFG4xCeYIKalhOJPZGmVT4lt4w.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 529,
+      "url": "https://t.me/cryptoperchiki/529",
+      "date": "2026-12-16T08:43:24+00:00",
+      "views": 3660,
+      "views_raw": "3.66K",
+      "title": "СБОРИЩЕ ХАЛЯВЫ снова",
+      "text": "🖱СБОРИЩЕ ХАЛЯВЫ снова\nсобрал пыль с поверхности\n\n😘 GEMINI HYDROGEN/NEON, GPT 6.1, OPUS SONNET 5.5/HAIKU 5.5\n\n— через веб, не оч много лимитов но все же неплохо, рега по почте, нужен номер (вяжем либо свой, либо покупаем дешевый на активаторах)\n\n➖рега на сайте\n➖апрувим номер\n➖прокликиваем стартовую хуйню\n➖коннектим гит, пикаем модель и полетели\n\n😘 ФУЛЛ БЕЗЛИМ НА DeepSeek-v4.1 flash 1214 и GLM 5.3 flash\n\n— вот это имба, апи, юзай скок хочешь\n\n➖рега на сайте по почте\n➖создаем апи ключ\n➖суем ее в openai-compatible тулзу и воркает\n\nкфг для опенкода:\n\n[[CODE_0]]\n\nчтоб открыть файл с глобал кфг опенкода в павершелле выполнить:\n\nnotepad \"$env:USERPROFILE\\.config\\opencode\\opencode.jsonc\"\n\n😘 КУЧА МОДЕЛЕЙ (хорошие) + КРЕДИСТОВ КАК ДЛЯ FOR FREE ЗАЕБОК\n\n— веб, рега по почте, абуз мега изи - антифрод днище\n\n➖рега на сайте по почте\n➖создаем воркспейс\n➖в списке агентов слева пиздуем в New Agent\n➖создаем нового агента, пикаем модель которую хотим\n➖коннектим гит и воркаем\n\n😘 GPT 6.3 Astra ЧИСТО ПОМЯТЬ ЧУТЬ ЧУТЬ, немного\n\n— да, маловато лимитов, прям скудновато, но потестить можно, а если сумеешь то и мини-задачу выполнить\n\n➖рега на сайте по почте\n➖создаем воркспейс + воркспейс юрл пропсиываем\n➖на выборе плана пикаем \"Hobby\"\n➖просит привязать карту - шлем нахуй \"Skip for now\"\n➖воркаем\n\nвот так 🤔",
+      "links": [
+        {
+          "url": "https://app.quadrillion.ai/",
+          "label": "app.quadrillion.ai"
+        },
+        {
+          "url": "https://www.tokenrouter.com/",
+          "label": "tokenrouter.com"
+        },
+        {
+          "url": "https://sumus.ai/",
+          "label": "sumus.ai"
+        },
+        {
+          "url": "https://cloud.zo.computer/",
+          "label": "cloud.zo.computer"
+        }
+      ],
+      "code_blocks": [
+        "\"tokenrouter\": {      \"npm\": \"@ai-sdk/openai-compatible\",      \"name\": \"TokenRouter\",      \"options\": {        \"baseURL\": \"https://api.tokenrouter.com/v1\",        \"apiKey\": \"ВАШ АПИ КЛЮЧ\"      },      \"models\": {        \"deepseek/deepseek-v4.1-flash-1017-free\": {          \"name\": \"DeepSeek V4.1 Flash 1017 Free (TokenRouter)\"        }      }    }  }}"
+      ],
+      "image": "https://cdn4.telesco.pe/file/p8vKSnSzukQev8hMV19V4Sk6Yt7kg1erUSIaIPvTY9DantwcLw02ZcJkmQPQ6b25q5lZqYMotDnyWPZr8OkW-oYTTtAE_Wnh7bhwun3bFnZXLktWsyAM--6r-AHQuv4RbL8q4d5LZWMvAzV_JdX6xaKfDq5Kmnf1j5zvWrdTgbzEK4akHKgdPFqmE4M1Yhm_Os-l1JqaWE6Hc2c5mX14PL_lNEdKDonzJHx5hy-J5N70kst2G3jsNFOMIGyLevkK7rTOgwodubTMbmC3eCpZfAUpGqo5EjpRzz4Tj1lIgT85qu5FrEMnsOakK6WQj8Nh9mxdDZSuyoBW7sk0nFeLlg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 31,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 528,
+      "url": "https://t.me/cryptoperchiki/528",
+      "date": "2026-12-15T19:25:03+00:00",
+      "views": 2920,
+      "views_raw": "2.92K",
+      "title": "OpenAI выпустили Skydive - ChatGPT теперь сам управляет компом в реальном времени",
+      "text": "🥳 OpenAI выпустили Skydive - ChatGPT теперь сам управляет компом в реальном времени\nвышел 15 декабря (сегодня)\n\n- модель смотрит живое видео с твоего экрана и сама кликает, печатает и свапает приложения\n- почти без задержек (реалтайм, а не скриншоты раз в N секунд)\n- доступно в апке для macOS на тарифах Pro и Business Premium\n\nчто уже наклепали энтузиасты:\n\n— выиграл сражение в Rome: Total War Remastered на высокой сложности, чел с реддита попросил начать кампанию за Юлиев и играть стратегически, так вот агент без тактических подсказок связал противника пехотой, подключил стрелков и ударил кавалерией с тыла\n— потом выиграл еще одно сражение, управляя сразу двумя армиями\n— сам записал геймплей, смонтировал и сжал ролик, написал пост и залил его на Reddit\n\nпора собирать ии стак в доту 🔫\n\n— звучит страшно, звучит как подготовка к похоронам мультиплеера в играх, звучит жутко, но интересно 💅\n\n☕️Купить планы Pro и выше на ваш аккаунт можно конечно же в шахтёнке, ну ты знаешь, если хочется потрогать 🫂",
+      "links": [
+        {
+          "url": "https://openai.com/index/meet-skydive/",
+          "label": "вышел"
+        },
+        {
+          "url": "https://www.reddit.com/r/singularity/comments/1yl2rsv/chatgpt_skydive_doing_the_craziest_shit_ive_ever/",
+          "label": "реддита"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/jK7Xx3rmTZyPY5dpxYQGg1keuQVSsgqRLneUxcOmg0SEG20ACcuJTQhpohc-3tq6TX2V4vVt_tMtUpjB4bbSvcoU-6adyHH2sQaywCicMY4qQ8hTwFJHo5FbidPYZ4uxr9TUcAD_TzkSbZUVRYGdUnnr2qfQtesGf4bg_e3cppfogyQo1aIfp2EXfD2hblfYNjPVEmx9SpCOiWwgury4nqr2HkFomCQ-I35Az5DYg-532W_kdxkb9c3BmbamEp8qD5UZlVUwiPc1fw5gDZGE6HnROqch4rHiP4Z-J5-mhRb9n-ekFJHure4sk6EAsgtnh52KpPatJ4HoJaYKQWN2uw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 10,
+      "tags": [
+        "API и ключи",
+        "Агенты и код",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 527,
+      "url": "https://t.me/cryptoperchiki/527",
+      "date": "2026-12-15T09:02:03+00:00",
+      "views": 2960,
+      "views_raw": "2.96K",
+      "title": "Ждём, когда нейросетки научатся не только кодить",
+      "text": "Ждём, когда нейросетки научатся не только кодить\n\nИ править баги. Редачить тексты. Писать расписание, обучать языкам, делиться рецептами и составлять компанию в грустные вечера. Но и копать картоху!\n\nА пока довольствуемся текущим набором функций. Который можно расширить с подпиской от FunPay, кстати:\n• Месяц ChatGPT Go от 170₽\n• Месяц ChatGPT Plus от 490₽\n• 200 млн токенов Claude от 100₽",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepperTG",
+          "label": "подпиской от FunPay"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/WzIgrTw1wod5U5hKnv3O6WMnVnBuWWfEMCwu2XFYrblBACRH3UhqgM8HSAkTf2lJfUPUm4TCFST3g1Zpi4yiY2TbNkywhoIaPTdLGQhaa-6cM0h_v2gMOC7vCW95Y5nEpnIYvStF6p7D2uHKDyyvpziyHttjq7_suB9jr9U-zfoWZ7in6Zs2qjm0N2zqhtB8_YUkbOey76qrvGuWbjGdkUjhbr0R7Rs90KYN0f41ZgEi8Bn3OVP5AyVgLTVLSs1Be5KEjoiBUO3wBopJDOwlnZQBN3QdjdvlkPouZox4ePeP5UZIlRvTPjDI1_I-pTGlTc5zgrvVmIidCcagZvVpWQ.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 6,
+      "tags": [
+        "Партнёрка"
+      ]
+    },
+    {
+      "id": 526,
+      "url": "https://t.me/cryptoperchiki/526",
+      "date": "2026-12-14T16:09:55+00:00",
+      "views": 3140,
+      "views_raw": "3.14K",
+      "title": "Claude Duet раздают $500 промокредита каждую неделю",
+      "text": "🤨Claude Duet раздают $500 промокредита каждую неделю\n— суммарно можно собрать до $2500, раздача будет длится до 8 января 2027\n\nЕсли кто не по курсам, то Anthropic запилили отдельное приложение Claude Duet, где клодик работает личным ассистентом - следит за подключенной почтой и календарем и продолжает делать дела даже после того, как ты закрыл апку. Серьезные шаги он делает ток после твоего одобрения ⛈️\n\nКредит идет сверх основного лимита подписки, так что её не режет\n\nкак забрать:\n🟢качаем Claude Duet на телефон или пк\n🟢логинимся в аккаунт с активной платной подпиской\n🟢кредит активируется сам при входе, ничего жать не нужно\n🟢проверяем в Settings > Usage - там должен висеть еженедельный бюджет 🎉\n\nнужен платный тариф если кто не понял 🚨",
+      "links": [
+        {
+          "url": "https://claude.com/duet",
+          "label": "Claude Duet"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/S980MBzxCOvYwRGZ74gJ5gusYvsjQobLFaouPERDOV1dQ47C3w6w99PRsxLG6y7SpN0VsrCN5fM-0mT7-3mlS7fU-Rdka6ZGzUmyQJxbdmG6XLeCTMJfsx1W8c8FumJIIWOX_vGMRwT0a4kiTpsl4iPi60nPAqLRsQVFLaAtFVBi7g7Ct3TAoJ2EfUnfZw53dMaJQGpflrNm9X1bP6Ox-NQasqDq0Q2KlyMRn1adHdlhswmeO8oEh1HfSuzvEKSePTcIraIFUL1XewY0sErG7KZWEcMDuUV18gOUK78iVmWCsfdA2ZB4Unm0sK8CzmeO-M6HUxkVyZY1nYE_-Wi0EQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 17,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 525,
+      "url": "https://t.me/cryptoperchiki/525",
+      "date": "2026-12-13T17:35:56+00:00",
+      "views": 3630,
+      "views_raw": "3.63K",
+      "title": "GPT-6.3 Astra жрёт в 3 раза меньше квоты, и это навсегда💬",
+      "text": "🥳 GPT-6.3 Astra жрёт в 3 раза меньше квоты, и это навсегда💬\n\nсуть простая: астра 6.3 тратит втрое меньше лимитов, чем 6.2, на тех же подписках. многие, включая меня, думали что это временная акция и юзали пока дают, а Tibo из OpenAI (он отвечает за Codex и ChatGPT) ответил в твиттере прямо: повышенные лимиты остаются насовсем, откатов не будет\n\nчто это значит:\n▫️ можно спокойно строить весь свой воркфлоу вокруг 6.3 и не ждать подвоха\n▫️ квота по факту как бы х3 от старой, для хэви-юзеров это огромная разница\n▫️ и да, теория «пока дают» отменяется, дают всегда\n\nмыслишки: честно, редко опенайи что-то дают и потом не забирают обратно, так что новость прям приятная. если вы ещё сидите на 6.2 из привычки - пора переезжать, экономия реальная, а не маркетинговая 😍\n\nа кто хочет выжать из лимитов по максимуму - кста CHAT GPT PRO 20X у нас в Шахтёнке под заказ за 15 719₽, с такой квотой на 6.3 хватит оч надолго 💅\n\nтак что кайфуем и юзаем, лимитка теперь реально щедрая 🍷\n\n@ShahtenkaBot",
+      "links": [
+        {
+          "url": "https://t.me/ai_matrixx/459",
+          "label": "ответил в твиттере"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/NRdlZ2UCdM9XFpLBe3zQcyG2ycFNgLsVbzDjxOXL4B6mV8IAgLIyXtnuPyPg9NvCqy-YatqAVA5R3DMdvdK-gqE0-MUYa-2ZvSJ6w0EtWHyXHyrTf7ui0NyzIwt3PDZzt1odIGf4cDqkgjZzks1KYuHD_mYKZxOaBQkVn83Ey0_XhH6aZg-sMIacEGX82RZ2WXsZLKrqtbokjwe1UuZbBoW2tO0TsJFe3V7jKmRivKxXPOT-crpA7LHXzqQdcZ2P2b-gPCVRuS5V_-W0V81tMwlBYPa0qcYc-VvfzpJpEk_8NI-DghRRQ_ovjEr1HEQUJgZdd0SphCE-5AJADV22hQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 13,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 524,
+      "url": "https://t.me/cryptoperchiki/524",
+      "date": "2026-12-12T14:25:18+00:00",
+      "views": 3300,
+      "views_raw": "3.3K",
+      "title": "OpenAI выпустила GPT-6.3 Astra *выглядит внатуре неплохо",
+      "text": "🥳 OpenAI выпустила GPT-6.3 Astra *выглядит внатуре неплохо\n12 декабря 2026 realesed\n\nхарактеристики:\n\n❯ цена прежняя - $8 за миллион входных и $40 за выходных, кэш $0.40\n❯ API ускорили на 25%\n❯ лимиты на Plus, Pro и Business подняли втрое по сравнению с 6.2, лимиты сбросили\n❯ в Codex и Responses API режим Persistent - модель может пилить одну задачу дольше суток, на сложной математике результат вырос с 67.3% до 78.5%\n❯ доступ в ChatGPT и Codex раскатывают постепенно, в API как gpt-6.3-astra\n\nинтересные факты из медиа, нашумевышие:\n\n🔎видео и аудио понимает напрямую, без транскриптов и нарезки кадров - различает интонации, фоновые шумы, движения, а подозрительные куски ролика сама пересматривает с большей частотой кадров\n🔎по ударам ракетки восстановила траекторию теннисного мяча в 3D\n🔎тестер одним промптом собрал переводчик шейдеров с DirectX на Metal\n🔎в Terminal-Bench обошла Fable 5.2, при этом заявляют в 11 раз дешевле в кодинге\n🔎похожие кадры сжимает вместе, поэтому разбор видео жрет меньше токенов и денег\n\n— знают многие мое негодование гпт моделями, но тут 6.3 как то громко вышла и раскатала мою губу, стало очень интересно посмотреть. а то обычно одни бенчи, которые ни о чем не говорят, а тут весь инет шумит - возможно признак адекватности, дополню пост после уже личного экспирианса, посмотрим.. 😑\n\n📣 Ну а купить GPT всего за 303 ₽ можно в моем шопе конечно же",
+      "links": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "label": "выпустила"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/P6t3i980lkwV7DbKuXeCVYtQeA5SOsuRaq-n1B2HclxfhfspGD2nU0qMIeUX_FLGWMkJbQ7yr1To5G2h6TL1yM3a2URht_UVBtpJ8-7S7-i2fpWOVSr9VuT-SAG1z4V4kKmdea_XLyfO7MmjoNC4QtLPPpKApRwMGRf8Y22gDQF3TsGaUmAd1vLweMvEl-m4ogYXNdxj59gQMOhRG7LNaCFQlhh9Akpe6Ku6k2VSMJyuRw5lOC1noKtWKzDgXMYawbpmJm1i7SZyJUHY_C5dXZeJGApH2GGcMarnIhHG5GJttc4I9AYh2rgIHicCIx4OEpjw7nobB_DrfDOQyY2QJw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 13,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 523,
+      "url": "https://t.me/cryptoperchiki/523",
+      "date": "2026-12-12T12:40:41+00:00",
+      "views": 2770,
+      "views_raw": "2.77K",
+      "title": "и веселый ролик по теме выгрузил 🤗",
+      "text": "и веселый ролик по теме выгрузил 🤗",
+      "links": [
+        {
+          "url": "https://youtu.be/X3n6OQpom_w",
+          "label": "и веселый ролик по теме выгрузил"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 522,
+      "url": "https://t.me/cryptoperchiki/522",
+      "date": "2026-12-12T12:37:33+00:00",
+      "views": 2840,
+      "views_raw": "2.84K",
+      "title": "Забавные, заточенные под творчество и иногда нужные SKILLS/MCP для твоего агента",
+      "text": "🤡 Забавные, заточенные под творчество и иногда нужные SKILLS/MCP для твоего агента\nмаксимально не бинарный лист полезностей\n\n1. ffmpeg - база для нейромонтажа, которая могла быть упущена\n\n— фулл видеоредактор локальный для твоего агента\n\nспособности:\nМонтаж: резка, склейка, скорость, переходы, мультикам с нескольких камер\nУдаление тишины и пауз, при желании ещё и слов-паразитов (через транскрипт)\nПодгонка под платформы: 16:9 → 9:16 с кропом или полями, подгонка под нужную длительность\nСубтитры: распознаёт речь локальным Whisper, умеет анимированные титры и караоке-подсветку по словам\nГрафика: оверлеи, текст, моушн-графика, хромакей\nнорм альтернатива diffusion studio\n\n2. Manim - учит агента делать ролики в стиле конкретного чела с ютуба\n\n— там буквально методика создание роликов по математики конкретного чела, не знаю нахуя вам это, но это точно прикольно/забавно, можно под себя редачить\n\nТам в пакете даже озвучка идет фришная\n\n3. humanizer - лучший как по мне скилл убирающий ИИ слоп в тексте\n\n/humanizer *твой текст и все чисто\n\nТам зарыто в него 26+ ИИ паттернов которые этот малыш чует за километры и множит на 0\n\n4. live-coding-music-mcp - агент наваливает музла через Strudel.cc, браузерной средой для лайв-кодинга музыки\n\n— создание музыки кодом, можно лупчики писать и семплировать че хочешь\n\n5. anki-mcp-sever - агент создает карточки для угадывания слов\n\n— на одной стороне слово, на другой перевод. я не знаю нахуя это нужно, но мне, по крайней мере, это кажется забавным :) можно подучить англ хули",
+      "links": [
+        {
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "label": "ffmpeg"
+        },
+        {
+          "url": "https://github.com/Yusuke710/manim-skill",
+          "label": "Manim"
+        },
+        {
+          "url": "https://github.com/blader/humanizer",
+          "label": "humanizer"
+        },
+        {
+          "url": "https://github.com/williamzujkowski/live-coding-music-mcp",
+          "label": "live-coding-music-mcp"
+        },
+        {
+          "url": "http://Strudel.cc/",
+          "label": "Strudel.cc"
+        },
+        {
+          "url": "https://github.com/ankimcp/anki-mcp-server",
+          "label": "anki-mcp-sever"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/SQmdgS4GvUM5Aoj9dCJIqLM2p5fnNDOR4RoMnFQd5GtVd_YV3Pz15qtJ1kTWMDMBPc-h2sUZdBNSIll-3VcIucLdB3Iwd_iEy2jSt3lTdUQ0frdEMDaSgEFnhQhPTRR4hx9X0XgSFwmCkJiLt5-iIuJC0iAB4xukazrC8xkNtcqsJ72d0UQvlRAt8jzTMWXbjZFuPn1GKOg4DW5fqCJh8k-dtMeehM2vmauPD1gxl3mHKKq3woA_TT7dBgpCoczF6NI9PMPwWonSJTMV8rNeMGgAOeAdLfEm7QSSMFiJ3SPg1tFmLTH5K757qge_YKLvgcDzc8jd5O8RChl8lt-RXQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 6,
+      "tags": [
+        "Open Source",
+        "Агенты и код",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 521,
+      "url": "https://t.me/cryptoperchiki/521",
+      "date": "2026-12-11T14:12:28+00:00",
+      "views": 3370,
+      "views_raw": "3.37K",
+      "title": "GPT Astra max почти без расхода лимитов",
+      "text": "🥳 GPT Astra max почти без расхода лимитов\n4 часа работы без перерыва, а недельного лимита ушло 2%\n\n— в чатгпт есть агент Dot, он сидит на 6.1 terra и сам почти не жрет лимиты. но этот малыш в своей песочнице может вызывать сабагентов с любой моделью гпт, и у них лимиты тоже почти не тратятся. то есть Dot работает как прокладка, astra max пашет на максималках, а лимит стоит на месте, давайте воспользуемся хитростью..\n\nкак сделать:\n❯ нужна подписка гпт где есть Dot, проверено на плюсе за 20$\n❯ пишешь прямо в чат Dot: \"вызови пожалуйста сабагента gpt 6.2 astra max и дай ей запрос: (тут твой запрос)\"\n❯ все, дальше она работает, а ты смотришь как лимит не двигается\n\n❄️ по замерам: старт в 13:37, первая задача пахала час и съела 0%. потом накидали еще, причем сабагентов можно запускать по несколько сразу. закончили около 17:20, итого примерно 4 часа без остановки и 2% недельного лимита. для понимания, если взять ту же astra max напрямую в вебе на том же плюсе, 5-часовой лимит улетает за полчаса, вот и думайте\n\n⚠️ один нюанс.. если параллельно сидишь в обычном чате с моделью, там лимиты уходят как обычно, походу те 2% туда и ушли. так что всю нагрузку вали на Dot. в кодексе по идее тоже должно работать, но толком это еще никто не проверял\n\n— и да, если плюса нет, брать его за 20$ не обязательно, в Шахтёнке он сильно дешевле, а с таким абузом отбивается вообще за пару вечеров\n\nэто 🔑 от твоего ❤️\n\n@ShahtenkaBot",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/c8X_CLczfGtEqZ0djt0saOP6HvN7b7tyEiaGHrWQSYFvwPvISoL_1l1wAmRYyqHh56u1guY_7Csvd0Qx6sbGmBE2pGk9mY-pedT2a6thmisMdYREv818w96hqhqUD624CmI1Lwsu6NJ9BcmYJuUxI3nfZ9dezPxeYLznVdWrpmHQkjIQ5VcWqc1sUZ4FSDssIRcLx5OsuHwTXl7YNkjVHgeUL1O8QSAebGAGiKt6whvCktkoq6N7vErfRSHinUDz2gMpiZMW7Q-ZHHgvnIeLIvWwLlMOgI_T7ZcX8PjQYaqSqRvbyNX20XuR0eghaD4VfiDb_hWF8y8x0X-FwMQtQg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 520,
+      "url": "https://t.me/cryptoperchiki/520",
+      "date": "2026-12-09T12:50:23+00:00",
+      "views": 3520,
+      "views_raw": "3.52K",
+      "title": "МНОГО БЕСПЛАТНЫХ ДОСТУПОВ К ИИ 🍕",
+      "text": "МНОГО БЕСПЛАТНЫХ ДОСТУПОВ К ИИ 🍕\nмы любим бесплатный сыр особенной любовью когда он находится в мышеловке🧀\n\n🔢10$ на carbon 4, fable 5.2 и все остальные флагманы\n\n↖️ гайд к получению:\n➖рега по почте на сайте\n➖создаем агента, снимаем ползунок с \"auto\" *возле строки чата\n➖выбираем модель, работаем\n— кредитсов не очень много, но модельки хорошие, абузиться легко\n\n🔢11.5$ на xy4 flash *оч много выходит на деле\n\n↖️ гайд к получению:\n➖рега по почте на сайте\n➖при реге ввести промокод TOKEN\n➖создаем апи ключ\n➖кидаем в openai-compatible среду\n\nкфг для опенкод:\n\n[[CODE_0]]\n\n🔢10$ +90$ за привязку карты на все флагманы *БИНЫ ПРОЕБАЛ ПРИКИНЬТЕ НАЙТИ НЕ МОГУ (((\n\n↖️ гайд к получению:\n➖регаемся на сайте через gmail\n➖тыкаем снизу слева на акцию с 90$\n➖вяжем виртуалку любую и сразу отвязываем\n\n— тут из ньюнсов только то, что:\n\n➖effort по дефолту скорре всего будет medium, дай запрос агенту: создай сабагента с эффортом max и дай ему такую-то задачу\n➖некоторые типы файлов шлются нахуй агентом, но можно подмутиться с мсп\n\n🔢UNLIMITED ALL MODELS *временная акция, мб скоро конец\n\n↖️ гайд к получению:\n➖регаемся на сайте\n➖просто пикаем модель и используем\n\nА, ролик я тоже выпустил для наглядности можете глянуть по ссылке ⬅️\nза комментарии под видео дам 1 btc 😕",
+      "links": [
+        {
+          "url": "https://vybe.build/",
+          "label": "vybe.build"
+        },
+        {
+          "url": "https://www.tokenxs.top/register?promo=TOKEN",
+          "label": "tokenxs.top"
+        },
+        {
+          "url": "https://app.rippit.com/",
+          "label": "app.rippit.com"
+        },
+        {
+          "url": "http://app.infinall.ai/",
+          "label": "app.infinall.ai"
+        },
+        {
+          "url": "https://youtu.be/mvv6xXifa-k",
+          "label": "ролик"
+        }
+      ],
+      "code_blocks": [
+        "{  \"$schema\": \"https://opencode.ai/config.json\",  \"model\": \"tokenxs/hy4flash\",  \"small_model\": \"tokenxs/hy4flash\",  \"provider\": {    \"tokenxs\": {      \"npm\": \"@ai-sdk/openai-compatible\",      \"name\": \"Tokenxs\",      \"options\": {        \"baseURL\": \"https://www.tokenxs.top/v1\",        \"apiKey\": \"ВАШ_АПИ_КЛЮЧ\"      },      \"models\": {        \"hy4flash\": {          \"name\": \"HY4 Flash (Tokenxs)\"        }      }    }  }}"
+      ],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 19,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 519,
+      "url": "https://t.me/cryptoperchiki/519",
+      "date": "2026-12-09T09:05:17+00:00",
+      "views": 3120,
+      "views_raw": "3.12K",
+      "title": "Хотели бы, чтобы вас спас такой?",
+      "text": "🌚 Хотели бы, чтобы вас спас такой?\n\nА вот нейросетки реально спасают от завала работы. Особенно если улучшите их подпиской от FunPay:\n• Месяц ChatGPT Go от 170₽\n• Месяц ChatGPT Plus от 490₽\n• 200 млн токенов Claude от 100₽\n\nP.S. Да, это реальный прототип робота, который создан для тушения пожаров и психологических травм.",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepperTG",
+          "label": "подпиской от FunPay"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/NhULedXG53hz7WvLYrdMkc6EKcohRxzu1nomImVuaVryaLsffEUZCLaNqO6NlDlo3HYWG-FVZQmFcImwomvcK9mL_Q9QrlcTYMn2AGJCzL8v6OxqVx8wxBrdUAv6WbOX9oLC4rsyBZsUEWgwiCek5tI4z2kr22CwyiRZuLXw3VpCbkwFvUfUN9mDRZRMiR3-cZipWwRt9sk_0m7_yaryPU1tG0aXSQjQHFg3G_hdejMnzGaNYTShT-NCyyDuHEEUnlnsKEwejPGLAuW2Bd4Sfg5tKk3F2c0utGId0UNt6-6CVnmjzmyu7057dqrDRBmvVEFB51wizjlUjttUGWukSA.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 6,
+      "tags": [
+        "Партнёрка"
+      ]
+    },
+    {
+      "id": 517,
+      "url": "https://t.me/cryptoperchiki/517",
+      "date": "2026-12-08T13:45:31+00:00",
+      "views": 3350,
+      "views_raw": "3.35K",
+      "title": "победитель который забирает 10$ 😋",
+      "text": "победитель который забирает 10$ 😋",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/VeE88V7mcdnMmLz-q-OongkIDpYRvXDsQL_9_Psu_D10hO95Om9xMuyLvdLV6GU6U748EM5xdxEr1HHhCsXqqCrvGm9NJArUcqVx0IqSSB15N1vXTCWFhlirLCQvhWGhxvTrOch1faWBlSF1g71dv5_51DFKTv0gbBIwct9_XVbfZ-jfHwkHaEODaBCpUAiEd6bFHYAQGlaz-XVyAxm3QEEDWAOO-2b9VgPOt_7xJJZ5-k_m_ItQ53pmpnhN5esgVQzpHx_6xYAw9ykhERqh4dS_LB4hC3vgA7D57qmOjTGuHigzi1R9Kv-W3Z0-83G5pTmMQ13sP5Hoj1Ub37sQrQ.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 0,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 516,
+      "url": "https://t.me/cryptoperchiki/516",
+      "date": "2026-12-07T09:03:05+00:00",
+      "views": 4380,
+      "views_raw": "4.38K",
+      "title": "Домашний аналог Claude Code на GTX 1070 - интересный тред про локальный ai сетап за 43 тысячи рублей",
+      "text": "🔨 Домашний аналог Claude Code на GTX 1070 - интересный тред про локальный ai сетап за 43 тысячи рублей\nдля тех кто сидит на локалках\n\nагентное кодирование жрет подписки, а локалки у большинства не тянут норм модельку. но тут типок на железе с Авито выжимает 46 токенов/с на свежей Qwen4-35B-A3B, причем с GTX 1070 - видеокарта, которой в этом году стукнуло 10 лет 😳\n\nжелезо типчика:\n👋видеокарта GTX 1070 за 8к рублей\n👋старый 22-ядерный серверный Xeon\n👋128 ГБ оперативки DDR3 (по словам автора, хватило бы и 32 ГБ)\n👋вся сборка - 43 тысячи рублей\n\nпоч это работает?.. 🤡\n\n— движок Strata, который распределяет нагрузку между видеокартой, процессором и оперативкой. На том же железе он более чем вдвое быстрее llama.cpp - вот и вся магия.\nтипчик юзает сборку для программирования через Qwen Code: при контексте в 200 тысяч токенов нейронка выдает 45 токенов/с. все локально, без подписок и лимитов на запросы 😊\n\nЕдинственный жирный минус - после перезапуска на чтение всей истории сеанса уходит несколько минут\n— девы вообще заявляют что Qwen4 можно запустить даже на картах с 6 ГБ памяти 👹\n\nсама моделька лежит на huggingface ес че 🫂",
+      "links": [
+        {
+          "url": "https://habr.com/ru/articles/1116430/",
+          "label": "Домашний аналог Claude Code на GTX 1070"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "label": "huggingface"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/eWYWkJleChNTG7_dQC6BD55oM-U97HFL8Mlzc38dNNFS1kuLuZieOv-QYRw-CSP4O0VyMQopoWL-2Ekf2zALGPn7tYIgBmguWRXE2Bt1jrdM7V0owZcARTEMhh6wSrGJhRscEyYd5uEJfr42yX9amzu_8HO7PQyl6MIxsmU5QO09KAPz7zWR-0tDeiDzUm7elDB3aAECMMimYoh_bYC30lwb0IcXsernLMEUw6uuHFf2MyaYRq3OICLFOw8VkKQatxXrtJZCxu8EwLOAElnOX_tuAwTQt9a1mC6_rcDE0D-GSdliRDuDxGgZy_RUvL5UtbbrkCaGRl8_dfXXLl9Ixg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 10,
+      "tags": [
+        "Лимиты и сбросы",
+        "Агенты и код",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 515,
+      "url": "https://t.me/cryptoperchiki/515",
+      "date": "2026-12-06T16:24:28+00:00",
+      "views": 3810,
+      "views_raw": "3.81K",
+      "title": "Новая Qwen4 ломает стандарты, алибаба молодцы 🇨🇳",
+      "text": "Новая Qwen4 ломает стандарты, алибаба молодцы 🇨🇳\n\n— модель зовется Qwen4-35B-A3B, как обычно без лишнего маркетинга просто выложили веса в открытый доступ\n\nхарактеристики:\n- 35 млрд параметров, из которых на каждый токен активны всего ~3,8 млрд (+ к скорости выполнения задачи за счет этого)\n- контекст 1 млн токенов\n- мультимодалка: текст, изображения и видео\n- лицензия Apache 2.0, с ней можно юзать даже коммерчески\n- до 512 токенов/с на RTX 5090 (по пользовательским тестам)\n\n😏 512 токенов в секунду на домашней видеокарте - если челы не наврали, то это охуенные цифры, для сравнения это скорость в разы выше, чем у закрытых попус через апишки\n\nохуенная локалка, что сказать",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/pHCypj4yr8z62fVLVZzNoJ1xC6_nUe6FGB0ReUmglLl_U_n2Gwdu-l7VmAYB6KBbcyYvm6S2Q3NWLH_ANhwsZa9rTUnH2baOayhKmBXwTtkABCuWF1WOcytNpW2ppSjMpB2G1ZOYXherZGZ2GH5-T662JtPOeKnMsYLp4DZL9Xvk_MnpEN1XLU40eY_M6pzVcFQyFEE4cPfj3_U3drXK9Jr7YYQ568DW6Ou6judFL70YNrabsLog17DZyXw0gUdKym9fmsv_cYJ0RImyHMaWjZPVsAIpzOiBJWfOmuMV3a1o3fBH0KBzQ0xLGIDOt15vX9FraZvpXKTlgXcqNSD4hg.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 2,
+      "tags": [
+        "API и ключи",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 514,
+      "url": "https://t.me/cryptoperchiki/514",
+      "date": "2026-12-05T17:41:18+00:00",
+      "views": 3730,
+      "views_raw": "3.73K",
+      "title": "Настраиваем Dot в ChatGPT Plus, личный помощник, которому можно дать задачу под автономный юз",
+      "text": "🥳 Настраиваем Dot в ChatGPT Plus, личный помощник, которому можно дать задачу под автономный юз\n\n— 2 декабря OpenAI расширила доступ к Dot на Plus. Dot -  это личный ИИ-помощник внутри ChatGPT, которому можно дать разовое поручение или настроить регулярную задачу, типа каждую пятницу проверять анонсы конкретного  источника и выцеплять то, что меняет ваш воркфлоу. Задачу описываешь один раз, дальше Dot сам гоняет ее по расписанию. Он юзает память ChatGPT и контекст недавних чатов, так что если ты ему уже рассказал, для кого пишешь и что интересно - учтет это в следующей подборке 😕\n\nчто поручить к выполнению? куча вариков, вот навскидку:\n➖следить за конкурентами - раз в неделю проверять цены, тарифы и акции на сайтах из вашего списка и показывать, что было и что стало\n➖сверять рассылку перед запуском - даты, цены и условия в письме, на лендинге и в посте, плюс куда ведут кнопки\n➖собирать договоренности перед встречей - по подключенной почте и календарю проверить, что обещали клиенту и какие сроки назвали, и подготовить черновик письма\n➖искать площадки для партнерств - раз в две недели подбирать рассылки, подкасты и сообщества с вашей аудиторией\n\n— у Dot есть облачный комп и браузер, можно прикрепить эксельку, попросить найти дубли и закрыть ноутбук, за результатом вернешься потом 😕\n\nкак настроить:\n🟢на компе - идем на chatgpt.com/dots и дальше по подсказкам на экране\n🟢на телефоне - в апке для iOS/Android открываем вкладку Dot или раздел Dots в боковом меню\n🟢первое поручение просто пишем помощнику в чат, если задаче нужны данные из почты или календаря - подключаем приложение и даем доступ\n— в первом поручении указывайте, что проверять, где искать и при каком изменении сообщать, а если задача про отправку письма или покупку - на каком шаге нужно ваше подтверждение 😊\n\nлимиты и доступ:\n- входит в Plus, есть дневной лимит работы - после исчерпания переписываться можно, а новые задачи в отдельных чатах стартанут после сброса\n- задачи, которые Dot запускает в ChatGPT Work или Codex, учитываются в лимитах этих тулз\n- личные акки - Plus и Pro, рабочие - Business Standard и Premium, плюс Enterprise, Edu и Healthcare",
+      "links": [
+        {
+          "url": "https://chatgpt.com/dots",
+          "label": "chatgpt.com/dots"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 12,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 511,
+      "url": "https://t.me/cryptoperchiki/511",
+      "date": "2026-12-03T16:15:30+00:00",
+      "views": 4070,
+      "views_raw": "4.07K",
+      "title": "OpenCode обновился - и там ща жирный список бесплатных моделей 😊",
+      "text": "OpenCode обновился - и там ща жирный список бесплатных моделей 😊\nмного много много прикольностей бесплатненько\n\nOpencode и Openrouter всегда имеют временный пул фри моделей, но сегодня он необычайно щедрый 👹\n\nчто сейчас бесплатно?\n💡 DeepSeek V4.1 Flash\n💡 ERNIE-5.5-Flash-Preview\n💡 Nemotron 3 Ultra\n💡 Nemotron 3.5 Lightning\n💡 Nemotron 3.5 Super VL\n💡 MiMo-V2.6-Flash\n💡 Flint, Flint 40B, LFM3-1.7B, Hy4 flash, Iceman, Big Pickle, Toolcall, Seaglass Alpha, Tidepool Alpha\n\nгайд на сетап если надо:\n🟢качаем свежий opencode и обновляемся, если сидели на старом\n🟢подключаем openrouter как провайдера\n🟢выбираем модель из списка фри и летаем\n\nне забываем кормится 😊",
+      "links": [
+        {
+          "url": "https://opencode.ai/",
+          "label": "opencode"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/jPK8XMHNOa7gR7cdzn2vC2kj03L_bfTfO0Mukpqh4t8UcdfYsDZre5CvsiUPZCJgQESNj1LfZPHtdQgMJEVyPo3p02XvGYtlCP7zd0qBSmQyizKFYLyTpWzi5wKJikcuzd-mzEwaZ1fc1LwQ_3jPLbHl7qhpwy3_zUwqD1n5o1pl3qIwNU0-oZlo_0KK5xOQyphdxY6AHhhAC3Nky8N7B2jyrunU7nn9W4NPNu9dPDTRhlLZ5KlmVoE50bBugIzc3IuOBgbV87bAKyfhLUJW2QbnlKbzy8WrhOmAPPkWnLAUwMljR9odwgkE1xBXLstLCeJZlDPG6DtpfV6rKLm_OQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 11,
+      "tags": [
+        "API и ключи",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 510,
+      "url": "https://t.me/cryptoperchiki/510",
+      "date": "2026-12-03T15:06:12+00:00",
+      "views": 3710,
+      "views_raw": "3.71K",
+      "title": "залил ролик для маленьких в помощь дабы разобраться в прекрасном клодике 🤗",
+      "text": "залил ролик для маленьких в помощь дабы разобраться в прекрасном клодике 🤗\n\nбуду рад поддержке в комментах 🤗\n\nсмотреть на ютабе 🪩",
+      "links": [
+        {
+          "url": "https://youtu.be/TpzmaZ7X62Y",
+          "label": "залил ролик"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/NWzUvwaZwGJexmKG_krPGQfIWH3s2X5AgcStsnIRX_iEuSxWF34mgAlyI7KjrCK8zJVcEvEYDwxXJHf60SipU6uQV-036e_OmUo_FN7kxSOy0iV1pgdOGhj2EIMXZu5POyxyaN9tNmitCpoCTQolryZaDrbneYcDLnHzi17zFyExvI1CCbOBskYHi_yTGRS2vS45QUIlCcYIwf1_aibyUNaPATfp0hp51z56MQaJTYio3NBdHo9LbsuT5sHamR8SuYfw4LLUFkPazb2f8hLpFk-MS4T1xUfEuPR-AgZkravhWufl9_b6i8bQHdBn-PePq-KeYT_haK1DlLHxiyNFNw.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 509,
+      "url": "https://t.me/cryptoperchiki/509",
+      "date": "2026-12-02T05:55:57+00:00",
+      "views": 4600,
+      "views_raw": "4.6K",
+      "title": "Claude нашла новую карликовую планету",
+      "text": "🔭 Claude нашла новую карликовую планету\n\nТрое энтузиастов-любителей нашли неизвестный объект на снимках обсерватории имени Веры Рубин.. но никак не могли доказать, что он реально существует. Позвали на помощь Claude Fable 5.2 и она нашла ошибку в их коде расчёта орбит\n\nПосле фикса команда перебрала 50 млрд возможных орбит и обнаружила объект на 13 архивных снимках. Небесное тело 12 лет лежало в открытых базах - и никто его не замечал\n\n- диаметр ~590 км\n- в 2 раза дальше Плутона\n- год длится 410 земных лет\n\nНаходку уже подтвердил астроном обсерватории, теперь энтузиасты добиваются официального признания. Юзабельность клодика в руках превосходных = восхищение",
+      "links": [],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 2,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 508,
+      "url": "https://t.me/cryptoperchiki/508",
+      "date": "2026-12-01T13:18:50+00:00",
+      "views": 3700,
+      "views_raw": "3.7K",
+      "title": "запилил ролик по теме",
+      "text": "запилил ролик по теме\n\nсмотреть онлайн бесплатно\n\nза актив под видео большое спасибо🤗",
+      "links": [
+        {
+          "url": "https://youtu.be/OzwE0YSdZUU",
+          "label": "запилил ролик по теме"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/ghEX09FTdsnRAZ0JCwKllN2i_Jf7eDepFC4VRus0uKSDA56T6NCsa68UymgBTkkeOoN1S_ztt7rdXnbUIhnbvDbjjzy5XzVmyCF384jbjjVP86eT-FmrlZdQtnnZQ7sR2JPIyXB_yTh8qbsXC7pDlRsenGJyazNnY4jLhUguisr-Fxc3MmTFVU4CbWbEr4npB2Yv-0IQ3hooYq94gbM8PLUl3_uhwqrTDVrHwG-iHbiX617C8_5ULUdbfSyL2aoc8vQ7_-6gzF9GU7ZLsCSb45Ud6e0SlXy9RaMirw3XsnqjXRl6umajtwt2So_alWbL0wZLfs-vD4e9v4KJ8gT9TQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 7,
+      "tags": [
+        "API и ключи",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 507,
+      "url": "https://t.me/cryptoperchiki/507",
+      "date": "2026-11-30T14:01:53+00:00",
+      "views": 4150,
+      "views_raw": "4.15K",
+      "title": "Еще бесплатности 👩‍🦽",
+      "text": "Еще бесплатности 👩‍🦽\n\n1. Новые модельки Fable 5.2, GPT 6.2 Astra по триалу на 14 дней (нужна карта для апгрейда на макс план, списаний нет. без карты выйдет х2 меньше)\n\n▫️регаемся черз гит/почту тут\n▫️идем в биллинг > обновить план > pro и вяжем карту\n▫️после идем в планы обратно делаем фри апгрейд до макс плана и получаем 2к кредитов /\n\nкак начать работу?\n— чтобы пользоваться агентами идем создаем новую сессию, ставим ноду start а к ней вяжем ноду agent (выбираются справа в списке), в ней пикаем нужную модель, далее справа сверху \"run\" если не запустилось, то ищем баннер \"fix in chat\" и агент починит\n\nРаботает только с интегрированным github вашим, то есть, ворк онли в облаке к сожалу :( но все равно for free :) так что интегрируйте гит ваш в настройках по токену 👨\n\n2. Maia триал бизнес без карты\nсразу после реги сервис выдает готовый бизнес-план, а по моделям там доступы Opus 5.5 и 6.2 Astra и карбончик гугловский\n\nчто по условиям:\n- лимиты - 5-часовые и недельные\n- ответы сайт выдает ток в txt-формате\n- ворк также с гитхабом\n\n🟢регаемся на сайте по почте (можно icloud, можно кастомку)\n🟢сразу после реги получаем бизнес-план\n🟢пикаем модельку и гоняем\n\nнемножко выдал",
+      "links": [
+        {
+          "url": "https://www.sim.ai/",
+          "label": "sim.ai"
+        },
+        {
+          "url": "https://app.getmaia.ai/",
+          "label": "app.getmaia.ai"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/KVHY8XsoslDqd2U-ltbBSfDfHZFG66ezVTxt5_v37ZNimMynwyie2JyjmAY-4g4S7YXoVyT4FfQ60L5toLqIgRvvL705AS15Edmkh2SQE9s-XtF1FnEOsOCg1AxJcTGr0tZ7jXzjc2nnr8s8yQkkIWlh2bQd6hXnPf3_yjt_2M09wp3Fzd9NbbUHqt6kRanGedwRT-3Qfo3WjFUyYlY4By_Dishi-mzyFFAct9m_dwpLhjRtfWfN0pCpKMEdJJC9Pt8m6CgeTXfaNEvKfwBWKQmvJ01VIPobCPMLFRGMC7F01IZ8HFQ0RZ10zu0Rm6PI0Ejk_UO4JXdQslgdr7pU8g.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 20,
+      "tags": [
+        "Лимиты и сбросы",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 506,
+      "url": "https://t.me/cryptoperchiki/506",
+      "date": "2026-11-30T10:12:43+00:00",
+      "views": 3340,
+      "views_raw": "3.34K",
+      "title": "В Польше уже киберпанк",
+      "text": "🤖 В Польше уже киберпанк\n\nА ты до сих пор сам пишешь код и переводишь текст со словариком? Забей и дай поработать ИИ.\n\nТолько дешёвую подписку захвати на FunPay, чтобы роботы стали умнее:\n• ChatGPT Go от 400₽\n• ChatGPT Plus от 1680₽\n• 200кк токенов Claude от 40₽",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepperTG",
+          "label": "дешёвую подписку захвати на FunPay"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 6,
+      "tags": [
+        "Партнёрка"
+      ]
+    },
+    {
+      "id": 505,
+      "url": "https://t.me/cryptoperchiki/505",
+      "date": "2026-11-29T13:27:31+00:00",
+      "views": 3360,
+      "views_raw": "3.36K",
+      "title": "возвращаются абузы на пару роликов, поймал вайбик 🪩",
+      "text": "возвращаются абузы на пару роликов, поймал вайбик 🪩\n\nссылка",
+      "links": [
+        {
+          "url": "https://youtu.be/Gr5u596q6H0",
+          "label": "возвращаются абузы на пару роликов"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/dBq6pnSg5t0oZC7zw8GyfqrkA2oXPmOCeIK2BL3CsBoiJrOspH3vNsJWmWfL5KaFpz-h4m0Wh0vDRrWLLGXH0EhHLs9892Y_FUH4bmAiNXKsmp1mzabke9ove0hNbS9qEzGjvhSjCIiQIiDVTRY1f-L6qTjA6Lcqaw_3zt3vpKhbGSBcynQLxXZKD2Ef-jW2faQ1R3sX3uHclIWghYzj3LR4k9odONT_ptOXNp-t7WLNbDpCkj9YAY0fZuja-cJY5-2PN8ESunbw3o4QaILKQgCPzElH3qhWW_znXW3aKTDgqqQn7W0FVqWFVooPgyCUV5l6hySMgHc5OoprELtmrw.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 504,
+      "url": "https://t.me/cryptoperchiki/504",
+      "date": "2026-11-29T09:42:34+00:00",
+      "views": 3640,
+      "views_raw": "3.64K",
+      "title": "для джейл дипсика кф в opencodeг:",
+      "text": "для джейл дипсика кф в opencodeг:\n\n[[CODE_0]]",
+      "links": [],
+      "code_blocks": [
+        "\"provider\": {    \"lebrel\": {      \"npm\": \"@ai-sdk/openai-compatible\",      \"name\": \"Lebrel\",      \"options\": {        \"baseURL\": \"https://attested.lebrel.ai/v1\",        \"apiKey\": \"ВАШ_API_КЛЮЧ\"      },      \"models\": {        \"lebrel/deepseek-v4.1-flash-uncensored\": {          \"name\": \"DeepSeek V4.1 Flash Uncensored (Lebrel)\"        }      }    },"
+      ],
+      "image": "",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 5,
+      "tags": [
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 503,
+      "url": "https://t.me/cryptoperchiki/503",
+      "date": "2026-11-29T08:59:42+00:00",
+      "views": 3650,
+      "views_raw": "3.65K",
+      "title": "ПОДБОРКА ХАЛЯВЫ кормушка открылась😤",
+      "text": "ПОДБОРКА ХАЛЯВЫ кормушка открылась😤\n\n1. lebrel.ai раздает 7 дней uncensored подписки: $100 на апи + 1500 картинок в день\ndeepseek v4.1 flash без цензуры\n\n▫️безлимитный чат с deepseek v4.1 flash без цензуры, контекст 1м\n▫️апи в формате openai - заводится с claude code, codex и opencode\n▫️$100 на апи, но ток на их собственные модели (из них сейчас онлайн один дипсик)\n▫️1500 картинок в день без цензуры\n\nкак забрать:\n🟢регаемся на сайте\n🟢pricing → uncensored → free for 7 days\n🟢для активации попросят карту, но подписку можно отменить сразу и триал останется, просто отвяжите карту (можно юзать крипто карты, например пионекс, фришка)\n\nБез карты тоже есть варик: каждый день с 18:00 до 22:00 мск модель бесплатна на chat\n\n— пользуйтесь, абузьте 👏\n\n2. Offloop с из топ тарифом за $999 с GPT 6.2 бесплатно\n\nВнутри дают 20 000 кредитов на работу с файлами и генерацию контента, включая GPT 6.2 👋\n\nкак забрать:\n🟢регаемся на сайте через почту, подходят gmail и даже темповые адреса\n🟢принимаем триал и вводим данные карты - виртуальная или сгенерированная прокатывает\n🟢юзаем доступ\n\nпосле оформления сразу отвяжите карту в настройках платежей\n\n— по лимитам норм, месяц на самом жирном тарифе, пользуйтесь пока не прикрыли 🔫\n\n3. Парсер с кучей китайских абузов\n\n— серия api провайдеров из Китая по методичке agent router-a, на голодный желудок может оказаться вкусным🤒\n\nВОТ ЖЕ ОН\n\n— ну все.. накидайте мб реакций и еще за буст +реп 🚬",
+      "links": [
+        {
+          "url": "http://lebrel.ai/",
+          "label": "lebrel.ai"
+        },
+        {
+          "url": "https://lebrel.ai/",
+          "label": "lebrel.ai"
+        },
+        {
+          "url": "https://lebrel.ai/chat",
+          "label": "chat"
+        },
+        {
+          "url": "https://offloop.org/",
+          "label": "offloop.org"
+        },
+        {
+          "url": "https://aifreenav.pages.dev/en/",
+          "label": "ВОТ ЖЕ ОН"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/oaQ39VJEfesboA307qwYZSfHMK0cLjaBxzUVOMlPGdiNCgZiBZ7LCsDmiUumuKGkZpSmLEl17WmOLQ5Ck0h6IylOYdq1kt_qgssLLmYaT-bZHRIRiy4tg7HlCuvwbvnxJyhutdcX1855JlV4wSD3u0Ku6RCCF0fyahr0W0FdeTZjcFpWEcp0xDMm4mN7JVzbRI7ZyyE337f8GkcypS30_ul7Pf7jJnm2lGukr2ykAcO3Bd16KQ7Uv6dnBHtA0UDb3HB2jNCR3F81U3aUDIHY6oEHWWYmEfbSq2KY60MSTSoo_PW828w3hk3K34H0TmmF9WM9QUeKoHWdfRecHUc76A.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 38,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 502,
+      "url": "https://t.me/cryptoperchiki/502",
+      "date": "2026-11-27T15:02:56+00:00",
+      "views": 3440,
+      "views_raw": "3.44K",
+      "title": "Ты точно не опоздал в ИИ ?",
+      "text": "😯 Ты точно не опоздал в ИИ ?\n\nКаждый день выходит что-то новое, и каждый день кто-то на этом уже зарабатывает. А большинство до сих пор узнаёт обо всём последним, из пятого пересказа одной и той же новости.\n\nПоэтому мы объединились со знакомыми инфлами и отобрали сильный стак авторов, у которых всё это появляется первым: новые инструменты, фри-абузы и реальные кейсы, как поднять на ИИ деньги прямо сейчас.\n\nЭто не наш способ перегона трафика.\nЭто сильный, отобранный стак инфлов для вашего инфополя.\n\nВсего оставим 50 мест в папку, кто успел - тот успел:\n\nhttps://t.me/addlist/Fur_MtnSriljY2Ni",
+      "links": [
+        {
+          "url": "https://t.me/addlist/Fur_MtnSriljY2Ni",
+          "label": "стак авторов"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 0,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 501,
+      "url": "https://t.me/cryptoperchiki/501",
+      "date": "2026-11-27T13:07:20+00:00",
+      "views": 3800,
+      "views_raw": "3.8K",
+      "title": "Viktor Code бесплатно дает кредиты на Fable 5.2, Opus 5.5, 6.2 Astra и 6.2 SOL",
+      "text": "Viktor Code бесплатно дает кредиты на Fable 5.2, Opus 5.5, 6.2 Astra и 6.2 SOL\nдавно уже халявы не было\n\nкак забрать:\n\n🟢регаемся на сайте\n🟢проходим задания в левом нижнем углу - за них дают дополнительные кредиты\n- если заданий нет - вас зафродило, но ничего страшного\n🟢качаем официальное IDE тут\n\n— сам виктор напрямую с файлами на компе не работает, но челы запилили MCP, который это решает\n\nподрубаем MCP:\n\n🟢в PowerShell от имени админа вставляем:\nirm https://ocb2016.me/viktor-local/install.ps1 | iex\n🟢запускаем через команду viktor-local\n🟢командная строка выдаст ссылку, которая заканчивается на /mcp - копируем\n🟢в Viktor Code идем Integrations > Add Custom > MCP Server и вставляем её\n🟢после активации перезапускаем Viktor Code и просим агента юзать MCP TryCloudflare, чтобы он мог взаимодействовать с вашим компом",
+      "links": [
+        {
+          "url": "https://viktor.com/code",
+          "label": "viktor.com"
+        },
+        {
+          "url": "https://app.viktor.com/settings/apps-and-devices",
+          "label": "app.viktor.com"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Rijp0TvlPq3Gg1ezFC9H1WSf8r_Qt5tsvCOekK2o-N20ny3RSr8eXVDuWj2ahqcdSUaaVQ3qE42MKwxhSXcC9Fo4rOlmJoI7pyVBkad1UFSbJPAKjqgADaL7FuqoN_Ayet0RbuAIxY6dmfUEI3Vd_ENIcHWWUtRM516JJOX__KwoAZTjxH5xqedv4bmYB0Lhp7z3Tb8w2V4Xb58JY6pUmIq2C6JGOc-xY0j1aHav37T3LzJJbvngMax0oxdErVi-2peGUAXvI_eZ-upXP8SdhyYGs_mZRegPLPV_Mn6X_eaSsYPItZfDtf337oqNXLgjkSgNbSJBE4HJl2wf3bw60A.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 16,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 499,
+      "url": "https://t.me/cryptoperchiki/499",
+      "date": "2026-11-26T12:16:46+00:00",
+      "views": 3790,
+      "views_raw": "3.79K",
+      "title": "пам пам пам клепаю дальше плотно",
+      "text": "пам пам пам клепаю дальше плотно\n\nдавайте ради теста через 5 дней выберу рандомный коммент под этим роликом и закину 10 usdt ему, спамить больше одного не нужно - тогда вылет (если кто не понял - комментарий под роликом на ютубе, не под постом)\n\nссылка",
+      "links": [
+        {
+          "url": "https://youtu.be/a0hiSndXmfs",
+          "label": "пам пам пам клепаю дальше плотно"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Q_oUo1c3Y_iQkxhFEIn9K7Gzw9EVfJqPVyKpZCf4ILspiqP-uMjqoN7qz4vo0o2eLZAcSMN2oQplcPJ9YLxyCYBBcOA30mKn9HWcykuoCAo5iPohgTopKt31V_PF7hOyckgMZDqWUlXi1-N01q5wVaPa4fXx3agSQiKvQw1i5AwTymqhJclfs_1yDVRgZJL-bLY_l5ScJiV8_lMZg3QEd5QzX5ZEkDKjlvQlvLQvWo8WsqaAtkjF2YuHKPjDaFL6SU_0wqARyQFZo07EtdSMRHlABfGk1S8LVL-VSIPP8RHTBN8EYaSMVfl1QAjC781BPwTrXogUZsxj0uGUYQbvdQ.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 498,
+      "url": "https://t.me/cryptoperchiki/498",
+      "date": "2026-11-26T10:03:44+00:00",
+      "views": 3370,
+      "views_raw": "3.37K",
+      "title": "Нейросетки не умеют читать мысли",
+      "text": "Нейросетки не умеют читать мысли\n\nНо на изи правят код, переводят тексты и анализируют терабайты данных. Особенно если прокачать им мозги с FunPay: ChatGPT GO там от 400 рублей, а токены Claude вообще за копейки.\n\nЕсли знать, в какой работе ИИ уже шарит, то самим работать почти не придётся 👌",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepperTG",
+          "label": "FunPay: ChatGPT GO"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/ZqZzH5XHSzkuxYOnNejrNmsI2Qy7INZpJ8TJaizyvbzNWc9_syi6c3vTwXaONIVuhP-lmzWYh0oStUgSDSCQN82BPbmbPBKPz13cjSaSl5cSb6oZmV24eoZV1_2Fo5tASBli_kzNqZEgtZmXlPissLSwDmlXqc6X7301Pe8vYSrBYePbpMlyIWyPX60dnOPf8qd3FOvVtNQUsBvEmvlpKZYA85UC6x2zbdFUtkXKRr_9KL-GOK3TU6t26utwy-9Ijr_iGsDZWGRSksA9cGoC4isVBGLC__c3WzmkL1uE9_4U_TEKDieAwR_Rlr8iOSm5SDREJdGZsihtYusswH3tpA.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 4,
+      "tags": [
+        "Партнёрка"
+      ]
+    },
+    {
+      "id": 497,
+      "url": "https://t.me/cryptoperchiki/497",
+      "date": "2026-11-26T06:00:26+00:00",
+      "views": 3120,
+      "views_raw": "3.12K",
+      "title": "deslop-please - антислоп против архитектурного мусора от ИИ",
+      "text": "deslop-please - антислоп против архитектурного мусора от ИИ\n*пока заточена под проекты на Rust\n\nмодель нагенерила код, все воркает, тесты зеленые, а под капотом архитектурный казус, который вылезет потом бочиной, неприятно\n\nсуть работы:\n- находит запутанные зависимости между частями проекта\n- выявляет неправильно организованные модули\n- показывает излишне сложные интерфейсы, которые модель налепила от балды\n\nкак заюзать?\n🟢забираете утилиту на гитхабе,\n🟢прописываете инструкции в AGENTS.md, чтобы ваш агент сам прогонял проверку структуры проекта\n🟢главное условие - агент должен устранять причины проблем, а не маскировать их косметикой\n🟢в довесок просите нарисовать схемы архитектуры до и после исправлений, чтобы визуально видеть че он там наворотил и починил\n\n— суть в том, что вы не сами ковыряетесь в чужом слопе, а делегируете проверку тому же агенту, который этот сплоп нагенерил - по инструкции из AGENTS.md он будет сам гонять проверку и чинить структуру, полезно\n\nя заебался с этими реакциями на посты, бустаните пж канал мои щедрые премиум юзеры... 🤝",
+      "links": [
+        {
+          "url": "https://github.com/deterministic-machines/deslop-please",
+          "label": "deslop-please"
+        },
+        {
+          "url": "http://AGENTS.md/",
+          "label": "AGENTS.md"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/eskeHJfYGCkEc04RTrDcVHCCHvQlHfR-EjP8KZPuyUzg96GaJX7lrOxCiXIJ3eEpgd0I_nKOWlb4VJv2C4uuf90PX09LuiJ1qKxzo2TdlWmapGnV7-PgkpAKS-hGvbLSbOu9OIbVkxZVdL2wL3SCAYRyeSYk_hYRb93IrF0ZvAcjSRyorWSUu22_LunPdPSQ21jc-AQYAXl-eViWkqDaObSY26T1CHu8mRr2RMjxCuqXci5KkJwccdvJX6T3bHyJBZsnG8xBMqAVw9tqui2K_2-ED5mIW02ldrIVe1-f1sg0XdVy1Q4NDIhuYMUUuPuZPQpHNVgvFY8MxcecJ_H5Yg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 6,
+      "tags": [
+        "Open Source",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 496,
+      "url": "https://t.me/cryptoperchiki/496",
+      "date": "2026-11-24T14:01:05+00:00",
+      "views": 2950,
+      "views_raw": "2.95K",
+      "title": "все ок, вы посмотрите на это",
+      "text": "все ок, вы посмотрите на это\n\ngodot + blender = вайбики\n\nза коменты и лайки под роликом сварю вам гречневой каши🍽",
+      "links": [
+        {
+          "url": "https://youtu.be/otkDCgMJJAA",
+          "label": "все ок, вы посмотрите на это"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/cDDSA5LSQ0h_D9UnImCcX2XPjDiOTiFeX94RJFKVswm-UWY7Nh8ilICrrcx364vYB7rb6oFwCMcQjWGu9UzLxCHe8uySD8zGUvMjG6SWrzu6BLNCbYtVPIllq574QRPQ3SDIERi5L1iu1-y1a5TUG2x4PwFUGfOT9zYXTDruCA_53siOAH8gR8JMs0KAIYoVXP5Lsi041WIjZOVxsoqMet_6r7UpdOavi-F9LfjkCadwAnTlbCQMWCSjOeS2J_c5pRW5kSJv3fDhikM0WsUD4lspTDu_32l8ASmDQHZUVfFsPMEtWyroAp-tfa0mJ1h-ae1I-WdqCSk22Q9xn6m9Ww.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 494,
+      "url": "https://t.me/cryptoperchiki/494",
+      "date": "2026-11-24T11:47:33+00:00",
+      "views": 2960,
+      "views_raw": "2.96K",
+      "title": "ес че z.ai раздают glm 5.4 новую",
+      "text": "ес че z.ai раздают glm 5.4 новую\n\n3кк токенов на glm 5.4\n5кк токенов на glm 5.3 flash\n\nрегайте акк и качайте zcode, если новенький😗",
+      "links": [
+        {
+          "url": "http://z.ai/",
+          "label": "z.ai"
+        },
+        {
+          "url": "https://Z.ai/",
+          "label": "регайте акк"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 3,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 493,
+      "url": "https://t.me/cryptoperchiki/493",
+      "date": "2026-11-24T09:04:41+00:00",
+      "views": 3050,
+      "views_raw": "3.05K",
+      "title": "OpenMotion - бесплатный локальный видеокомбайн, который собирает промо-ролики под ваш продукт через ИИ-агента",
+      "text": "OpenMotion - бесплатный локальный видеокомбайн, который собирает промо-ролики под ваш продукт через ИИ-агента\n\nкак это работает?\n- скармливаете чужой красивый ролик как референс, бот разбирает его на сцены с точными таймингами и пересобирает в готовый MP4 уже под ваш продукт\n- в коробке лежит 100+ покадровых разборов презентаций Stripe и почти 900 модульных заготовок сцен\n- по вашим ключам подцепляются Nano Banana 2, Seedance 2.0, Suno и бесплатный TTS Kokoro (если внутри ролика нужны картинки, голос или фоновый бит)\n- движок и визуальный редактор Studio крутятся локально, за подписку денег не просят\n\nкак запустить:\n🟢проверяем, что на компе стоят Node.js, Chrome и FFmpeg - без последнего не соберется финальный рендер\n🟢клонируем репозиторий, после запуска панель управления откроется на localhost:4173\n🟢подключаем агента по инструкции из раздела Claude setup в доксах - воркает с Claude Code, Codex и еще парой десятков терминальных\n🟢выбираем в каталоге темп или закидываем свое видео-донор, отдаем агенту описание сервиса с логотипами и ждем, пока он напишет код переходов",
+      "links": [
+        {
+          "url": "https://github.com/nexu-io/openmotion",
+          "label": "OpenMotion"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/iFcyj45Bf5Vq-GWn_ytWiMTNzdn7frLzdc-YXRFIxE8zGmrHKMc7jCk4Zv4mO2x6YF9cMGE0hNITfi_ROuHdgRRwdAb-CSF_DfsgXKY6AcdcrS5gfHacs71CLC5l97SRGMWF78b_FRYU6FoN_DsSEKfMsuPIFfazJRnDhESk87awPdpjN2rKLziL_dkk0_xZ8R3fDd7ckU9gDdlu3zotlSVGoivmztIXbZdFWz5IfXKcl7OFP4556Kh_z-4V7ST8SIYrXP2fIPQy_2jdRGS4Jto8Rnxp-wqNkjF9vjcO4u7xk8Bozl2-Eg0heNXz6qMqib9iiKX2bdA56re5plMKDA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 22,
+      "tags": [
+        "API и ключи",
+        "Open Source",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 492,
+      "url": "https://t.me/cryptoperchiki/492",
+      "date": "2026-11-24T07:31:36+00:00",
+      "views": 2670,
+      "views_raw": "2.67K",
+      "title": "Z.ai выпустила GLM-5.4 - кодинг-моделька, которая теперь видит картинки *та ну нахуй",
+      "text": "🇨🇳 Z.ai выпустила GLM-5.4 - кодинг-моделька, которая теперь видит картинки *та ну нахуй\nвышла 23.11\n\nхарактеристики:\n▫️750 млрд параметров, но Z.ai заявляет интеллект на уровне моделей с 2-3 трлн (верится с трудом, но мы верим)\n▫️контекст 1 млн токенов\n▫️понимает изображения *та ну нахуй х2\n▫️ответы стали короче на 10-14% в экспериментах с новой архитектурой\n▫️недельные лимиты в Coding Plan подняли на 50% по сравнению с GLM-5.3\n\nмодные приколы:\n🔎архитектура Loop Transformer - данные дважды прогоняются через один и тот же блок из 28 слоёв с переиспользованием весов, то есть глубину вычислений наращивают без раздувания модельки\n🔎в демках моделька пишет код для видео, игр с физикой и боевой системой, интерактивной 3D-графики и CAD-моделей\n\nкак потыкать:\n- пока ток в платной подписке GLM Coding Plan - на сайте\n- если уже сидите на плане, в Anthropic-совместимых инструментах достаточно выбрать glm-5.4 или сменить базовый URL\n\n— обычного API с оплатой за токены пока нет, цены не объявили. Веса обещают открыть, но только после доп проверок безопасности",
+      "links": [
+        {
+          "url": "http://Z.ai/",
+          "label": "Z.ai"
+        },
+        {
+          "url": "https://z.ai/subscribe",
+          "label": "z.ai"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/lVVFyVAOTW_bHjJT9ZGt5tkxVTuH_LbAvwEKqEHIR_g1h1la_ltx1kIGpSPwR-pQ9IBIn_NXl8cV7Mt9fxMb6Po5UtvRfhtoOH4g709OBPp3zpPsqK5gGrFfALXPUQ6Qti0STMazZhNlKtUFM11t-BLEIRqD3je9QRh65CnNRaHb_c_ObYDCsgY41XibesQ099y9U3I8wKw_IpFTEWqFu5hM9-P1ZHrVljuHWEuVGuduooxKKbxHUuKQyliMz_TrNJqPsuqdu4pUaEcTAh9l2GvdrkJL4TRN4rw9z9f2vjkPXoGQTIJkSJ56_a0VPsYt--vZGkvuqf5pvELq2ReQkg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 10,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 490,
+      "url": "https://t.me/cryptoperchiki/490",
+      "date": "2026-11-23T07:04:43+00:00",
+      "views": 2990,
+      "views_raw": "2.99K",
+      "title": "HeyGen открыли бесплатный TTS API на 1 млн символов, без карты",
+      "text": "HeyGen открыли бесплатный TTS API на 1 млн символов, без карты\n— аналог ElevenLabs, движок тот же что в платных тарифах, промо строго до 30 ноября 2026, после апишка станет платной и лимит сгорит\n\nчто дают:\n▫️text-to-speech api в полностью бесплатном доступе\n▫️лимит 1 млн символов\n▫️модель heygen-voice-1-turbo-free - тот же движок что на платных тарифах, просто открытая на период промо\n▫️карту не просят, верификации нет - ток акк и api ключ\n\nкак забрать:\n🟢регаемся или логинимся в heygen\n🟢идем на platform.heygen.com/api-keys и генерим api ключ\n🟢в запросе ставим model=heygen-voice-1-turbo-free\n\n- потыкать модель до подключения можно на их платформе, доксы со всеми деталями в анонсе\n\n🕘после 30 ноября api станет платным, а бесплатный лимит сгорит - так что если надо поюзать, то ток щас",
+      "links": [
+        {
+          "url": "https://www.heygen.com/blog/heygen-voice-turbo",
+          "label": "HeyGen"
+        },
+        {
+          "url": "https://platform.heygen.com/api-keys",
+          "label": "platform.heygen.com/api-keys"
+        },
+        {
+          "url": "https://platform.heygen.com/models/heygen-voice",
+          "label": "их платформе"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/vmfgx8Lfj3oUpbw7YWiW8fy16at85hITvHhUpalnCPqmUgNAhmN_1J5XM8VfWXiN61hOdclDj4DHeDNP-aPv3TgJJmWVkWsbATPlMP-d6oladbJhftpnlNqTkIj92-NwFi81sd46N-WLTIAXWrRbJhy49ax7JDI9MjVHkw_Hkr3d-xisUL4we1-GWipeK3sC3e7kLNoHtjyrBBt0z9BwBAXWPe1Ye86qwzDoRUZr7zN71TbaLV2H8vETW_Em9jLyAMHKOJNe16lkEHJuBxiUBDysq4xfjczR82eqQ9HvV2zG0XaMTh_jUmjPuy8N85UHaJ3iuP-gRjvu88yUM6TcTA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 17,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 489,
+      "url": "https://t.me/cryptoperchiki/489",
+      "date": "2026-11-21T17:16:04+00:00",
+      "views": 3410,
+      "views_raw": "3.41K",
+      "title": "Claude Code: глушим лишнюю телеметрию 🎉",
+      "text": "Claude Code: глушим лишнюю телеметрию 🎉\nесли мешает когда клодик молча шлет метрики, отчеты об ошибках и еще пачку фоновых обращений помимо рабочих запросов к модели 😳\n\nделаем делаем:\n\nоткрываем ~/.claude/settings.json и в блоке env добавляем: CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1\n\n— это отключает метрики, репорты об ошибках, автообновления и ряд фоновых обращений. Но есть нюансы:\n\n- рабочие запросы с контекстом для модели как уходили в облако, так и уходят - это не оффлайн-режим\n- заодно отвалится Remote Control - управление агентом с другого устройства\n- по словам Anthropic, метрики кода и промптов не содержат - так что это все про чистоту сетапа, не то чтобы про секретность",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/L1PFak4URLqiU64_e_y8EAEpPMheqCTonJY1Sc_rYzb5rhBAQ9xzhtxM4qOtCVYGZPxB_GbYaBszpMrlHL4Zf7A8FFMi5CIEtRP8vNLwUprTe-0WcDWea4yVCHzGsXD7uKKvmCGj753_vWjAUh39oBBT617LnvF7ajWKM7mM1GCVWIh5kKtNm9yS8_8Sd8ny1XuERsNHRfMEN6yN7YwcXYK9vT-pHEUSay9cLrT_maxdopvn6WOO12KSKx4MS2BQ6eymxJEarcyZiudOxsMdRBJfJc4Zfd6iPmnax7EElw2lNyq0ltLGrwPL_q33pX88xcEIAd9xqHzAfeBlYoWJLg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 7,
+      "tags": [
+        "API и ключи",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 488,
+      "url": "https://t.me/cryptoperchiki/488",
+      "date": "2026-11-19T15:23:31+00:00",
+      "views": 3500,
+      "views_raw": "3.5K",
+      "title": "и еще по поводу блендера пообщались",
+      "text": "и еще по поводу блендера пообщались\n\nприятного просмотра!",
+      "links": [
+        {
+          "url": "https://youtu.be/rBsbJ6MzWEA",
+          "label": "и еще по поводу блендера пообщались"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/ltI3o1ZMwnBsNtjMFn0ZtpZUYTOeVhdDTmTn9CLkj75bB61GE8ZwWbWotRrAn9fnOca2SjmUuVgaGbwkktuABy4t31X1xdkD3Hk4RtsCkWt0cbGoVFVJVKl5WojKR3XmQWGvZQfAoEdJ4ShbJY7XTr5IX-qiy2d6PCvN0Kp_i6a3-8FybOYtAW3snzBiE8_YLdO0d0jsGaV58p79FBlC_bzw851Anyw6MHABMb5v8xO5iYwgB92tBFJ9UWULWliSQSp6AtHF0U5knPU5bdFwDTMmAzHn--HEWdfkHRNn1tefbfLgy0E3BAGRH4itjknqWyc-2CzRQsq8i_Cu7_p0eA.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 486,
+      "url": "https://t.me/cryptoperchiki/486",
+      "date": "2026-11-17T11:01:08+00:00",
+      "views": 4050,
+      "views_raw": "4.05K",
+      "title": "короче, давно хотел это написать",
+      "text": "короче, давно хотел это написать\n— в Шахтёнке долгое время была одна и та же хуйня: зашел, а там 0 шт, 0 шт, 0 шт. вы мне в чате и в отзывах это писали постоянно, и я каждый раз сидел такой \"ну да, справедливо\"..\n\nв общем мы все это время собирали ваши хотелки, подрубили поставщиков, и щас наконец можно зайти и спокойно купить, а не ловить момент как на дропе кроссовок 👀\n\nиз нового:\n🎙 ElevenLabs Creator на 3 месяца за 768₽, помните я в подборке для монтажа рассказывал как ей тик токи озвучивать? так вот теперь можно не дрожать над фри кредитами\n\n😋 CapCut Pro на полгода за 962₽, туда же к монтажу\n\n😎 Grok + Cursor Premium от 1 007₽, кто читал мой пост про Origin, тот понял\n\n— плюс пополнили номера под Codex Verify, там их аж 220 штук по 41₽, вернулся гемини на полгода по 74₽, клод апи и гпт имедж тоже на месте\n\nгпт пока едет, как приедет маякну 🤳\n\nну и вопрос к вам, че еще завезти? накидайте в чат что реально нужно, посмотрю что можно достать 😴\n\n@ShahtenkaBot",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/OsI5JV0QbGMNFF5HemvMM4lkCVrNzfVj7sTbDjB3elaTV99DYyXOxgSk9K1wxhryETZ-CGmPKZV3hpyvjVJn83ltqFMprohxv60K1Qc2k1TnKsoM38BSwfZisioXW9iN5BsO7CGldCP0jyHtqhd7t_WOO1QOqY5l0zPIxtDhFdqVRdmRuCwgwK46a7y8BsLxlXzAqpKsMV2eEctg4Q5yXMzdXnDDpsYUYKHC51VPwA0ksqDAft0ePfFAa2RcnwxrTHNYEjnzCG9pI81N2onw2uFuNjt38wxnz4S188JfLyP8qUIgDRG6tIUcXSNehZHXLr_WJ3E4x7QzAX9ufKpGpw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 9,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 485,
+      "url": "https://t.me/cryptoperchiki/485",
+      "date": "2026-11-16T20:12:31+00:00",
+      "views": 3610,
+      "views_raw": "3.61K",
+      "title": "GradientDeck UI - дизайн-системы с 1286 реальных сайтов для вайбкодинга",
+      "text": "GradientDeck UI - дизайн-системы с 1286 реальных сайтов для вайбкодинга\nантислоп система для реализации вашего интерфейса с приложением руки художников 🧠\n\nчто по сборке?\n🔎авторы распарсили 1286 живых продакшен-сайтов и упаковали визуальную ДНК каждого в отдельный текстовый конфиг DESIGN.md\n🔎внутри точные цветовые коды палитры, шрифтовые пары, размеры заголовков, правила построения сетки и система отступов оригинала\n🔎без регистрации и подписок - просто заходишь в каталог и тыкаешь на понравившийся референс\n\nкак юзать?\n🟢выбираешь в галерее сайт, чей стиль нравится\n🟢скачиваешь готовый DESIGN.md в корень своего репозитория\n🟢просишь Claude Code, Cursor или Codex собирать новые экраны строго по правилам этого документа\n\nвместо шаблонных не детальных промптов агент получает конкретные правила на маркдауне и верстает по ним, а вы вносите походу свои коррективы 👉",
+      "links": [
+        {
+          "url": "http://ui.gradientdeck.com/",
+          "label": "GradientDeck UI"
+        },
+        {
+          "url": "http://DESIGN.md/",
+          "label": "DESIGN.md"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 14,
+      "tags": [
+        "Open Source",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 484,
+      "url": "https://t.me/cryptoperchiki/484",
+      "date": "2026-11-16T18:06:15+00:00",
+      "views": 3250,
+      "views_raw": "3.25K",
+      "title": "upd все сожрали",
+      "text": "upd все сожрали",
+      "links": [],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 0,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 480,
+      "url": "https://t.me/cryptoperchiki/480",
+      "date": "2026-11-16T04:03:14+00:00",
+      "views": 3610,
+      "views_raw": "3.61K",
+      "title": "утренняя халявка ☀️",
+      "text": "утренняя халявка ☀️\n\nна всеми любимом агент роутере накапало $2374.97, разбирайте:\n\nsk-5ygZHGHH9rMP0ETOLKtVrZLBo5GPr6qxeS8LEB2PqB7D8Yse\n\nтам щас gpt модельки онли:\n\ngpt-6.1-sol, gpt-6-astra, gpt-5.6-sol\n\nна пару нерешенных задач всем должно хватить",
+      "links": [
+        {
+          "url": "https://agentrouter.org/register?aff=vdUr",
+          "label": "агент роутере"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/H1HMPlOXj4aQkUpiN6L91Re3sp7etsAJCpXdt_TxRLaft0eMw31iSALVFOPaxT7A9ng7VjD-bkxeJaljzZZjK0ezoWoeX88MSkFi4ouv0blEmi4zoEu5fJDihRrl74kSzZNMu2ci6iwUjIZ_vW0jurNiobuXXzRGOTAC1MQaZo2EN8C0n9who_OyfhIftTFcpuNmDiF5cnnf1ykyZBUAYCDD2HAPTkU7W4dO9WQNjuQ3JgYhgWKTNYM5f6qB9ufV9zsUHXp2Gx4WZ79DNBQzfZ0w0Ex4RuK4nQZ4WnUWApfF_8K4E9Zp20uTPyhVgnMCUOgsarffs2r1NphiOJd1Gg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 477,
+      "url": "https://t.me/cryptoperchiki/477",
+      "date": "2026-11-15T06:02:15+00:00",
+      "views": 3640,
+      "views_raw": "3.64K",
+      "title": "OpenAI запилила ChatGPT Wallet - агенты теперь смогут платить за тебя💬",
+      "text": "OpenAI запилила ChatGPT Wallet - агенты теперь смогут платить за тебя💬\n14 ноября заанонсили\n\nСуть простая: внутри чата гпт появляется кошелёк, через который ИИ-агенты смогут совершать покупки за юзера. То есть ты пишешь «закажи мне то-то», а агент сам доводит дело до оплаты\n\nкак это воркает:\n- агент находит товар и оформляет покупку через wallet\n- оплата проходит только после подтверждения по биометрии - то есть просто так с вашего аккаунта ничего не уведут, без вашего лица/пальца сделка не закроется\n\nОфициальный хелп-центр с деталями вот тут\n\nмыслишки:\n\n— по сути это мостик между «агент что-то нашёл» и «агент что-то купил» - раньше последний шаг всегда оставался за человеком, теперь его хотят убрать. а вот можно ли седня спокойно доверить бабосик гпт.. нужно задать вопрос, я бы потестил, передовые штуки по крайней мере интересные😮\n\nсудя по анонсу, это движение в сторону полноценных агентских сценариев, где модель не просто советует, а становится джарвисом, жду полноценное ответвление в эту сторону 😍",
+      "links": [
+        {
+          "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+          "label": "вот тут"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/UjFvIAI2_DM2qJ3BNnzJzoEvyS2DWAqQoNFYHBZzo5scQssJgSCUuHn0EzIXnFkEIgcf8NgZ7bhExBzU-Yt7rVDlbtW5Lms_sA1Jp75hKzgOeLskGd-AN6C91CEK7-E5d9p5dNMJMblDNnqtUjZzqhf7WEHrBOxrmNX5jUn-I7ITKchU_tci3RX2X1J1WkfI9-3tlktVMeplWYcVyjjNTivT0rHS1qWLaHU-F0KpTBiMEHHKqW6DWpVjNM6qIgC4BdTxve6WCZp0t-UTZCVubFTmjaxA7KqQLDEYfRbAsWeY2ZQZ_3LFnr530DAOqwTUaTyQ1G9mMsQ6RDgsgZV0kw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "API и ключи",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 473,
+      "url": "https://t.me/cryptoperchiki/473",
+      "date": "2026-11-13T19:41:07+00:00",
+      "views": 3730,
+      "views_raw": "3.73K",
+      "title": "Heretic 2.0 - выжигаем цензуру и подхалимство прямо из весов модели *для тех кто сидит на локалках",
+      "text": "Heretic 2.0 - выжигаем цензуру и подхалимство прямо из весов модели *для тех кто сидит на локалках\n\n— даже если вы подняли открытую модель локально на своем железе, внутри весов все равно сидит корпоративный вахтер, который на каждый шаг влево читает нотации про этику 😳\n\nчто делает?\n\n- без всякого дообучения и датасетов подавляет нейронные цепочки, которые отвечают за срабатывание внутренней цензуры\n- во второй версии так же научились выжигать синдром угодливого подхалима и привычку лить шаблонную вступительную воду\n- в комплекте уже лежит готовый пресет под очистку от лести\n- старые конфиги от первой версии не подойдут - их придется переписывать руками под новый формат\n\nче по железу?\n\n- вся экзекуция идет прямо на домашней машине, без аренды облачных кластеров\n- полная промывка модели на 4 млрд параметров на народной RTX 3090 занимает 30-40 минут\n\nкак трайнуть:\n\ngit clone https://github.com/p-e-w/heretic\n\n— свежий билд и готовые профили для трепанации локальных моделей берете в репозитории",
+      "links": [
+        {
+          "url": "https://github.com/p-e-w/heretic",
+          "label": "репозитории"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/MJDS-uK_GoJKUHoRUpDIeV7Pp0HKg2TTHnHeV7Ti2j7UKsjb87njjTWAv9EbOp7I9CnQPMkzw2BQ_Xz7J55c9V_ozpcashJ0o1EgmP07xOpayEH1cPQzIW8RfcEieSXe0fPIUtIRLCtMKi7IrploPQscjTtrPI_F4P9tcD5d07kSlg3tNEYcdGq8hfI626-OXVGnG3Vk3uhIgsfpeO0BrF1ih0_df7jhYUwYhUKat4Ixju_iHibS-owGx_DtDNeFwzjO9tjd0IxuhMiXk-Q-AjHT7RBgqKYJ4N18xX_w0EZzM6q_rw8kDuF7ScDOMCYkjqK3hlQvpZJSmtEHLNZwUQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 6,
+      "tags": [
+        "Open Source",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 472,
+      "url": "https://t.me/cryptoperchiki/472",
+      "date": "2026-11-12T15:17:54+00:00",
+      "views": 3500,
+      "views_raw": "3.5K",
+      "title": "залился касательно фейбла",
+      "text": "залился касательно фейбла\n\n😉😉😉",
+      "links": [
+        {
+          "url": "https://youtu.be/7GqKzy_G9Sg",
+          "label": "залился касательно фейбла"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/stKqPJIkuaTJkuz97FE1fWGv9GfI1YnSFS2kiVUlspEOYEbzShoJPWEqs0jtCFeUH4XMo4JMk64htsNbKEeHNhBnRdwGZqbFYzRiTuNsfrDfJQCq92aPqHr6aQhrzlBSX05wRYa8gyDUi_V8ouxyL9fO-MGl7fWQw8yxANOW5Zg9h_3RaSnxf_wtrSVcpUf_sWjKUK_coU1a4YEbxcU_AiACWTdssS1FwnJszI16yhTBVQETWK5I6XwAL9Gj2Twh94b1F4AwpInShaQnGGaXmIyVispFQ4G-eynNH7TDNe3hFjUwX_UaqlBgVbOmyz4uTjE2kk46Uxm3KP_O2oY2qA.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 470,
+      "url": "https://t.me/cryptoperchiki/470",
+      "date": "2026-11-11T07:33:12+00:00",
+      "views": 4140,
+      "views_raw": "4.14K",
+      "title": "Промпт от создателя Claude Code, который сам пишет вам CLAUDE.md🦀",
+      "text": "Промпт от создателя Claude Code, который сам пишет вам CLAUDE.md🦀\n\nБорис Черни, чел который построил Claude Code в Anthropic, выложил промпт вокруг одного файла, который он вечно всем советует вести - CLAUDE.md. И судя по тому что пишут люди, штука реально рабочая\n\nЧто делает?\n\n- клодик копает историю вашего репозитория и ищет все места, где модель обосралась\n- каждую ошибку превращает в одну строку правила - типа «не делай так, вот почему»\n- держит файл под 60 строк, чтобы не превращать его в помойку\n- тестирует результат на свежей сессии и правит, пока ошибки не перестанут повторяться\n\nПочему это заходит?\n\nжиза: пишешь CLAUDE.md руками, накидываешь общих слов «будь аккуратен, пиши чистый код», а клодик все равно по граблям ходит. А тут файл собирается из реальных косяков конкретно вашего репо - то есть правила там не абстрактные, а нажитые шишками 🤗\n\nСтавить ничего не надо - просто берете промпт из его поста, отправляете клодику и он дальше сам все сделает",
+      "links": [
+        {
+          "url": "http://CLAUDE.md/",
+          "label": "CLAUDE.md"
+        },
+        {
+          "url": "https://x.com/slash1sol/status/2119457423832285514",
+          "label": "промпт из его поста"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/nV4B81G8ccwqNM6I4tUhLIe9naAa0AvIr0GzlkI1Dt3TqjEdqFZAw5tNUcsa99n2Vpp3hZfWnT_LglEzoA1fCmj1YuRWO_rjoo91jBqj-TEodNhEW76I1QgeC4-ioF5yc_GqIBei5YCUSRy38QIleWzoJ3Ek7TK1L06cEPDWtVaTnR8oCawJtE2XIKTFoO2TyMcKuxSSoWf7oNN0W7Hyj5V8arjik8H82-58q0xum0aIEyHRTn8q-sfkmGqpMUDiH_vNrOXpKwBxdYBjfV5daCnb51_o_fmboEQfFMY0HFpH9wZMXRjh1j7rl0imPfx5Ek-srZqXwn04kF6HOi0zUg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 4,
+      "tags": [
+        "Open Source",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 469,
+      "url": "https://t.me/cryptoperchiki/469",
+      "date": "2026-11-10T13:34:01+00:00",
+      "views": 4620,
+      "views_raw": "4.62K",
+      "title": "Уже неделя как мы работаем 😁",
+      "text": "Уже неделя как мы работаем 😁\n— подвожу первые итоги\n\nкул сводка:\n\n🔎500+ активных юзеров\n🔎70к+ запросов\n🔎перенесли весь хостинг, обновили весь пул\n\nБыл неприятный момент, пришлось уебать тех работы на 3 суток почти, чтоб восстановить стабильность для всего трафика (мы не ожидали что будет так много), и по причине 3 дневных сбоев сейчас врубили скидку -10% на ВСЕ МОДЕЛИ!\n\nврубается по промику 9122D9C7C7 в личном кабинете, число активаций - бесконечное, жить будет -  еще двое суток..\n\nДобавили новые модели:\n\nkimi-k3 —  8–16 ₽\nglm-5.3 — 8–14 ₽\nclaude-haiku-5-5 — 4–6 ₽\ngemini-3.8-flash — 5–11 ₽\ngrok-4.7 — 9–17 ₽\n\nфейбл уже в пути...\n\n🧚И мы не намереваемся останавливаться, наш тех спец воркает сутки на пролет, чтобы обеспечить комфортную работу для всех юзеров. Также мы олтайм ищем ходы для еще большего снижения цен (а куда дальше то..)\n\nВ общем, если упустили момент, заходите и проверяйте 😍\n\nпромо coder30 все еще активно (депозит от 1000 рублей = +500рублей) 25/30 активаций\n\n👆 Viabcoder",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/jaEZpDvk-M7XVirs-Dwy9wyrvh5uOZWwp3sazxn7JXcpMB3gfT1Ca5NuJ74EFp7s6zivRbP4Y1HCxea1qrNzXYF4-TUaDkNSHDbicFY9-mbMUFxhBlkkRd0Zd1CF7uH69S-vdEkZWCm8_Hn2aMW9Ua6Aef0FLI9D3JFXPOjJZrecWidBe005DScsvb_6ky-jd7LzuL29P87IYzDlNqSMXBmQigvAPFL2IRIjYanbUQO8ptrtuVkyu_wooxmwI4FQmC9-g_-kuU1RuI9MEacbbPiLIkfx8mADphIAElQATtgOFuM1Ur5DEeQILcCgPdA2UrEORSxQLAvIcSmN21x2Rg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 468,
+      "url": "https://t.me/cryptoperchiki/468",
+      "date": "2026-11-10T12:49:03+00:00",
+      "views": 3600,
+      "views_raw": "3.6K",
+      "title": "залился по блендеру",
+      "text": "залился по блендеру\n\nприятного просмотра",
+      "links": [
+        {
+          "url": "https://youtu.be/mhiNdbAnV7U",
+          "label": "залился по блендеру"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/i1O45My6KxYn8KHDnh7vmXF3DvMDUXcBQzVG9svPMytTknTmJMennhTJoV-9hIcqEPQYtNqsNDG3Ksn3ZhKBEe6gD6zWsa851r9DHBG6_JOLLgZ7sx_uQV_iii98XbHvOs3topiRcHOKqGQFgRfqPE45FR6nVjJBvwu9Wt42wBPhsYhdK_DN9I8H1iLZA5SJdoTJxqCC5payENICWzkFchzO5d7IxsHLgw_4eL1gShhZ9Pt-bzPEqU9h3ntzLuCuHL0m4iF5mOmSY8z1XOubBwUt1Vr5CpcpHFDr4vTxd4WIVTVPz36VajK5EaECWDMh13bmnCIHzWg9kOaVhq-CZA.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 467,
+      "url": "https://t.me/cryptoperchiki/467",
+      "date": "2026-11-09T20:34:39+00:00",
+      "views": 4210,
+      "views_raw": "4.21K",
+      "title": "Anthropic выпустила Fable 5.2 и Mythos 5, и они уже пишут целые ОС",
+      "text": "🦀Anthropic выпустила Fable 5.2 и Mythos 5, и они уже пишут целые ОС\n9 ноября 2026 они вышли (сегодня)\n\nхарактеристики:\n▫️$8 за миллион входных и $40 за миллион выходных токенов (дешевле паст моделей этой цепочки)\n▫️есть опциональный fast mode, ускоряющий генерацию до 2,5 раза, за $16/$80\n▫️почти по всем бенчмаркам модели на ступень выше Opus 5.5\n▫️fable пока доступен даже на про тарифе, но 16 ноября - ток апи (mythos - ток для корпораций верифнутых)\n\nчто наклепали:\n🔎1000 агентов за 8 дней написали рабочую ОС - с окнами, драйверами, файловой системой и установщиком, и она реально запускается на настоящем ноутбуке\n🔎за 30 часов формализовали доказательство Великой теоремы Ферма - агенты перевели его в форму, которую комп может проверить шаг за шагом\n🔎закрыли две открытые задачи физики чёрных дыр, одна - вычисления 2003 года, которые учёные сами не довели до конца\n\nПо цифрам:\n\n- Claude пишет более 90% кода самой Anthropic (естественно, под контролем девов)\n- моделька до 30% быстрее предшественницы\n- Fable доступна всем, Mythos - только проверенным организациям\n\nкогда моделька за месяц закрывает теорему, которая математикам не давалась 30 лет, и пишет ОС, на которую у команд уходят годы - вопрос «а что она сделает через год» становится оч жёстким 🕊",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Jj9J6pjbdS1JtGSdj26VEtfexHWHBhOpf_aTYoN0Cttl2CwAZgam3ujcWRdh5WhoMV_DDSRbXBVtH9KomGAuXWrGcVV95fljVJedWp3s7HiyEM5b2oVpfX0VKew9I9kfZmSwMs9MPDtuDa8PdWjN2s1EJSVGv_BE9XHFL2V7J9nQrAud3rIUswoZiEihP_KraAgcDMa3HI5GIrkqNP2qNbNWaf6EeKnl7klaeQNrI91t26oNPJaHHXFu9hWrXxDwSQFY0qof1HoaZztHnWunDba7mIVkYFKHkQkS5em-W8R4NO0WuVQ4lq63-5YltTqgE2G732eGydqyxn5VwkzmMQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "API и ключи",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 466,
+      "url": "https://t.me/cryptoperchiki/466",
+      "date": "2026-11-09T17:03:55+00:00",
+      "views": 3530,
+      "views_raw": "3.53K",
+      "title": "Fable 5.5 запилила мультфильм без единой image-модели 🎮",
+      "text": "Fable 5.5 запилила мультфильм без единой image-модели 🎮\n\nВсе мы привыкли, что видео и анимация - это генерация картинок нейронками, у которых ядра под это заточены. Но челы с RoundtableSpace показывают кейс, где фейбл 5.5 сделала 66-секундный анимационный шорт вообще без image-моделей и video-моделей\n\nКак это вообще воркает?\n\n🔎каждый кадр и каждый звук - Python-код, написанный самой моделью\n🔎все это в одном HTML-файле\n🔎2 часа 40 минут автономной работы без пинка от человека\n\nТо есть моделька по факту сама нарисовала мульт руками через код - это уже не «сгенерируй мне видосик», а полноценная автономная работа над проектом\n\nСамое вкусное\n\nФейбл сама призналась, что до уровня Ghibli пока не дотягивает 😔 И вот это честно подкупает - моделька знает себе цену. Хотя вопрос из твитта резонный: сколько осталось до того, как дотянет? Полгода? Год?\n\nЧе по итогу?\n\nсудя по демкам, кодинг-модели потихоньку начинают жрать территорию классических генеративных тулз - и это только начало. сам по кд в любом творчестве юзаю клода как «мозг» операции, условно, даю ему в руки вебуху гпт и он сам генерит мне пак картинок в заданном стиле, в видео контексте - тоже самое, да и блять даже в аудио.. дай ему библиотеку плагинов для обработки войса он тебе на питоне пушечку выдаст 🤒",
+      "links": [
+        {
+          "url": "https://x.com/RoundtableSpace/status/2119448608378687675",
+          "label": "RoundtableSpace"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Xcx2cWBhEH50_8AEsi_wof7VPfCF3OGirX67NigYiQ-xLL8I0dJtv0agtRhtJ5I6YPFkFCk6X-gOrLA-AnrVJeof11IFh10aKzE_uxYLE9QsU45cNNY84eXbT-xOnDXJhVicLAKMfnWHSmRDx92VqwGcZxr7UEAJdp4ChRInz5_1LNydI0-2sxbyMhKqlbUpe0xO7kC6y7lVh7yHERhjH7zQL4W5P0-K-28RWUSAoYkqHb5vYx984EIZwLu_MqI2562wedu8xcEkmw8tN57LYI4qU09ZqtxWU1khKuRyeqsW0FhW5zjB_g7J3612uK-_SYUdHGzcuOSp63Avp_rZxg.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 3,
+      "tags": [
+        "API и ключи",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 465,
+      "url": "https://t.me/cryptoperchiki/465",
+      "date": "2026-11-08T17:32:33+00:00",
+      "views": 3350,
+      "views_raw": "3.35K",
+      "title": "у нас в Шахтёнке зима наступила раньше чем на улице ❄️",
+      "text": "у нас в Шахтёнке зима наступила раньше чем на улице ❄️\nсделали зимний редизайн, я до сих пор на него залипаю, по-моему вышло уютно. зайдите гляньте и напишите в чат че думаете..\n\nи раз уж я тут, маленький спойлер: скоро завозим новую тему, Grok Premium + Cursor Premium. про курсор и их Origin я наверное уже слышали, так вот это та самая связка, только заметно дешевле чем на офф сайте 💅\n\nсколько штук будет пока сам не знаю, так что кто хотел, держите уведомления включенными (ждем постава и грузим)\n\n@ShahtenkaBot",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/ta98NGeDYxj5enBXvUaZOJ0m5WKN01oxVBbTk-yFuSHtYcPSV1oYbiN7L5dWxsb3Itz8kS3cnQEIjFZInbfQfso3AXyd7J9JluMT_ZfIhjFqzdS_F2b1qMhQdLtdPah4xPW8NyvtbK7FZ65ZpBpzqNjLGS1MyeDZ_EfWvuJMCWRrPKH3X6feMTG7Mm4Liqtkrh5YuENfnI_WhgwL2w2OtQWjK5bCa4f1SIzcfG5w0Fm6z3xNZpjSoBO0rW9e43qUS6Uvd_e0jShbnXceZg1f9q56pvSIpAmRTUSV_bg4Khtm-Mpj_0VD4b_9zb1CrVR9d4DvHNsTFsV4lz1Fd2hhBg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 6,
+      "tags": [
+        "API и ключи",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 464,
+      "url": "https://t.me/cryptoperchiki/464",
+      "date": "2026-11-06T08:03:32+00:00",
+      "views": 3970,
+      "views_raw": "3.97K",
+      "title": "Я и мой лучший друг работник",
+      "text": "❤️ Я и мой лучший друг работник\n\nИ может стать вашим. Только чтобы он не тупил, подкармливайте подпиской — у FunPay на них как раз хорошие цены:\n• ChatGPT Go от 400₽\n• ChatGPT Plus от 1680₽\n• 200кк токенов Claude от 40₽\n\nА ещё это препод по программированию, личный гугл, художник и, временами, неплохой психотерапевт 🤔",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepperTG",
+          "label": "FunPay на них как раз хорошие цены"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/YOpzTPsGxcdY37vtvRqIKgLpRIbBUY392spEeXAuaC5hSTW0H5hMNQ2XSciowa_9IfHMUdamj8cm-cHRKdRnU890R78wGfebxIgzC-EgbdLVWYuxGiIDg49KdY52DrkbeMI4pk854UizqAcDaHUdl4HgE2dyv0L6xi5O-KPtX2GZKIJCee6m-C_Ieg-6DVjp11HcfkLGbaXimDAJzUR0SxaemW8meIaY9qEO__Oiyuk5t4OZw9uAz_k8dqDswkPw5LXtT7XKer1GMSC1bcUOf0Em6EAazIbkxWvsSPESie__eshFFSbmmpwdNzrNGqR2aImg8v-cMegIw4ie2-xxVw.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 6,
+      "tags": [
+        "Партнёрка"
+      ]
+    },
+    {
+      "id": 463,
+      "url": "https://t.me/cryptoperchiki/463",
+      "date": "2026-11-06T06:30:51+00:00",
+      "views": 3920,
+      "views_raw": "3.92K",
+      "title": "Шо там по инфополю в контексте AI пузырей 😔",
+      "text": "Шо там по инфополю в контексте AI пузырей 😔\n\nNvidia рухнула на 7,3% - крупнейшее падение с апреля 2025-го. И дело не только в нервах инвесторов, тут целый набор новостей:\n\nЧто случилось:\n\n- на промежуточных выборах в США победили демократы, и избиратели в 40 из 41 местных голосований поддержали ограничения на строительство дата-центров\n- президент Meta заявляет, что «начать новые строи ЦОД в США сегодня будет очень сложно», обзоров проектов станет сильно больше\n- CoreWeave - компания, которая живет на кредитах под ИИ-дата-центры, - держит облигации с доходностью выше 16%, а позже две штуки ушли уже за 17% (это не «рынок верит», это рынок требует премию за риск)\n- её флагманский центр Ellendale жрет всего 19 МВт из заявленных 100-175, то есть обещания и реальность немного разъехались\n\nА OpenAI что?\n\nА OpenAI в ответ пообещала оплачивать электричество своих будущих дата-центров, публиковать стройпланы и не прятаться за NDA от чиновников. Ed Zitron на это лаконично ответил «No it won't» - не кукич\n\nЧе по итогам?\n\nэто звоночек: деньги под ИИ дорожают, регуляторы просыпаются, а жители штатов прямым голосованием сказали дата-центрам «нет». Если техасский рынок (почти 30% планируемых мощностей до 2028-го) тоже начнет закручивать гайки - станет веселее\n\nпузырь лопнет или надуется дальше - хуй знает, но следить за облигациями CoreWeave теперь интереснее, чем за бенчами 🌿",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/N8wTnPPzzQzDHM-ShyMV_TiZgFceGKu6sVY1xxYEF2KvZbA1dcx4OQ7ZEDJXrh1jpPK4pSB8VS3V0LYucQvGg67x0REl3N7nCqYLuvEctmvGE9VpgR8xcr51B78N6BpG25UF0_U-Hs17iCjP5I9y52z-jitXFsKvk_sZ1pZXVOo3ZZ00DzzAqnCQQLzD7bkkHgfkxLIKIJO1SmN7FV_tI2zPyFHI_pzPZbFxjNbwDzeHfHEA_dyMUxYXPapmBECa1nWIV-vjpsV7AdjdyRoo0eYV0Kyick1h2hAxcu-ugC7pMHcAuWwrlsEhg67N3ovqq8GZ1a0PnKXVKgEH4QJzaA.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 3,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 462,
+      "url": "https://t.me/cryptoperchiki/462",
+      "date": "2026-11-05T19:10:01+00:00",
+      "views": 3450,
+      "views_raw": "3.45K",
+      "title": "Новая GPT Image 2.6 ВЫШЛА",
+      "text": "💬 Новая GPT Image 2.6 ВЫШЛА\nура ура, жду их image модельки сильнее чем мейны\n\nЧто добавили?\n\n🔎 ГИФКИ! - результат на баннере поста\n🔎 лучший вижн на детали при генерации\n🔎 буст скорости генерации на 50%\n🔎 экспорт в SVG (векторный формат в котором нет ни одного ебучего пикселя сколько бы ты не зумил исходник)\n🔎 точечное редактирование области\n🔎 по апи теперь есть gpt-image-2.6-flare и gpt-image-2.6-sunburst (первая - нищая, вторая - богатая)\n\n— вышла вчера и доступна ГЛОБАЛЬНО для ChatGPT и Codex\n\n🧐 купить gpt за 6$ кстати можно в шахтенке",
+      "links": [],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 5,
+      "tags": [
+        "API и ключи",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 460,
+      "url": "https://t.me/cryptoperchiki/460",
+      "date": "2026-11-04T20:55:00+00:00",
+      "views": 4110,
+      "views_raw": "4.11K",
+      "title": "Скилл, который лечит ваш интерфейс от «ИИ-вида»",
+      "text": "🐱Скилл, который лечит ваш интерфейс от «ИИ-вида»\n\nВсе мы знаем эту болезнь: попросил клодика сверстать лендинг, а на выходе фиолетовые градиенты, три ряда одинаковых карточек и эмодзи в каждом заголовке.. сайт как у тысячи соседей, собран на вайбике плотном\n\nЧел heydamir запилил Unslop - скилл для Claude, который из интерфейсов вычищает весь этот типичный «ИИ-стиль». Судя по описанию и тому, что челы пишут - скилл просто запрещает модели генерить шаблонщину: градиентные плашки, дефолтные карточки и прочий мусор, заставляя её делать что-то, над чем вроде бы подумали\n\nПочему зашло людям?\n\n— сгенерить интерфейс теперь может каждый, поэтому ценится именно то, что не выглядит сгенеренным. Лечить ИИ-шаблон ещё одним ИИ - гениально же 🤡\n\nЗа 5 дней репа собрала почти 6.5k звёзд - люди прям дружно выкупили боль\n\nУстановка:\n\ngit clone https://github.com/heydamir/unslop ~/.claude/skills/unslop\n\n— дальше клодик сам подхватит скилл, когда будете просить его про вёрстку/дизайн, отдельно ничего вызывать не надо. В промпте можно просто сказать «сделай без сlopsа» и он поймет\n\nкороче, если у вас все пет-проекты выглядят как демка с лендинга нейронки - надо трайнуть 🌿",
+      "links": [
+        {
+          "url": "https://github.com/heydamir/unslop",
+          "label": "heydamir запилил Unslop"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/MtQBF0b_sDe4HwuR9WRTiJsZiy9nZfkWMMuJwOyYBgNgv-vaiGz70Kk7d_GUYOJPrD2yYwN8xyPe2K9qxE9b5lETRWJgGpBwJFqQVtnd_P73QPcsoc5UvJJBjG1gGrF5pgeZA_HIYkBBE7-UUg-TRIWqDUkgNA1Q8zHT5dVgAyyFEWRVOvLHC3eVngQG8xU83cTtMv9Tq3uaiPK7O8NLOXYwwBH6m5ZHyAHy8iHZU7uuXkebr_G8A0a3Mck_CSlq3AfvArijwEOGse9H8o603FjdXqkMQHZGeJpibqToIBglb2n18_SP9OZb6NnfPUEJZmUnY36Bn2BEZLgUx3tgfw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 9,
+      "tags": [
+        "API и ключи",
+        "Open Source"
+      ]
+    },
+    {
+      "id": 459,
+      "url": "https://t.me/cryptoperchiki/459",
+      "date": "2026-11-04T14:39:05+00:00",
+      "views": 3600,
+      "views_raw": "3.6K",
+      "title": "смотрите какой восхитительный ролик",
+      "text": "смотрите какой восхитительный ролик\n\nза коммы + лайки всех поцелую",
+      "links": [
+        {
+          "url": "https://youtu.be/QSwTtvTWRNc",
+          "label": "ролик"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 458,
+      "url": "https://t.me/cryptoperchiki/458",
+      "date": "2026-11-04T14:38:16+00:00",
+      "views": 3860,
+      "views_raw": "3.86K",
+      "title": "приятного просмотра",
+      "text": "приятного просмотра\n\nоставил там вам подгончик на 30 активаций, спешите..\n\n👆 Vaibcoder",
+      "links": [
+        {
+          "url": "https://youtu.be/QSwTtvTWRNc",
+          "label": "приятного просмотра"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/pfpZvBALbVfGIoRjAUoZXWFA9C9b2eWaz_91T4ghvtwz0YNI87infm61ASYGxqaNOHNXVZdS68RSCBVS4y3T2-dRHKk9fEnG6SB2FtDECXTTM7yKIc32zlqQsYvx3e9ughgx_7XBeFF0gKo2_Bw1gRobnYcHQ2tpsvM-L1NaxtGTUVFeOq98CXoa9b4CiMXu8Qiqn_LdSnG67Y64AhJQwk2ii7V8TVb9d99iIRfGq5lg8TU5Rg5s9Tn8WNA5xKZA6DYVWIpueGUSms-FLbLzKs5M5KK0EKiLsqdwUSHGMaHvMjY8i8DrG8VrjB0uv-4Y7-R65izNhj2QM1NFmtB3bg.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 454,
+      "url": "https://t.me/cryptoperchiki/454",
+      "date": "2026-11-03T10:24:51+00:00",
+      "views": 3750,
+      "views_raw": "3.75K",
+      "title": "приветственный промик к депу на +20% (любой сайз)",
+      "text": "приветственный промик к депу на +20% (любой сайз)\n\n34665ADDBA\n\nкол-во слотов ограничено 😏\n\n👆 Vaibcoder",
+      "links": [],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 0,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 453,
+      "url": "https://t.me/cryptoperchiki/453",
+      "date": "2026-11-03T09:54:25+00:00",
+      "views": 4150,
+      "views_raw": "4.15K",
+      "title": "Короче, я запилил своего агента и отдаю его миру.. 🌍",
+      "text": "Короче, я запилил своего агента и отдаю его миру.. 🌍\n\nЗнакомьтесь - Vaibcoder\n\n— самая дешевая точка доступа к флагманам + мега технологичная оболочка агента, которую мы с командой собирали с июня месяца 🫥\n\nОткрыл бота → Пополнил баланс на желаемую сумму → Сунул выданный API в удобную тебе среду → чиллишь🚬\n\nЦЕНЫ НА ФЛАГМАНЫ ЗА 1М ТОКЕНОВ⬇️\n\nclaude-opus-5-5 - 19-24 ₽\nclaude-opus-5 - 19-24 ₽\ngpt-6-astra - 22-30 ₽\nclaude-fable-5-1 - 29-36 ₽\nclaude-fable-5 - 29-36 ₽\n gpt-5.6-luna -1.3 - 3 ₽\n*input/output\n\n+копеечная стоимость более старых моделей, гляньте в меню ботика 😊\n\nПОЧЕМУ МЫ ОХУЕННЫЕ🤨\n\n😑 получилось эффективно высчитать стоимость моделей по простой формуле, чтобы стоило все буквально дешевле чем \"добрый кола\" - мы просто не рисуем себе космос маржу\n\n😑 оболочка агента над которой работал самый таланливый кодер - просто восхитительна! тем более за такую цену\n\n😑 удобное пользование прямо в боте, вся нужная инфа (фулл документация/гайды) прилагается в личном кабинете\n\n😑 уже на бета-тестах рандомно пикнутые тестеры из техно-универов налетели как мухи и стали нашими первыми клиентами, без какой либо агитации\n\nПОПОЛНИТЬ МОЖНО РУБЛЯМИ/КРИПТОЙ 😊\n\n👆 Vaibcoder\n👆 Канал vaibcodera\n\n⏰⏰⏰⏰⏰",
+      "links": [
+        {
+          "url": "https://t.me/vaibcoderxd",
+          "label": "Канал vaibcodera"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/KOFTgLxZsz8KTz_zenONT_IGeLYsE4luui2kpx6I9NswRP3lZ4i9XSxbB7x3kFma9DUJ-bF-oQAIbveh5J-lOrG0-aDOdMJnyDyqra-A0z-OGakghYLZEx95IUsc9IVVFZMInZg8U3g-8ZIY8SIymaBkF1sIjlUJQ_uTbrGrKzzNfY1O59hyKnQRoLX0mvUMzIEIVqQEh3A7H-Kx4SRIx-INDxLvwJaNjs6OIKiEAXos26g9PqaXO-E5s7RwljPlnM6NFYCl6FAdHt8kz9LSELveo6Ll_bNWMEfOozKQAFY4kx3cZkwTHFi-Xnn1QMefkTQ52MQ7OP2zRJyCvJAgVw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 9,
+      "tags": [
+        "API и ключи",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 452,
+      "url": "https://t.me/cryptoperchiki/452",
+      "date": "2026-11-03T06:03:48+00:00",
+      "views": 3680,
+      "views_raw": "3.68K",
+      "title": "Локальная видео-моделька с NSFW без цензуры 🥒",
+      "text": "Локальная видео-моделька с NSFW без цензуры 🥒\nтипы накопали на Hugging Face открытую LTX 2.3 Uncensored - text-to-video и image-to-video модель на 22B параметров, которую никто не душит всякими понятными ограничениями\n\nче по деталям:\n🔎22B параметров\n🔎text to video + image to video\n🔎гоняется локально через ComfyUI\n🔎квант Q4_K_M - примерно 14 ГБ\n🔎есть публичная демка на странице модели\n\nкак сетапнуть:\n🟢ставим ComfyUI\n🟢докидываем GGUF loader\n🟢качаем модель + нужные файлы\n🟢грузим готовый воркфлоу\n🟢пишем промпт и генерим\n\nтред автора📆\n\n14 ГБ под квант - это, кстати, уровень, когда влезает на средние потребительские карточки, так что аудиторию у такой штуки будет дохуя, думается мне..\n\n— качество, судя по демкам на странице модели, вполне смотрибельное 😏",
+      "links": [
+        {
+          "url": "https://huggingface.co/ChrisColeTech/LTX-2.3-uncensored-v1.4-FP8",
+          "label": "LTX 2.3 Uncensored"
+        },
+        {
+          "url": "https://github.com/comfy-org/comfyui",
+          "label": "ComfyUI"
+        },
+        {
+          "url": "https://github.com/leejet/ComfyUI-GGUF",
+          "label": "GGUF loader"
+        },
+        {
+          "url": "https://x.com/pengsonal/status/2116847910323110156?a=AoUlLqxvO-DiEsPzTsc&amp;s=20",
+          "label": "тред автора"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/WL96CPdbd7xpFdWGIqeGH-23RSo2eFiGkPh1ztBc4Jws4KUq-0t94iWsQTRqJ_AZvH5MkXpXRuHypVoZShlASr2uAP-ByfpKpceINPc5fwVraVHWr-H5AbWjv4-H_SZdKh_yIsRGqn1mEMDFlk07WYfELgX5wQ95XnV7PO5csaJnhAEWRpL7UedUOdHM8eWK_Wec_Wyw-cjqiIIHIWPvMFU-e_ptxeaEnUa0nVEmpvlSyxixzh0auxMHVuCwSPI0GpcOUhligvM-nhaKHFtjPxyfkpQ2MxtQK3paknlIBUO6wpj9sX-1PhTjWI1uOkd00uXQz2lWQmbttcrEyDyaoA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 5,
+      "tags": [
+        "Open Source",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 449,
+      "url": "https://t.me/cryptoperchiki/449",
+      "date": "2026-11-02T15:31:31+00:00",
+      "views": 3460,
+      "views_raw": "3.46K",
+      "title": "Победители:",
+      "text": "Победители:\n\n1. @pavistko\n2. @TimeBronx\n3. @Fsoci3ty40\n4. @Oigonkabegathochy\n5. @Anton0447\n6. @epscate\n7. Ан\n8. @hapnulmefa\n9. @MatkBer\n10. @dan1yarr9\n\nвсем отписал скоро раздадим награды",
+      "links": [
+        {
+          "url": "https://t.me/pavistko",
+          "label": "@pavistko"
+        },
+        {
+          "url": "https://t.me/TimeBronx",
+          "label": "@TimeBronx"
+        },
+        {
+          "url": "https://t.me/Fsoci3ty40",
+          "label": "@Fsoci3ty40"
+        },
+        {
+          "url": "https://t.me/Oigonkabegathochy",
+          "label": "@Oigonkabegathochy"
+        },
+        {
+          "url": "https://t.me/Anton0447",
+          "label": "@Anton0447"
+        },
+        {
+          "url": "https://t.me/epscate",
+          "label": "@epscate"
+        },
+        {
+          "url": "https://t.me/hapnulmefa",
+          "label": "@hapnulmefa"
+        },
+        {
+          "url": "https://t.me/MatkBer",
+          "label": "@MatkBer"
+        },
+        {
+          "url": "https://t.me/dan1yarr9",
+          "label": "@dan1yarr9"
+        }
+      ],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 0,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 448,
+      "url": "https://t.me/cryptoperchiki/448",
+      "date": "2026-11-02T13:08:51+00:00",
+      "views": 3670,
+      "views_raw": "3.67K",
+      "title": "Напоминаю, итоги уже через два часа",
+      "text": "🚬 Напоминаю, итоги уже через два часа",
+      "links": [],
+      "code_blocks": [],
+      "image": "",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 0,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 447,
+      "url": "https://t.me/cryptoperchiki/447",
+      "date": "2026-11-02T09:28:19+00:00",
+      "views": 3680,
+      "views_raw": "3.68K",
+      "title": "Вы работаете слишком много",
+      "text": "🫩 Вы работаете слишком много\n\nА нейросетки — слишком мало. Пора поменяться местами и взять дешёвую подписку на FunPay:\n• 7 дней SuperGrok Premium от 450₽\n• Месяц ChatGPT Go от 475₽\n• 100 млн токенов Claude от 250₽\nПусть вкалывают роботы, а не человек.",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepperTG",
+          "label": "взять дешёвую подписку на FunPay"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/vbpJtObcDYv_SzQKTUb83VpECz78KwLdchAQhRUFIKpycmfUaXAkE82DcAME3ULnfRPn-I713UrNQ3VDXDCUyNHsgWT-n-GdWfOkzrHinRKZFd7cUovifQAUUxWkj304yTWjTAQsiJgH_nFvhvzQ_AjJWOqxzHXBCfHpwGXkl-cttLnPwqizQINSpfI3QiuHnK2cRyZwU9JMKYQ3CvQ_PIybF1oWRj4TWkWon0BGcuNdkMYm0KXPkncLVLsLMjFZlXg5j7l0d-bLLE1-2XYNq52a0A6hYQFcF5LQNwsOuHviNe5O6RNBi_1n2kQKFAGrXm-bd4i_NSi0s3_CF9qsbw.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 6,
+      "tags": [
+        "Партнёрка"
+      ]
+    },
+    {
+      "id": 446,
+      "url": "https://t.me/cryptoperchiki/446",
+      "date": "2026-11-02T07:04:46+00:00",
+      "views": 3360,
+      "views_raw": "3.36K",
+      "title": "OpenAI сливает лимиты ChatGPT и Codex в один котел с декабря",
+      "text": "😏 OpenAI сливает лимиты ChatGPT и Codex в один котел с декабря\n\nТихо и без анонсов обновили справку: с декабря у Plus, Pro и Business лимиты станут общими для ChatGPT и Codex. То есть твои чатики и кодекс теперь жрут одну и ту же квоту 🫥\n\nКак это будет работать:\n\n▫️расход меряется в токенах\n▫️крупные модели и сложные задачи сжигают квоту заметно быстрее\n▫️исключение только одно - Instant-чат, он без лимита\n▫️кончился лимит - сиди жди, апгрейди тариф или докупай кредиты\n\nПо факту это значит, что если ты активный юзер кодекса, то ChatGPT тебе теперь будет урезаться и наоборот. Раньше это были как бы два отдельных кармана, а ща один общий, для гпт мейнеров, которые обросли этой средой - большие проблемы по факту\n\nEd Zitron в твиттере черканул, что OpenAI нихуя не объясняет, сколько токенов реально можно сжечь до упора. А без конкретных цифр вся эта система - просто черный ящик, так называемый фуфел, где ты никогда не знаешь, в какой момент квота кончится\n\nпочитать справку первоисточника\n\n- декабрь у хэви-юзеров кодекса будет веселым 🤡",
+      "links": [
+        {
+          "url": "https://x.com/edzitron/status/2117015034266325150",
+          "label": "в твиттере черканул"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "label": "почитать справку первоисточника"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/jwNnw1NdLeCYyRmbyhmQB6Qq3aNYPdrdi1bybQTyEhDZXp2IY2rnMaQ2K9kbN1VosA8YEfBEWBJHfB5KrCEQYDH9gTS-JFCKiLDo0UDi0eAl1WpED3C-MBdNcMx-QZdF-DkBC3tOh9x5wFniV8jvKqP5Mx8KWs6ciWLt3rn0FproMs5V8FnEuf7LBul97QgIrmqKsrjZzTTTCrVYheH5R6zwtVz5607lbsxEDDONWxFFpqzEVUlQh1a09s2myiH9xZKj_EuzAbBG-9-g-3f55aXTWsfcmxXYFJncReziFDTOn2tIVlS5MqzvJOpv7m5Pv1d9KakBBq2ATi_dmrEKTA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 15,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 444,
+      "url": "https://t.me/cryptoperchiki/444",
+      "date": "2026-11-01T22:36:05+00:00",
+      "views": 3380,
+      "views_raw": "3.38K",
+      "title": "GPT 6.2 Bel засветили во внутреннем трекере OpenAI",
+      "text": "GPT 6.2 Bel засветили во внутреннем трекере OpenAI\n\n— походу щас что-то дропнут. Челы поймали в системе модели идентификатор gpt-6.2-betelgeuse выход предиктят уже на этой неделе 📅\n\nЧе по слухам 😓\n➖может быть сильнее Opus 5.5, а то и некст Fable (блеф для ебланов)\n➖по бенчмаркам якобы на 13 пунктов выше будущей Gemini 4 Carbon\n➖предполагаемых параметров - 12T\n\n— цифры, конечно, влажные, но это все же слухи, так что трайним и смотрим своими глазами, бенчи часто пиздят 🫥\n\nПочему похоже на правду?\n\n➖адвент-календарь Tibo из руководства OpenAI подходит к концу, и вчера компания выложила в твиттер загадочный тизер, где сплошные метафоры. Факторов, что дропнут что-то реально много\n➖слухи пошли сразу после слухов о фейбле новом, ну сто процентов греют гоев\n\nТак что на этой неделе что то да увидим думаю 😏",
+      "links": [],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/KjUuNgqdaNDYfWmb_CgTorKoIPWVEj8bjpPkAkL0g2jrTni-G_57oGH_7pJ2_QWp66oDeZ-JMDGKHK6AU_T-00iEt7nIOg4pkt22kdSRbHFheVkC5UYFbe7RVt52qARbmVhx5pA0i99RULVm3ERDFyBhiDzITbSTnQryuZuZsrCxmBEy4V_FAraPeOOFiE4-jVmU_lORUBWfytlQCVw6qJDVoS0h6w_ReYiSs4jMUOzzTaLmO7wghLgf2UtoTFaLC8D8qxI-MVH4JZCI7Ue5r1_zS91L6cO_TeBg_XtPyrHHoFm3U9jszkbMrNdyjmcuSfRjHeLxAEhhC16IzTm4Qw.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 3,
+      "tags": [
+        "API и ключи",
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 442,
+      "url": "https://t.me/cryptoperchiki/442",
+      "date": "2026-10-31T13:20:55+00:00",
+      "views": 3630,
+      "views_raw": "3.63K",
+      "title": "Халявная модель с OpenAI-совместимой апишкой: K2 Horizon",
+      "text": "Халявная модель с OpenAI-совместимой апишкой: K2 Horizon\nнужно не забывать про халяву..\n\n— у IFM можно бесплатно сгенерить ключ и потыкать IFM/K2-Horizon-375B-A23B прямо в своем клиенте. базовый адрес апи: https://api.ifm.ai/v1\nв доках обещают 10м токенов в день на ключ, сброс в 00:00 UTC (по факту дают 30м)\nподключение стандартное, вставил адрес, ключ и го\nна форуме писали, что в кабинете висит 30м, и так и есть, не пиздят 😨\n\nПолучить ключ тут\nДоксы  тут\n\n— я бы на вашем месте наабузил пару ключиков и закрутил ротацию. тесты модели сам не чекал, так что чудес не обещаю, но под базовые задачи вполне можно воткнуть, все таки меточка \"бесплатно\" висит\n\nпользуйтесь пока не прикрыли 🔫",
+      "links": [
+        {
+          "url": "https://platform.ifm.ai/api-keys",
+          "label": "Получить ключ тут"
+        },
+        {
+          "url": "https://docs.ifm.ai/docs/quickstart.md",
+          "label": "Доксы тут"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/DXKfBTW4iOsmqVejuN5MCc-YpMtb0t1y_AwbsvFdoCA87UGjT5ULgajkq9HxrG3NvebCUn0y694HS_phFtglJycIodBS6yJ-j9yj0E3y1ZildxMBQvsNwcF-ikfHwDpBiKbAkJbv-tIQXiWfaTxHmtUoWx_uRUsrgDgqOLPrYgizFYvW_GVqgJlGH5DZmgS97mongFVdPxZELs9ndEqFCKvuOyenmZ6K8fpLgFIwZtc0ISlnV444D09k3DRw_KDSIlAvcc_O1TgX5qfUvE2ZvaLuPjOZnINdF84AsZymdGizQmY6RqbMgYjy2xnUY7TOePLktn66Xm6Et7ezo0IYyA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 18,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы"
+      ]
+    },
+    {
+      "id": 440,
+      "url": "https://t.me/cryptoperchiki/440",
+      "date": "2026-10-30T19:58:11+00:00",
+      "views": 3690,
+      "views_raw": "3.69K",
+      "title": "Шахтёнке ровно месяц, и время оч быстро пролетело🌶",
+      "text": "Шахтёнке ровно месяц, и время оч быстро пролетело🌶\n\nна деле я правда ожидал меньшего ажиотажа и продаж, но на счастье, все вышло за пределы ожиданий. цифровая руда продается, а типы радуются, а я вместе с ними😍\n\nВ честь такого дела объявляем сутки СНИЖЕНИЯ ЦЕН 🎁\n\n😓 CLAUDE API 100M 3.5$ → 2.5$\n🥳 Chat GPT Plus (UPI) 4.5$ → 3$\n😬 Velly Standart 18$ → 15$\n\nСкидки действуют до 13:00 по мск завтрашнего дня, потом все вернется как было, так что не ебланьте _)\n\nЗалетайте в шахту ⬅️\nОтзывы довольных лиц ⬅️\n\nспасибо всем кто с нами, скоро много нового",
+      "links": [
+        {
+          "url": "https://t.me/Shahtenka_market/11",
+          "label": "Отзывы довольных лиц"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/D1L1NJN36Y5oRApC5I5xeCQzbXHEeZbltEne1AX--smqXocS-H0BejbtxBOakQzwngrwIxnDPmNOsIwxjyWCvAHUPytNiNKiPp-NpUwNm96GQqdeEw1SOJYb0dcgNWsYScNRVRSNx_0nvj_9RM6jpopZeRh_Q2Dctpb90skghiiOaWhiXSYp-Kz_Gln6Zn0z04ikzb-rmrH4AZMB8L6CdBO_pVRCPBE_sWRMrgFxzfylLmTeMQh7FTAUt3St2tJwpoZ5uLurhifGQxyXNk8Cw8_8Fjn9xSV8TTE1dDi94Dx3qb11bOukY7M-8ZoIO-FYockR6BHx-bUWaykds7e4bg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 5,
+      "tags": [
+        "API и ключи"
+      ]
+    },
+    {
+      "id": 438,
+      "url": "https://t.me/cryptoperchiki/438",
+      "date": "2026-10-30T14:24:05+00:00",
+      "views": 3370,
+      "views_raw": "3.37K",
+      "title": "завершение главы про нейромонтаж, пока что..",
+      "text": "завершение главы про нейромонтаж, пока что..\n\nприятного просмотра! за комменты - биг лав 💔",
+      "links": [
+        {
+          "url": "https://youtu.be/NCjqW3sVrYE",
+          "label": "завершение главы про нейромонтаж,"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/hXiVm1pV6wfdawisQDzyIApeMnfPSYo6C4HHms7XXhKDFgP3RGfD-03VuVLO3fmNswzttUeW2_qlwlRUB9u1VKgFMZIwYnmFPMQ1llid3wtWrSCfDAa1_AsMvG6HCXvAtc8EQQvmabs-qortXmadcGQlcU9eh-4OUSj19Wh4LIVGKXKJAxm3QL1IZY5bdU6XBpn0PnZ94TakQyKFHjshVJTYKk3qG7ki-U0-AdNHcQ4vPwheTMBMUWumAdrHmvl0cUIInKsWx8cD5AjVyPh9bP4xVmeAzImuypRMjrouBHY3Rm3AxnxSc31S0Rbkii36w2P1b1Xx6UWlN7C8QdmZaw.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Новости ИИ"
+      ]
+    },
+    {
+      "id": 434,
+      "url": "https://t.me/cryptoperchiki/434",
+      "date": "2026-10-27T17:21:26+00:00",
+      "views": 3400,
+      "views_raw": "3.4K",
+      "title": "залили очередной шедевр в области гайдов по нейромонтажу, приятного просмотра",
+      "text": "✴️ залили очередной шедевр в области гайдов по нейромонтажу, приятного просмотра\n\nза хелпу ввиде комментов и лайков - целую каждого",
+      "links": [
+        {
+          "url": "https://youtu.be/emkhvEAEg3A",
+          "label": "залили очередной шедевр"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/mJWjOHGPBzcGOa0fh-D_ULfpg_khhJNMfQeVWXiaWBU6hG6y-DYMNLhi9ZOXttV-vZmaAeO7067hi8o2HBozbQisrCD0oFIHukXc9UsBtYxg_8BpO9pWzcRwEKQZB0ds-1a7ECpJfOS7IvjbHsENIxAVzNqP5-zFE1iBpQhX3P1d4_qJXV-dXR-RU7J-yk1-O2HJbwjO8_bcGtoiLgBMDAfYWfOh1uFl78H981Gs2TfWysFzJyycZFv0oRCPurGznb2yAy0vjaH_om5o1XNXtF5WSjs0x7dN-UcwtlCxFNlxwsVIwDRgNepiNzRDwF4cIlIS_1CWrifQwePIhYDuzQ.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Гайды"
+      ]
+    },
+    {
+      "id": 431,
+      "url": "https://t.me/cryptoperchiki/431",
+      "date": "2026-10-27T07:33:40+00:00",
+      "views": 4080,
+      "views_raw": "4.08K",
+      "title": "Короче, я сдался и взял Kimi K3.1 😍",
+      "text": "Короче, я сдался и взял Kimi K3.1 😍\nпомните в прошлом посте я такой важный \"сам пока не беру, жду фулл веса\".. ну так вот, до 4-го ноября я не дотерпел\n\nи честно, модель реально пушка, я такого от кими даже не ждал, скептический взор на китайцев растаял👉\n\nЧе потыкал и че зашло:\n\n3D, про которое все орали\n правда работает. кинул один промпт на интерактивную сцену и она завелась с первого раза, даже фиксить ничего не пришлось\n\nверстка прям со вкусом\nлендосы выглядят так, будто их дизайнер собирал\n\nскормил ей жирный проект целиком\nна 1кк контекста не поплыла\n\nбенчи кинул в пост *см пикчи\nfable 5.1 и astra 6 позади, попус 5.5 чутка впереди, но разница уже маленькая\n\nГонял я ее кстати в Velly которую мы в Шахтёнке и сейлим. Там же клод, кодекс, антигравити и еще десяток моделей в одном тарифе, и все это за 18$. Мб охуеем и поднимем цены, так что велком!\nОтзывы читай тут 😇\n\nна офф сайте 25$, у нас 18$, а с промиком SHAHTA1000 еще 7% скидки (выковали на тысячу шахтеров), но из 30 активаций осталось 3, кто не успеет будет платить 25$ на офф сайте 💅\n*и да, Velly Standart в шопе остался всего ОДИН...\n\nP.S если кими не ваше, там же лежит апишка клода на 100M за 3.5$ и GPT Plus за копейки, все чилл 🍷",
+      "links": [
+        {
+          "url": "https://t.me/Shahtenka_market/66",
+          "label": "Velly"
+        },
+        {
+          "url": "https://t.me/Shahtenka_market/11",
+          "label": "Отзывы читай тут"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Tn7Ye5ryMSFFnr3V4j4wpqZCIPSi2MDsVziVgmf15RPfL-MejLxq3dNcj7TAvyntHnGMdBDsFLC_tXb4LytI9tXw8R-j9i2HnFzG1aV6_nXY_-uV6tiwiOBQ_2sv4vcujKZhdJtQWOR2FcpIieTUj0gYc4HY7TS7g4OSryX9AGVaJ1YUQCo5m9l_8La3jFtHE9xC3-3le_QwGw0_wwi6dno4XWEjBK4yG5154VawlVLgh0HwJ3mBZKKk3AtbEfF4vL_aJp7jMG2PiKOqVZVBdxXIaP1VWuaxJA7Ig346H3a-CJv994-6rVVVS9tPH1D2-6LXg0iDsry0n-4zqYxtpQ.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 6,
+      "tags": [
+        "API и ключи"
+      ]
+    },
+    {
+      "id": 430,
+      "url": "https://t.me/cryptoperchiki/430",
+      "date": "2026-10-26T19:44:39+00:00",
+      "views": 3500,
+      "views_raw": "3.5K",
+      "title": "Все самое полезное и прекрасное для ИИ-монтажа",
+      "text": "🎮 Все самое полезное и прекрасное для ИИ-монтажа\nпост-сборка шаблонов, которые оч классно использовать через remotion, пред пост по теме\n\nОфф библиотека темплейтов от Remotion\n\nнемного всего во фри отсеке, но тем не менее полезное найти можно. к примеру визуализаторы аудио мне там нравятся, а еще текстовая in-animation \"Skia\", поглядите.. чтобы использовать требуется скопировать npx команду вверху справа\n\n50 темплейтов для Remotion\n\nвот это уже по ярче будет, очень много текстовой годноты, инфографической и пиксельный переход меня покорил 👓 имба еще в том что на самом деле клодик все идеально перерисует если просто скачать ему фрагмент в видео формате, а любые платники из любых категорий там скачиваются по клику, поэтому шаблонов куда больше 50-ти, с кайфом 💅\n\n67 темплейтов для Remotion от добрых людей с github\n\nтут в отличии от двух предыдущих есть анимации интерфейсов, что отлично подойдет негодникам креаторам saas хуйни. просто даешь нужный компонент клоду и говоришь что конкретно ты хочешь изменить\n\n100 темплейтов для Remotion с github\n\nпо такому же принципу, выбор чутка шире\n\nБесплатные войсы для озвучки ваших тик токов\n\nelevenlabs прикольная штука, которая за 0$/месяц дает вам 10к кредитов на войсы, на русском 6 голосов доступно и все имеют прям охуенное качество. для тех кто сидит на фри библиотеки от майкрософт - станет прям новым дыханием 👀 регаетесь там на сайте, берете апишник и даете его клоду, дальше он сам все сделает\n\n— такая подборочка, темплейтов правда много развелось, но я постарался отрыть самые мастхэвные 😳",
+      "links": [
+        {
+          "url": "https://www.remotion.dev/templates",
+          "label": "Офф библиотека темплейтов от Remotion"
+        },
+        {
+          "url": "https://rendercomp.com/free/",
+          "label": "50 темплейтов для Remotion"
+        },
+        {
+          "url": "https://github.com/locomotion-pro/locomotion",
+          "label": "67 темплейтов для Remotion от добрых людей с git"
+        },
+        {
+          "url": "https://github.com/ali-abassi/remotion-templates",
+          "label": "100 темплейтов для Remotion с github"
+        },
+        {
+          "url": "https://elevenlabs.io/",
+          "label": "Бесплатные войсы для озвучки ваших тик токов"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/W5xba7Zld1PhAy-7l1URGUO1t7mXcvQwqRCTSxVcFTVZoIKQhYdHD4dZxFbKbKcd1Fm4u3bAiak3qBFA28UDwzcqGrb62HrAHS9QRA-yS0gh0f1Y6ltGkJcgX7mlO6ZZsndVb1FNpiTZ7bD8F41Mn1R7J8sYgI5INMQYCXHqa2yq3WzII3KjDlJQOSoj77WSKpAj845JTLEl0mu-MgoUwZ92oHnCf7ZQffoh8EkG5ZLky0jHBn91vjvVTTfCb0XNSwINYGjEzLq5j2vN4qvmCm8HFL40qRq85ySLsWiU1J5voB7N8Rjf8JBfte-HUY_DEpBq8B-mJuKgSI_EEnGQww.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 16,
+      "tags": [
+        "API и ключи",
+        "Лимиты и сбросы",
+        "Open Source"
+      ]
+    },
+    {
+      "id": 429,
+      "url": "https://t.me/cryptoperchiki/429",
+      "date": "2026-10-24T18:40:24+00:00",
+      "views": 3910,
+      "views_raw": "3.91K",
+      "title": "Kimi K3.1 Pro - интересный очередняра",
+      "text": "Kimi K3.1 Pro - интересный очередняра\nСо всеми этими моделями, которые каждый день выходят чувствуешь себя так как будто вступил в дерьмо, но Moonshot AI (девы kimi) всегда умели отличаться от попсовых муток, на мой взгляд 👁\n\n— первое, что хочется подметить, это память о том какой резонанс и волны обсуждений вызвал предшественник - kimi k3. помнится я был первым парнем на деревне, который запостил абуз на нее 🥒 и тогда я правда на тестах умилялся дешевизне и эффективности, правда..\n\nХарактеристики, особенности, интересности:\n\n🐖цена: input $2, output 10$\n🐖контекст: 1kk токенов\n🐖уровни размышления: Low / High / Max\n🐖входные данные: текст, видео, изображения\n\n— ну в целом ясно, дефолт\n\nИз веселого, то что выгружены еще не фулл веса, вышла она 23-го в размерах 104B из 2.8T, то есть дно айсберга еще себя покажет\n\nПо бенчмаркам переигрывает fable 5.1 и astra 6, но чутка не дотягивает до попуса 5.5\n\nИз всех источников слышно как модель трахает в 3D и вообще в дизайне. На деле, если открыть их офф карточку (с которой можно воровать промпты🥲) с шаблонами того, что она вытворяет в 3д и в некоторых случаях прямо с одного промпта, то можно удивится. Вместе с моделью они вывалили фулл 3д мейкинг студию у себя, там можно создавать 3D-модели, редактировать их в браузере, делать интерактивные 3D-сайты и даже готовить модели к печати. И это реально метово, выглядит именно так будто китаец выбирает свой собственный тру путь по которому позже, возможно, будет прокладывать тропу другим, а не просто \"давай релизнем мусор обученный на базе опуса\" 👍\n\nЯ вижу в Moonshot перспективы, меньше водяного маркетинга - больше дела\n\n— сам модель пока не беру, но как выгрузят фулл байты, то подумываю прошку взять, посмотреть шо там😘",
+      "links": [
+        {
+          "url": "https://www.kimi.ai/inspiration?tab=3d_web",
+          "label": "офф карточку"
+        },
+        {
+          "url": "https://www.kimi.ai/make3d",
+          "label": "у себя"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/tEhK2tcE9u2xZqO4Jn4ey54bILApUlsFfgBn96xRZNr_wJqWl3Cuwxvm4Ypug94xHBKi8SDZRL-5CfSYWt6DdrqQPgA_fduxS76SX1DG7ZZHfDspoT9vGghhMeA9NS3Jz-EAQBj6U7YCJTJgniDrdoorLHtKDXz7aZxeMfeDHrDsNjXz3JlWB7ZtyHMkjy-sr46wMHmdML3_nQb5OuWj60Wz9HD1Lqjxp_u-Bn7V0ex5w_kx3e4WGFmfEzaBgamtG0spoQ7S4Icb3VHyVldnisqSececgG6VWR8SCJe2DbY421c0plrBDwSTaCwT-fprQjXsLyk8O0kPuyrju-xXQg.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 4,
+      "tags": [
+        "Медиа и генерация"
+      ]
+    },
+    {
+      "id": 427,
+      "url": "https://t.me/cryptoperchiki/427",
+      "date": "2026-10-23T10:31:22+00:00",
+      "views": 4030,
+      "views_raw": "4.03K",
+      "title": "Когда исчерпал лимиты за час работы",
+      "text": "Когда исчерпал лимиты за час работы\n\nА мог бы взять дешёвые подписки и токены на FunPay — и юзать нейросетку весь день 😏\n• 7 дней SuperGrok Premium от 450₽\n• Месяц ChatGPT Go от 475₽\n• 100 млн токенов Claude от 250₽\nИ не ждать, когда она 'll be back после отката.",
+      "links": [
+        {
+          "url": "https://funpay.com/go/cryptopepperTG",
+          "label": "токены на FunPay"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/AkYnwZXBQTSPNLTX61f6MvslFbI3ty7SyLQGN6OOciIslOiyJh-Kcht7TK73Xupo11JlVMldzyzna7zEaRya3m6byXmIQq7082vsDeO63wj_XjwhUTvjVUzZr9HPDmgeENq8gdDvHxwTwMuXFuB_cwTMSEwlZJfCXZ4sVmQVFPcFmcQcqylztHFCFYl6RLI5hov9eo2-k7MnOKcdN6Lwf389ekVpk0VJjt34ce5G29y1ZSm2O5hJj-CwttPVWg6e69yRfB85vKDwGvglr-jYRG1LayOvH62MNgS_fDP3wCJVJeLi8caIbSXYm3DVMsaSPUd4TCfFjabxe13fPVIIRA.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 9,
+      "tags": [
+        "Лимиты и сбросы"
+      ]
+    },
+    {
+      "id": 426,
+      "url": "https://t.me/cryptoperchiki/426",
+      "date": "2026-10-22T14:40:02+00:00",
+      "views": 4090,
+      "views_raw": "4.09K",
+      "title": "Вспоминаем про старый добрый Agent Router",
+      "text": "Вспоминаем про старый добрый Agent Router\nСейчас там можно юзать gpt-6.1-sol, gpt-6-astra и gpt-5.6-sol, попусы пока что пустые\n\nЯ сам давно там не бывал но вот щас зашел и потряс стариной немного, воркает стабильно, условия все также пиздатые, модельки хорошие\n\n😔 Сейчас дают 100$ + 50$ за регу по рефке\n\nНапоминание для молодых/гайд:\n\n1. Идем регаемся через гитхаб (3 мес+)\n2. Создаем апи ключик, поставьте внизу галки на все модели\n3. Добавляем в кодекс через смену данных в .toml файле либо же куда хотите (вот фулл доксы в помощь)\n\n🌂 base url: https://agentrouter.org/v1\n\n— да, давно не было абузов, нахлынули воспоминания..",
+      "links": [
+        {
+          "url": "https://agentrouter.org/register?aff=vdUr",
+          "label": "Agent Router"
+        },
+        {
+          "url": "https://agentrouter.org/docs/codex.html",
+          "label": "фулл доксы"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/HVySYVQwDIvImCIi71CVY3s0JaE0yk5o06xeWlD4fmM57VHMkaEdfF6uRMVD2kQ3UofDkcrDELWLDRDqcEcvz3EAq5ZStztffHEvzGmOTDcFLZFVTGPb0gFFiJsfcupQqbO4YhiBbz-w_z4Hmaw6X5IMq5HKDPlYTMoZbY5DwRgqdFAXvsnx14n2NM1AiFGyFyuOFhKBacY0hB3mtyVV1kvXD8Hmd04Ycci0FoZw5UHCDedQNEwAlevOBiqTy1DbX3k_FLhpNYSVokHXeKX5TiZ0Pw3NPXek8ZZqnhyrqHTJZFdaHY8duP6SeNxN8ZWACkK-El4WMXt42tPsSngb-Q.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 8,
+      "tags": [
+        "API и ключи",
+        "Агенты и код",
+        "Гайды"
+      ]
+    },
+    {
+      "id": 425,
+      "url": "https://t.me/cryptoperchiki/425",
+      "date": "2026-10-20T17:04:55+00:00",
+      "views": 4220,
+      "views_raw": "4.22K",
+      "title": "ЛУЧШИЕ ОТЦЫ ИИ ИНФОПОЛЯ В ОДНОЙ ПАПКЕ 😯",
+      "text": "ЛУЧШИЕ ОТЦЫ ИИ ИНФОПОЛЯ В ОДНОЙ ПАПКЕ 😯\n\nМы с другими админами собрали папку из каналов, которые шейрят всю самую свежую и полезную инфу первыми. 🚘\n\nТам те, кто сам делают деньги на том, о чём пишут: агенты, автоматизации, трафик, свои продукты.\n\nДобавляется в один клик, и все каналы сразу окажутся у тебя в отдельной папке:\n\nhttps://t.me/addlist/PEvmbznCjKcyYTli\n\nЕсли тебе заходит мой канал, остальные из папки тоже зайдут…\n\nhttps://t.me/addlist/PEvmbznCjKcyYTli\nhttps://t.me/addlist/PEvmbznCjKcyYTli\nhttps://t.me/addlist/PEvmbznCjKcyYTli",
+      "links": [
+        {
+          "url": "https://t.me/addlist/PEvmbznCjKcyYTli",
+          "label": "https://t.me/addlist/PEvmbznCjKcyYTli"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/WHwwSodv1H1LfADLWqHUGJz8HBNqa2EO58UlAkXCYCR_Mp51DXxa5PDTYg48cNJJDwDjNZE-hKphSuUKK38huZZsDBQS-dh2otR5hK_ZXQRxF7rp2myUMvZLefT07Dsu8E1RF11exNxX1ojN4teeCMI8ElPpz0BtNMSaL5IrLSg5bPYInURllpr6HfWzASZw8xqkVDa7sg8RH_aeCxWNuRImEgzgnSy4fZyPs0vTPp3h-q21XJbPwDDwDfcKq-YE72UiI-jnHfskYQFUqsG65RWjnV_hMHSt7Qz5Uth9WiLBcmVL11cMHn0785hxI41bDnRRAmL1tzcmgy8Sf9612w.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 2,
+      "tags": [
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 422,
+      "url": "https://t.me/cryptoperchiki/422",
+      "date": "2026-10-19T10:22:58+00:00",
+      "views": 4400,
+      "views_raw": "4.4K",
+      "title": "Рассказываю про НЕКОМЕРЧЕСКИЙ продукт от подписчика",
+      "text": "⚰️ Рассказываю про НЕКОМЕРЧЕСКИЙ продукт от подписчика\n— это не реклама, а добрая воля +rep челам за пользу без желания выдоить бабок (чем я похвастаться не могу xd)\n\nВот эта штука - это так называемый МСП сервак, который предоставляет фулл функионал вашему агенту для человеческого пользования персональным компутером\n\n🌂 Понятно что агент и так может делать, но с укомплектованными тулзами это выходит и быстрее и дешевле, причем изи можно какую то \"клик-работу\" переложить на плечи опуса или кодекса, поч нет 🎉\n🩲 Подключаешь AiPC к агенту - и он получает возможность видеть экран, двигать мышкой, нажимать кнопки, запускать программы, работать с файлами и выполнять команды в терминале\n\n— еще кста в целом трайнуть давать через этот мсп проги агенту, те проги, которые по каким то причинам (пиратским) не имеют своего мсп сервака или у вас с подключением траблы, короче, применений много.. 💦\n\np.s если юзать не будете, то оставьте челу звезду на гитхабе хоть, двигаем народные продукты вместе ауф 🍷",
+      "links": [
+        {
+          "url": "https://github.com/ForeverToAI/AiPC",
+          "label": "Вот эта штука"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Ul-1J6AYkG4kiecNM31BPX9EpHjEq9E8Lv-z1Z4kQyo-f31aeftQppi4xrdug1ktEVc5rmX8zNGUhakMZdnkQtZZp8v1YeYvhqeG1sXik6wiTk9ZsOdiL045AFFFZ732s_ODi0M_TlcBt27SD1Gc0hVeJmoLADZQ49OkrX9Zk5PUjeKOJUyVh918_qHGdh6hjpo3DMqJaFxRKbswZKuSfx71E-aClRApV-5wID7IJ8IGJ1eO0WSU6_uEwOOFgLgXBd_4P9vzrBVGsiEGpOw99OzlBNTruHlxEFZMWW9eUBQJb0JRoDkqoSWMzHncmAfWSDmizCsPz4nFRTNhN1g5iQ.jpg",
+      "is_freebie": false,
+      "is_ad": true,
+      "score": 8,
+      "tags": [
+        "API и ключи",
+        "Open Source",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 421,
+      "url": "https://t.me/cryptoperchiki/421",
+      "date": "2026-10-18T15:32:20+00:00",
+      "views": 4060,
+      "views_raw": "4.06K",
+      "title": "Постов мало, потому что сейчас фулл сижу воркаю над роликами и Шахтёнкой",
+      "text": "🙁 Постов мало, потому что сейчас фулл сижу воркаю над роликами и Шахтёнкой\n\nПоэтому в очередной раз расскажу че там у нас в самом пиздатом шопе нового за последнее время..\n\n🙁 Самая сочная хуйня заключается в том, что мы стали партнерами охуенного продукта и показываем его рынку буквально первые. Это IDE которая которая включает в себя сразу и Claude и Codex и Antigravity и еще 10 моделей\n\n— за 18 долларов вы получаете на месяц самый сочный тариф со всеми флагманами + охуенно устроенное workflow 😬 а также ПОЛНЫЙ UNLIMMITED USAGE до 8-го числа\nпока завезли всего 3шт.\n\nА, также охуенно сейлим апишку Claude на 100M, типам все нравится, все чилл.. есть GPT Plus с фулл гарантией всего за 15$, а также варик и подешевле (UPI) - 5$, ну и конечно же самые дешевые гемини, всего 0.7$ за штуку 😎\n\nПочитать отзывы наших довольных лиц можете ТУТ\n\nну а я пошел дела делать, пака🙋\n\nШахтёнка",
+      "links": [
+        {
+          "url": "https://t.me/Shahtenka_market/11",
+          "label": "t.me"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Pkij4jUr8diyEmu491wbjpG46a3Hkva1UkS09V_ogNbSa-f3dpfY3fOX1CacpyeCHxcePXotEz4jlAtqpMyQt3pBhMUNpKKQxQleLkYXgXR5zITDpadaQlLtdo1Dsh605NpYu7HHNQFRUViJ1uhlfXGdsZZRE4JlPXqrQUh98Xqgz41ScbkYiEQy0e5VrLOAOSYPL6UNQHe_OVG2LVfnDEiezy3WWQmVU92-94tO_8gksB77gQa0E52JOJhFn-BG6h3gz2z4fz1E219ddjGwvzVic_ixsGsPL5vqzCRGk_ldsv6-95cIc1jLUqfHXYyoj6KHt02hfwpw4A16NhH7sA.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 9,
+      "tags": [
+        "API и ключи",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 420,
+      "url": "https://t.me/cryptoperchiki/420",
+      "date": "2026-10-15T06:04:06+00:00",
+      "views": 4990,
+      "views_raw": "4.99K",
+      "title": "ВСЕ ВОЗМОЖНЫЕ /SKILLS ДЛЯ ИИ МОНТАЖА 😴",
+      "text": "ВСЕ ВОЗМОЖНЫЕ /SKILLS ДЛЯ ИИ МОНТАЖА 😴\n— все что было в ласт ролике (два скилла) + допы\n\n1. brag - мейн скилл для продумывания сценария моушн-графики, база, ускоряет и облегчает работу агента\n\n2. video-shotcraft - базируется именно на промо-роликах через remotion, имеет большую библиотеку готовый анимаций, переходов. Имеет даже свой видеоредактор Motion Workbench через который можно править проект либо самому либо через агента, удобная штука достаточно\n\n3. diffusion stuido - уже не скилл а фулл open-source прога для монтажа для вашего агента. Звучит пиздец как интересно, потому что есть заявления даже о качественной нарезки таймлайна по промпту, якобы прога под такие задачи удобное сделана для агента, я прям ща ее скачиваю и буду тестить. Умеет она вообще все: моушн-дизайн, автоматические субтитры, работа со звуком, редактирование вручную и даже рендер в 4к\n\nПосле скачивания внизу слева будет поле с подрубом вашего агента, в выборе есть почти все провайдеры и указан мсп сервак, который нужно скормить агенту для подключения, как затещу нормально - дам плотный фидбек 🧻",
+      "links": [
+        {
+          "url": "https://github.com/latent-spaces/brag",
+          "label": "brag"
+        },
+        {
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "label": "video-shotcraft"
+        },
+        {
+          "url": "https://diffusion.studio/",
+          "label": "diffusion stuido"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/d4DLtnNO2QeHoe4R3PwESZqxF8RxfXV1Wll9DCgzJleu82KeT00hP0SnOc9CwH0Ikor0jswet7zsagsoc5OyLhcpSIkgaj8Ql2YEk2w0x-DkxlE0nmcdVAiUckYOk0fhVeTiqLLQ3eM3mKs_MpIoehJIfePF5OiC06ocoIE-xKQj3GauFSyEhP-nVOe-7KuQEP-n2vbTdLAHg-3wGzYtfpU64NPas0b8Y1S9uvjyjDVTWct-vPsRCwoPbt-rpgZjKv4WZp1Y0AUzWHwlP-BYNd1zfRlBjuPxmXCRa_InpwAco8g5F89VD8gA1i_PCycjx-pcKVUKWm4RdlB6dls9uw.jpg",
+      "is_freebie": true,
+      "is_ad": false,
+      "score": 12,
+      "tags": [
+        "API и ключи",
+        "Open Source",
+        "Агенты и код"
+      ]
+    },
+    {
+      "id": 419,
+      "url": "https://t.me/cryptoperchiki/419",
+      "date": "2026-10-14T13:35:18+00:00",
+      "views": 4340,
+      "views_raw": "4.34K",
+      "title": "Залился кайфовым контентом про видеомейкинг с AI",
+      "text": "Залился кайфовым контентом про видеомейкинг с AI\n\nза коменты и лайки дарю крепкую мужскую любовь и все присущие ей ласки 🙂",
+      "links": [
+        {
+          "url": "https://youtu.be/IjzzPnTlPpU",
+          "label": "Залился кайфовым контентом про видеомейкинг с AI"
+        }
+      ],
+      "code_blocks": [],
+      "image": "https://cdn4.telesco.pe/file/Bzu9tg_hRzaBtgrGoCf2kbbkX_coSEdON0-edtQSIaQEn8gechqNTjGxacTXHCoMLHwYKjQrbr1_3SzDZ-W_amfzvgY9TJb2GJyRz12x2ZAMZ38sb2o_YOK5DhHQ5Z9f-OLxYM0a-8hkBOA6r7-7U89csHYfkMMMonbhFvGJUk3vJT4ucX9WvnHfAjUzJ0YHct4Pe1wm-farwhLPm3JuSbTDMWDfn70jzHMwFIeK0QQAukeSPFMiEVzzLYf3oPPoe8JJxhTwtnSKWY4b2Q1iu97OA4uxaGWIN0TLMtro0RMSnaMa30wd5y0bRtN7d1p8RVD_strM_mSZwsWPY9YZsw.jpg",
+      "is_freebie": false,
+      "is_ad": false,
+      "score": 1,
+      "tags": [
+        "Медиа и генерация"
+      ]
+    }
+  ]
+}
