@@ -148,7 +148,33 @@
     const body = document.createElement("div");
     const isLong = cleaned.length > 340 || cleaned.split("\n").length > 7;
     body.className = "card-body" + (isLong ? " is-clamped" : "");
-    body.textContent = cleaned;
+    if (post.html) {
+      // post.html is strictly allowlist-sanitized by parser.py (no scripts/attrs except http(s) href).
+      body.innerHTML = post.html;
+      body.querySelectorAll("pre").forEach((pre) => {
+        const snippet = pre.textContent;
+        const wrap = document.createElement("div");
+        wrap.className = "code-wrap";
+        pre.replaceWith(wrap);
+        wrap.appendChild(pre);
+        const copy = document.createElement("button");
+        copy.type = "button";
+        copy.className = "copy-btn";
+        copy.textContent = "Копировать";
+        copy.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(snippet);
+            copy.textContent = "Скопировано";
+            setTimeout(() => (copy.textContent = "Копировать"), 1400);
+          } catch {
+            copy.textContent = "Ошибка";
+          }
+        });
+        wrap.appendChild(copy);
+      });
+    } else {
+      body.textContent = cleaned;
+    }
     card.appendChild(body);
 
     if (isLong) {
@@ -163,32 +189,34 @@
       card.appendChild(toggle);
     }
 
-    for (const snippet of post.code_blocks || []) {
-      const wrap = document.createElement("div");
-      wrap.className = "code-wrap";
-      const pre = document.createElement("pre");
-      pre.textContent = snippet;
-      const copy = document.createElement("button");
-      copy.type = "button";
-      copy.className = "copy-btn";
-      copy.textContent = "Копировать";
-      copy.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(snippet);
-          copy.textContent = "Скопировано";
-          setTimeout(() => (copy.textContent = "Копировать"), 1400);
-        } catch {
-          copy.textContent = "Ошибка";
-        }
-      });
-      wrap.append(pre, copy);
-      card.appendChild(wrap);
+    if (!post.html) {
+      for (const snippet of post.code_blocks || []) {
+        const wrap = document.createElement("div");
+        wrap.className = "code-wrap";
+        const pre = document.createElement("pre");
+        pre.textContent = snippet;
+        const copy = document.createElement("button");
+        copy.type = "button";
+        copy.className = "copy-btn";
+        copy.textContent = "Копировать";
+        copy.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(snippet);
+            copy.textContent = "Скопировано";
+            setTimeout(() => (copy.textContent = "Копировать"), 1400);
+          } catch {
+            copy.textContent = "Ошибка";
+          }
+        });
+        wrap.append(pre, copy);
+        card.appendChild(wrap);
+      }
     }
 
     if (post.links && post.links.length) {
       const linksRow = document.createElement("div");
       linksRow.className = "card-links";
-      for (const link of post.links.slice(0, 6)) {
+      for (const link of post.links.slice(0, 12)) {
         const a = document.createElement("a");
         a.className = "ext-link";
         a.href = link.url;

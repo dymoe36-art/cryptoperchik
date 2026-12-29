@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import html
+from html.parser import HTMLParser
 import json
 import re
 import sys
@@ -116,12 +117,105 @@ def parse_views(raw: str | None) -> int:
     return int(round(num * mult))
 
 
-def clean_text_and_extract(raw_html: str) -> tuple[str, list[dict[str, str]], list[str]]:
-    """Return (clean_text, useful_links, code_blocks)."""
+SAFE_TAGS = {"b", "strong", "i", "em", "u", "s", "code", "pre", "blockquote", "br", "a"}
+
+
+class _TGHTMLSanitizer(HTMLParser):
+    """Keep only safe formatting tags, blockquotes, pre/code, and http(s) links."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.out: list[str] = []
+        self._link_stack: list[bool] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        t = tag.lower()
+        if t == "br":
+            self.out.append("<br>")
+            return
+        if t not in SAFE_TAGS:
+            return
+        if t == "a":
+            href = dict(attrs).get("href") or ""
+            href = href.strip()
+            low = href.lower()
+            is_valid = low.startswith(("http://", "https://")) and not any(
+                bad in low for bad in IGNORED_LINK_SUBSTRINGS
+            )
+            self._link_stack.append(is_valid)
+            if is_valid:
+                esc_href = html.escape(href, quote=True)
+                self.out.append(
+                    f'<a href="{esc_href}" target="_blank" rel="noopener noreferrer" title="{esc_href}">'
+                )
+            return
+        self.out.append(f"<{t}>")
+
+    def handle_endtag(self, tag: str) -> None:
+        t = tag.lower()
+        if t == "br" or t not in SAFE_TAGS:
+            return
+        if t == "a":
+            if self._link_stack and self._link_stack.pop():
+                self.out.append("</a>")
+            return
+        self.out.append(f"</{t}>")
+
+    def handle_data(self, data: str) -> None:
+        self.out.append(html.escape(data))
+
+    def get_html(self) -> str:
+        raw = "".join(self.out)
+        # Drop repetitive footer lines at the end of sanitized HTML.
+        parts = re.split(r"(<br>)", raw)
+        while parts:
+            tail = "".join(parts[-1:]).strip()
+            plain = html.unescape(re.sub(r"<[^>]+>", "", tail)).strip()
+            low = plain.lower()
+            if (
+                not plain
+                or plain == "|"
+                or any(marker in low for marker in FOOTER_MARKERS)
+                or ("|" in plain and len(plain) < 120 and "модельк" in low)
+            ):
+                parts.pop()
+                if parts and parts[-1] == "<br>":
+                    parts.pop()
+                continue
+            break
+        cleaned = "".join(parts)
+        cleaned = re.sub(r"(<br>\s*){3,}", "<br><br>", cleaned).strip()
+        # Convert <br> inside <pre> into real newlines so code formatting stays intact.
+        cleaned = re.sub(
+            r"<pre>(.*?)</pre>",
+            lambda m: "<pre>" + m.group(1).replace("<br>", "\n") + "</pre>",
+            cleaned,
+            flags=re.S | re.I,
+        )
+        return cleaned
+
+
+def sanitize_tg_html(raw_html: str) -> str:
+    # Remove trailing promo footer block starting at known bot/chat links.
+    cut = re.sub(
+        r'(?:<br\s*/?>|\s)*(?:<[^>]+>)*\s*<a[^>]+href="https://t\.me/(?:ShahtenkaBot|Vaibcoderbot|\+N2vti_49phw4MTI6)[^"]*"[\s\S]*$',
+        "",
+        raw_html,
+        flags=re.I,
+    )
+    parser = _TGHTMLSanitizer()
+    parser.feed(cut)
+    parser.close()
+    return parser.get_html()
+
+
+def clean_text_and_extract(raw_html: str) -> tuple[str, str, list[dict[str, str]], list[str]]:
+    """Return (clean_text, safe_html, useful_links, code_blocks)."""
     code_blocks: list[str] = []
 
     def stash_code(match: re.Match[str]) -> str:
-        snippet = html.unescape(re.sub(r"<[^>]+>", "", match.group(1))).strip()
+        inner = re.sub(r"<br\s*/?>", "\n", match.group(1), flags=re.I)
+        snippet = html.unescape(re.sub(r"<[^>]+>", "", inner)).strip()
         if len(snippet) >= 12:
             idx = len(code_blocks)
             code_blocks.append(snippet)
@@ -175,7 +269,8 @@ def clean_text_and_extract(raw_html: str) -> tuple[str, list[dict[str, str]], li
 
     # Collapse 3+ blank lines.
     cleaned = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
-    return cleaned, links, code_blocks
+    safe_html = sanitize_tg_html(raw_html)
+    return cleaned, safe_html, links, code_blocks
 
 
 def make_title(text: str) -> str:
@@ -247,7 +342,7 @@ def parse_page(page_html: str) -> tuple[list[dict], int | None]:
         if not raw_text_html:
             continue
 
-        text, links, code_blocks = clean_text_and_extract(raw_text_html)
+        text, safe_html, links, code_blocks = clean_text_and_extract(raw_text_html)
         if not text:
             continue
 
@@ -266,6 +361,7 @@ def parse_page(page_html: str) -> tuple[list[dict], int | None]:
                 "views_raw": views_raw,
                 "title": title,
                 "text": text,
+                "html": safe_html,
                 "links": links,
                 "code_blocks": code_blocks,
                 "image": image,
@@ -306,6 +402,8 @@ def run_self_test() -> None:
     assert len(p["code_blocks"]) == 1
     assert all("vaibcoderbot" not in l["url"].lower() for l in p["links"])
     assert "топовые модельки" not in p["text"].lower()
+    assert 'href="https://modelscope.ai/"' in p["html"]
+    assert "vaibcoderbot" not in p["html"].lower()
     print("self-test OK")
 
 
